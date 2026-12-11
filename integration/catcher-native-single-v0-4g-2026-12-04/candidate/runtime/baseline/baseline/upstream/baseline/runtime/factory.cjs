@@ -1,0 +1,77 @@
+'use strict';
+const P=require('./provenance.js'),Snapshot=require('./snapshot.cjs'),{J,check,hash,shape,lifecycle:L}=P;
+const Host=require('../foundation/host-seam.js'),Rules=require('../engine/professional-rules.js'),{createEngine}=require('./engine.cjs'),factories=new WeakMap();
+function createFactory({owner,testOnlyFault=null}={}){
+ check(owner&&typeof owner.inspect==='function','CANONICAL_WORLD_OWNER_REQUIRED');if(factories.has(owner)){check(testOnlyFault===null,'FACTORY_ALREADY_BOUND_TO_OWNER');return factories.get(owner);}
+ const seam=Host.createHostSeam({owner}),fault=stage=>{if(testOnlyFault)testOnlyFault(Object.freeze({classification:'TEST_ONLY_ABORT_HOOK_NO_RESULT_INPUT',stage}));},engine=createEngine({testOnlyFault:fault});let runtime=null,initDigest=null,building=false;
+ function createInternal({request,compiled,seed,saved=null}){
+  seam.verifyCurrent(request,compiled);check(Number.isSafeInteger(seed)&&seed>0&&seed<=999983,'EXPLICIT_NATIVE_SEED_REQUIRED');request=J.freeze(J.copy(request));compiled=J.freeze(J.copy(compiled));
+  const key=hash({request,compiled,seed});if(runtime){check(key===initDigest,'NATIVE_INITIALIZATION_CONFLICT');return runtime;}
+  const policy={version:'professional-native-pa-initialization/0.3',seed,granularity:'PlateAppearance',count:'NOT_MODELED_COMPRESSED_PA',fatigue:'NOT_CONSUMED_COMPRESSED_PA',mentalProcess:'NOT_CONSUMED_COMPRESSED_PA'};
+  const source=P.fromInput(compiled,policy);let candidate;
+  if(saved)candidate=J.copy(saved.match);else {candidate=engine.initializeState(source,J.copy(compiled.matchContext));
+  candidate.gameRecord=engine.record.createGameRecord({matchOrigin:'professionalSeason',professionalSource:source,gameId:source.matchId,homeTeamId:source.homeClubId,awayTeamId:source.awayClubId,inningsScheduled:9,rosters:candidate.rosters});
+  engine.bridge.withTicket(candidate,{mode:'initialize',commandType:'initialize',commandId:'native-initialize:'+source.digest.slice(0,32),payloadDigest:key},()=>engine.entry(candidate));
+  fault('after-native-initialization');}
+  seam.verifyCurrent(request,compiled);let live={match:J.freeze(J.copy(candidate)),receipts:saved?J.copy(saved.receipts):{}};
+  if(saved)Snapshot.validateMatch(engine,{match:live.match,compiled,initializationDigest:key});
+  function validate(m){P.validateSource(m.professionalSource);check(J.equal(m.professionalSource,source)&&m.id===source.matchId&&m.simulationSeed===seed&&m.regulationInnings===9,'MATCH_SOURCE_PINS_CHANGED');
+   check(!m.settled&&!m.pendingGameSettlement&&!m.activeSituation&&!m.offensivePlateAppearanceState&&!m.pitcherRuntimeState,'PROFESSIONAL_UNSUPPORTED_LIFECYCLE_STATE');
+   Rules.validateMatch(m);engine.integrity(m);check(J.equal(m.countState,{granularity:'PlateAppearance',balls:null,strikes:null,pitchNumber:null}),'COMPRESSED_COUNT_MUST_REMAIN_UNMODELED');
+   check(J.equal(m.simulationLog,m.gameRecord.professionalEvents)&&J.equal(m.gameRecord.professionalSource,source),'MATCH_RECORD_SOURCE_OR_EVENTS_MISMATCH');
+   const stream=engine.verifyRecord(m);check(J.equal(L.frame(m),stream.frame)&&m.simulationCursor===stream.cursor&&stream.paCount===m.simulationCursor,'MATCH_EVENT_STATE_RNG_MISMATCH');
+   check(stream.completed===m.completed&&(stream.blocker||null)===(m.endingBlocker||null),'MATCH_COMPLETION_OR_BLOCKER_MISMATCH');if(m.completed)P.validateCompletedMatch(m);else check(!m.gameEnding,'PARTIAL_ENDING_NOT_COMMITTED');
+   const lastPA=m.simulationLog.filter(e=>e.type==='plateAppearance').at(-1),pending=m.outs===3&&!m.completed?lastPA?.thirdOutResolution:null;
+   check(J.equal(m.pendingHalfInningTermination||null,pending),'PENDING_THIRD_OUT_SETTLEMENT_MISMATCH');
+   for(const side of ['home','away']){
+    check(m.scores[side]===m.gameRecord.totals[side].runs,'MATCH_RECORD_SCORE_MISMATCH');
+    for(let i=0;i<m.lineScore[side].length;i++){const n=m.lineScore[side][i];if(n!==null)check(n===(m.gameRecord.inningLines.find(l=>l.inning===i+1)?.[side==='home'?'homeRuns':'awayRuns']||0),'MATCH_RECORD_INNING_SCORE_MISMATCH');}
+   }
+   return stream;
+  }
+  const initialStream=validate(live.match);validateReceipts(live.match,live.receipts,initialStream);check(engine.accessorAudit(live.match).length===source.actorBindings.length,'INCOMPLETE_NATIVE_CAPABILITY_ACCESSORS');
+  function expectation(m){const f=L.frame(m),roles=L.assignment(source,f);return {...f,activePitcherId:roles.pitcher,activeCatcherId:roles.catcher};}
+  function parse(q){J.validate(q);shape(q,['commandId','type','matchId','expectedEventSequence','sourceDigest','expectedState','strategy'],'INVALID_NATIVE_COMMAND');
+   check(q.commandId!==candidate.simulationLog[0].professional.commandId,'RESERVED_NATIVE_INITIALIZATION_COMMAND_ID');
+   check(P.id(q.commandId)&&['advanceCompressedPlateAppearance','advanceHalfInning'].includes(q.type)&&q.matchId===source.matchId&&Number.isSafeInteger(q.expectedEventSequence)&&q.expectedEventSequence>=0&&q.sourceDigest===source.digest,'NATIVE_COMMAND_SOURCE_OR_TYPE_INVALID');
+   shape(q.strategy,['classification','mode'],'INVALID_NATIVE_STRATEGY');check(q.strategy.classification==='EXPLICIT_TEST_HOST_STRATEGY'&&q.strategy.mode==='nativeAutomatic','NATIVE_STRATEGY_NOT_ADMITTED');return hash(q);
+  }
+  function validateReceipts(m,receipts,stream){const groups=stream.commands.filter(g=>g.eventIds[0]!==m.simulationLog[0].eventId);
+   check(groups.length===Object.keys(receipts).length,'COMMAND_RECEIPT_EVENT_LEDGER_MISMATCH');
+   for(const g of groups){const r=receipts[g.id];check(r&&r.commandId===g.id&&r.payloadDigest===g.payloadDigest&&hash(r.request)===r.payloadDigest&&J.equal(r.eventIds,g.eventIds)&&r.sourceDigest===source.digest,'COMMAND_RECEIPT_PAYLOAD_MISMATCH');
+    check(r.request.expectedEventSequence===m.simulationLog.find(e=>e.eventId===g.eventIds[0]).sequence&&r.rng.cursorBefore===g.cursorBefore&&r.rng.cursorAfter===m.simulationLog.find(e=>e.eventId===g.eventIds.at(-1)).professional.rng.cursorAfter,'COMMAND_RECEIPT_CURSOR_SEQUENCE_MISMATCH');
+   }Snapshot.validateReceipts(m,receipts,stream,parse);return true;
+  }
+  function preflightInternal(q){const digest=parse(q),old=Object.hasOwn(live.receipts,q.commandId)?live.receipts[q.commandId]:null;
+   if(old){check(old.payloadDigest===digest,'COMMAND_ID_PAYLOAD_CONFLICT');return {duplicate:true,receipt:old};}
+   check(!live.match.completed,'PROFESSIONAL_MATCH_COMPLETED_LOCKED');check(!live.match.endingBlocker,live.match.endingBlocker||'ENDING_POLICY_BLOCKED');
+   seam.verifyCurrent(request,compiled);const stream=validate(live.match);validateReceipts(live.match,live.receipts,stream);
+   check(q.expectedEventSequence===live.match.simulationLog.length,'STALE_NATIVE_EVENT_SEQUENCE');check(J.equal(q.expectedState,expectation(live.match)),'STALE_NATIVE_FRAME_OR_ACTOR');
+   if(q.type==='advanceCompressedPlateAppearance')check(live.match.outs<3,'NATIVE_HALF_TRANSITION_REQUIRED');
+   else check(live.match.outs===3&&live.match.pendingHalfInningTermination?.halfInningEnded,'NATIVE_THIRD_OUT_REQUIRED');
+   return {duplicate:false,payloadDigest:digest};
+  }
+  function submitInternal(q){const ready=preflightInternal(q);if(ready.duplicate)return J.freeze(J.copy(ready.receipt));
+   const next=J.copy(live.match),before={eventSequence:next.simulationLog.length,cursor:next.simulationCursor};fault('before-native-calculation');
+   const result=engine.bridge.withTicket(next,{mode:'command',commandType:q.type,commandId:q.commandId,payloadDigest:ready.payloadDigest},()=>q.type==='advanceHalfInning'?engine.transition(next):engine.advance(next));
+   check(result,'NATIVE_COMMAND_DID_NOT_ADVANCE');fault('after-native-event-before-commit');seam.verifyCurrent(request,compiled);const nextStream=validate(next);
+   const events=next.simulationLog.slice(before.eventSequence),pa=events.filter(e=>e.type==='plateAppearance'),transition=q.type==='advanceHalfInning';
+   check(next.simulationCursor===before.cursor+(transition?0:1)&&events.length>0,'NATIVE_COMMAND_RNG_DELTA_INVALID');
+   if(transition)check(J.equal(events.map(e=>e.type),['halfInningEnd',next.completed?'gameEnd':'sideChange'])&&pa.length===0,'NATIVE_HALF_TRANSITION_EVENT_MISMATCH');
+   else check(pa.length===1&&pa[0].batterId===result.batterId&&pa[0].result===result.result,'NATIVE_PA_STATE_RESULT_MISMATCH');
+   check(events.every(e=>e.professional.commandId===q.commandId&&e.professional.commandType===q.type&&e.professional.payloadDigest===ready.payloadDigest&&e.professional.sourceDigest===source.digest&&e.professional.rng.cursorBefore===before.cursor&&e.professional.rng.cursorAfter===next.simulationCursor),'COMMAND_EVENT_PROVENANCE_MISMATCH');
+   const receipt=J.freeze({commandId:q.commandId,payloadDigest:ready.payloadDigest,sourceDigest:source.digest,request:J.copy(q),granularity:next.completed?'MatchCompletion':transition?'HalfInningTransition':'PlateAppearance',result:J.copy(result),eventSequenceBefore:before.eventSequence,eventSequenceAfter:next.simulationLog.length,
+    rng:{seed,cursorBefore:before.cursor,cursorAfter:next.simulationCursor},eventIds:events.map(e=>e.eventId),stateAfterDigest:hash(L.frame(next))});
+   const receipts={...live.receipts,[q.commandId]:receipt};validateReceipts(next,receipts,nextStream);live={match:J.freeze(next),receipts};return J.freeze(J.copy(receipt));
+  }
+  let submitting=false;
+  function submit(q){check(!submitting,'REENTRANT_NATIVE_COMMAND');submitting=true;try{return submitInternal(J.copy(q));}finally{submitting=false;}}
+  runtime=Object.freeze({snapshot:()=>{check(!submitting&&!building,'SNAPSHOT_REQUIRES_COMMITTED_COMMAND_BOUNDARY');const stream=validate(live.match);validateReceipts(live.match,live.receipts,stream);Snapshot.validateMatch(engine,{match:live.match,compiled,initializationDigest:key});return Snapshot.make(engine,{request,compiled,seed,match:live.match,receipts:live.receipts,profile:saved?.implementationDigest});},inspect:()=>J.freeze(J.copy(live.match)),receipts:()=>J.freeze(J.copy(live.receipts)),expectedState:()=>J.freeze(expectation(live.match)),preflight:q=>preflightInternal(J.copy(q)),submit,
+   verify:()=>{const stream=validate(live.match);validateReceipts(live.match,live.receipts,stream);return J.freeze({status:'PASS',paCount:stream.paCount,commands:Object.keys(live.receipts).length,cursor:stream.cursor,sourceDigest:source.digest,runtimePersistence:'RUNTIME_PERSISTENCE_NOT_VERIFIED'});},telemetry:()=>J.freeze(J.copy(engine.bridge.telemetry))});
+  initDigest=key;return runtime;
+ }
+ function create(args){check(!args.saved,'RESTORE_PATH_REQUIRED');check(!building,'REENTRANT_NATIVE_INITIALIZATION');building=true;try{return createInternal(args);}finally{building=false;}}
+ function restore({snapshot,worldSource,expectedScope}){check(!building,'REENTRANT_NATIVE_INITIALIZATION');check(runtime===null,'RESTORE_FACTORY_MUST_BE_EMPTY');building=true;try{const admitted=Snapshot.admit(snapshot,{engine,worldSource,expectedScope,foundationOwner:owner});const before=J.copy(engine.bridge.telemetry),result=createInternal({request:admitted.request,compiled:admitted.compiled,seed:admitted.seed,saved:admitted});check(J.equal(before,engine.bridge.telemetry),'RESTORE_CALLED_NATIVE_CALCULATION');return result;}finally{building=false;}}
+ const factory=Object.freeze({create,restore,restoreTelemetry:()=>J.freeze(J.copy(engine.bridge.telemetry))});factories.set(owner,factory);return factory;
+}
+module.exports={createFactory};

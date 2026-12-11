@@ -1,0 +1,38 @@
+{
+  "version": "TEST_ONLY_CAPABILITY_FIXTURE/0.1",
+  "sourceType": "TEST_ONLY_FIXTURE",
+  "scale": "ENGINE_INTEGRATION_UNITS_NOT_LEAGUE_CALIBRATED",
+  "artifactRef": "TEST_ONLY:fixtures/capabilities.json",
+  "artifactVersion": "0.1",
+  "fields": {
+    "roster": ["contact", "power", "speed", "defense", "arm", "pitching"],
+    "pitchingProfile": ["effectiveness", "control", "stuff"],
+    "skills": ["batting", "baseRunning", "baseballIQ", "catching", "reaction", "throwing", "range", "armStrength", "blocking", "gameCalling", "control"],
+    "traits": ["observe", "ballSense", "fitness", "instinct", "discipline"],
+    "handedness": ["bats", "throws"]
+  },
+  "entries": [
+    {"fixturePersonRef":"catcher","sourceEntryId":"athlete-alpha","roster":[6,5,4,6,6,2],"pitchingProfile":[2,3,2],"skills":[11,8,12,12,11,12,8,12,12,12,5],"traits":[11,12,10,9,11],"handedness":["R","R"]},
+    {"fixturePersonRef":"pitcher","sourceEntryId":"athlete-beta","roster":[4,3,5,5,7,7],"pitchingProfile":[7,6,8],"skills":[8,9,11,9,10,13,10,14,6,8,12],"traits":[10,11,12,10,12],"handedness":["L","R"]},
+    {"fixturePersonRef":"home-1B","sourceEntryId":"athlete-gamma","roster":[6,7,3,5,5,2],"pitchingProfile":[2,2,3],"skills":[12,6,10,10,8,10,6,10,7,8,4],"traits":[9,11,12,12,9],"handedness":["L","L"]},
+    {"fixturePersonRef":"home-2B","sourceEntryId":"athlete-delta","roster":[7,4,7,6,5,2],"pitchingProfile":[2,3,2],"skills":[13,14,12,11,13,10,14,10,7,9,5],"traits":[12,12,11,10,12],"handedness":["R","R"]},
+    {"fixturePersonRef":"home-3B","sourceEntryId":"athlete-epsilon","roster":[5,7,4,6,7,3],"pitchingProfile":[3,3,4],"skills":[10,8,10,11,11,14,9,14,7,8,6],"traits":[9,10,13,12,10],"handedness":["R","R"]},
+    {"fixturePersonRef":"home-SS","sourceEntryId":"athlete-zeta","roster":[6,4,7,7,6,3],"pitchingProfile":[3,4,3],"skills":[12,14,13,13,14,12,14,12,8,9,7],"traits":[12,13,12,11,12],"handedness":["S","R"]},
+    {"fixturePersonRef":"home-LF","sourceEntryId":"athlete-eta","roster":[6,6,6,5,5,2],"pitchingProfile":[2,2,3],"skills":[12,12,10,10,10,10,12,10,6,7,4],"traits":[10,11,11,12,9],"handedness":["R","R"]},
+    {"fixturePersonRef":"home-CF","sourceEntryId":"athlete-theta","roster":[5,4,8,7,6,2],"pitchingProfile":[2,3,2],"skills":[10,16,12,13,14,12,16,12,7,8,5],"traits":[12,12,13,11,10],"handedness":["L","L"]},
+    {"fixturePersonRef":"home-RF","sourceEntryId":"athlete-iota","roster":[5,7,5,6,8,3],"pitchingProfile":[3,3,4],"skills":[10,10,10,11,11,15,10,16,6,8,6],"traits":[10,10,13,12,9],"handedness":["R","R"]},
+    {"fixturePersonRef":"home-reserve-P","sourceEntryId":"athlete-kappa","roster":[3,3,4,4,6,6],"pitchingProfile":[6,5,7],"skills":[6,8,10,8,9,11,8,12,6,8,10],"traits":[9,10,11,10,11],"handedness":["L","L"]},
+    {"fixturePersonRef":"home-reserve-C","sourceEntryId":"athlete-lambda","roster":[5,4,4,5,6,2],"pitchingProfile":[2,3,2],"skills":[10,8,11,10,10,12,8,12,11,10,5],"traits":[10,11,10,9,11],"handedness":["R","R"]},
+    {"fixturePersonRef":"away-P","sourceEntryId":"athlete-mu","roster":[4,4,5,5,7,7],"pitchingProfile":[7,7,6],"skills":[8,10,12,9,10,13,10,14,6,8,14],"traits":[11,11,12,11,12],"handedness":["R","L"]},
+    {"fixturePersonRef":"away-C","sourceEntryId":"athlete-nu","roster":[6,5,4,6,6,2],"pitchingProfile":[2,3,2],"skills":[11,8,12,12,11,12,8,12,12,12,5],"traits":[11,12,10,9,11],"handedness":["R","R"]},
+    {"fixturePersonRef":"away-1B","sourceEntryId":"athlete-xi","roster":[5,8,3,5,5,2],"pitchingProfile":[2,2,3],"skills":[10,6,9,10,8,10,6,10,7,8,4],"traits":[9,10,14,12,9],"handedness":["L","L"]},
+    {"fixturePersonRef":"away-2B","sourceEntryId":"athlete-omicron","roster":[6,4,7,6,5,2],"pitchingProfile":[2,3,2],"skills":[12,14,12,11,12,10,14,10,7,9,5],"traits":[11,12,11,10,12],"handedness":["R","R"]},
+    {"fixturePersonRef":"away-3B","sourceEntryId":"athlete-pi","roster":[6,6,4,6,7,3],"pitchingProfile":[3,3,4],"skills":[12,8,10,11,11,14,9,14,7,8,6],"traits":[10,11,12,11,10],"handedness":["R","R"]},
+    {"fixturePersonRef":"away-SS","sourceEntryId":"athlete-rho","roster":[5,4,7,8,7,3],"pitchingProfile":[3,4,3],"skills":[10,14,13,15,15,14,14,14,8,9,7],"traits":[12,13,12,11,12],"handedness":["R","R"]},
+    {"fixturePersonRef":"away-LF","sourceEntryId":"athlete-sigma","roster":[6,7,5,5,5,2],"pitchingProfile":[2,2,3],"skills":[12,10,10,10,10,10,10,10,6,7,4],"traits":[10,11,12,12,9],"handedness":["L","R"]},
+    {"fixturePersonRef":"away-CF","sourceEntryId":"athlete-tau","roster":[7,4,7,6,6,2],"pitchingProfile":[2,3,2],"skills":[14,14,11,12,12,12,14,12,7,8,5],"traits":[11,12,12,10,11],"handedness":["R","R"]},
+    {"fixturePersonRef":"away-RF","sourceEntryId":"athlete-upsilon","roster":[5,6,5,6,7,3],"pitchingProfile":[3,3,4],"skills":[10,10,10,11,11,14,10,14,6,8,6],"traits":[10,10,12,11,9],"handedness":["R","R"]},
+    {"fixturePersonRef":"away-reserve-P","sourceEntryId":"athlete-phi","roster":[3,3,4,4,6,5],"pitchingProfile":[5,6,5],"skills":[6,8,10,8,9,11,8,12,6,8,12],"traits":[10,10,11,10,11],"handedness":["R","R"]},
+    {"fixturePersonRef":"away-reserve-C","sourceEntryId":"athlete-chi","roster":[4,5,4,5,5,2],"pitchingProfile":[2,3,2],"skills":[8,8,10,10,10,10,8,10,10,10,5],"traits":[10,10,10,9,10],"handedness":["R","R"]}
+  ]
+}

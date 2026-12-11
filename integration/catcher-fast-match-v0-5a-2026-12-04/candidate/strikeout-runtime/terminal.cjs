@@ -1,0 +1,3 @@
+'use strict';
+const Walk=require('../zone-runtime/terminal.cjs'),K=require('./caught-terminal.cjs');
+module.exports=Object.freeze({VERSION:K.VERSION,supported:(m,p)=>Walk.supported(m,p)||K.supported(m,p),validateAndApply:(m,e)=>e.result==='walk'?Walk.validateAndApply(m,e):K.validateAndApply(m,e),createOwner:options=>{const w=Walk.createOwner(options),k=K.createOwner(options);return Object.freeze({settle:(m,p,q)=>p.nativeStateAfter.result==='walk'?w.settle(m,p,q):k.settle(m,p,q),telemetry:()=>({nativeRunnerSettlements:w.telemetry().nativeRunnerSettlements+k.telemetry().nativeRunnerSettlements})});}});

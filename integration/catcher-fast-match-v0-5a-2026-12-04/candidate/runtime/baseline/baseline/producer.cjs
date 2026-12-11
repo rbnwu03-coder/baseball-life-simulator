@@ -1,0 +1,28 @@
+'use strict';
+// Observe the original samplers' returned values. No sampler or pitch formula is
+// replaced, no roll/outcome option is accepted, and no Player/script entry is loaded.
+const vm=require('node:vm'),Integrity=require('./upstream/baseline/shared/source-integrity.cjs');
+const {P,J}=require('./upstream/baseline/portable-runtime.cjs').WorldResult;
+const {check}=P;
+const FILES=['pitcher-mental-state.js','pitcher-process-state.js','pitch-sequencing.js','pitcher-catcher-tactical-integration.js','batted-ball-physical.js','batted-ball-outcome-mapping.js','pitch-pa-lifecycle.js','offensive-plate-approach.js'];
+function createProducer({onObservation=null}={}){let ticket=null,calls=0;const instrumented=[];
+ const observe=(owner,input,sample)=>{check(ticket,'DETAILED_NATIVE_RNG_TICKET_REQUIRED');check(Number.isFinite(sample)&&sample>=0&&sample<1,'DETAILED_NATIVE_SAMPLE_INVALID');ticket.draws.push({cursor:ticket.cursor++,owner,input,sample});if(onObservation)onObservation();return sample;};
+ const context=vm.createContext({__observe:observe});vm.runInContext('Math.random=()=>{throw Error("DETAILED_MATH_RANDOM_FORBIDDEN")};Object.defineProperty(globalThis,"player",{get(){throw Error("DETAILED_PLAYER_READ_FORBIDDEN")}})',context);
+ for(const file of FILES){const raw=Integrity.readVerified('engine/'+file).toString('utf8');let text=raw;
+  const re=/return stableHash\(`\$\{(RNG_NAMESPACE|PITCH_SEED_NAMESPACE|namespace)\}\|\$\{identity\}\|\$\{label\}`\) \/ 4294967296;/g;
+  let count=0;text=text.replace(re,(line,namespace)=>{count++;return 'return __observe('+JSON.stringify(file)+',`${'+namespace+'}|${identity}|${label}`,('+line.slice(7,-1)+'));';});
+  if(['pitch-sequencing.js','pitcher-catcher-tactical-integration.js','offensive-plate-approach.js','batted-ball-physical.js'].includes(file))check(count===1,'NATIVE_SAMPLER_INSTRUMENTATION_ANCHOR_DRIFT');
+  if(file==='pitch-pa-lifecycle.js'){const from='const unit=(...x)=>parseInt(hash(x),16)/4294967296;';check(text.includes(from),'NATIVE_FOUL_SAMPLER_ANCHOR_DRIFT');text=text.replace(from,'const unit=(...x)=>__observe("pitch-pa-lifecycle.js",JSON.stringify(x),parseInt(hash(x),16)/4294967296);');count++;}
+  if(count)instrumented.push({file,observations:count,changes:'return-value observation only; original hash expression retained'});
+  vm.runInContext(text,context,{filename:file});
+ }
+ const O=context.OffensivePlateApproach,T=context.PitcherCatcherTacticalIntegration;
+ function execute(state,abilities,rng){check(!ticket,'REENTRANT_DETAILED_NATIVE_PRODUCER');ticket={cursor:rng.cursor,draws:[]};calls++;
+  try{const result=O.resolveNextPitch(J.copy(state),J.copy(abilities));return J.copy({result,rng:{seed:rng.seed,cursor:ticket.cursor},draws:ticket.draws});}finally{ticket=null;}}
+ // Restore uses structural fold and original stableHash, never deterministicUnit
+ // or resolveNextPitch. Verification hashes do not allocate RNG draws.
+ function validateDraws(draws,before,after){check(before.seed===after.seed&&after.cursor===before.cursor+draws.length,'DETAILED_RNG_CURSOR_MISMATCH');
+  for(const [i,d]of draws.entries()){P.shape(d,['cursor','owner','input','sample'],'DETAILED_RNG_DRAW_SHAPE');check(FILES.includes(d.owner)&&d.cursor===before.cursor+i&&typeof d.input==='string'&&O.stableHash(d.input)/4294967296===d.sample,'DETAILED_RNG_TRANSCRIPT_MISMATCH');}return true;}
+ return Object.freeze({execute,validateDraws,OPA:O,Tactical:T,telemetry:()=>({nativePitchCalls:calls}),instrumented:J.freeze(instrumented)});
+}
+module.exports=Object.freeze({createProducer,FILES});

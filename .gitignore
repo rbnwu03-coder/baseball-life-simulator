@@ -20,3 +20,14 @@ node_modules/
 /saves/local/
 *.sav
 *.savegame
+
+# Catcher playtest: private local runs and rebuildable diagnostics
+**/.local/
+/.worktrees/
+integration/**/slot/
+integration/**/data/test-only-slot.json
+integration/**/repository.bundle
+integration/**/chrome-profile*/
+integration/**/browser-profile*/
+integration/**/*.cpuprofile
+/.backup-verify/

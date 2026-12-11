@@ -1,0 +1,17 @@
+.match-commentary{border:1px solid #aeb7aa;background:#f6f3e9;color:#233629;padding:16px;min-width:0}
+.match-commentary h2{font-size:23px;margin:3px 0 10px}.commentary-eyebrow,.commentary-kind{font-size:11px;letter-spacing:.08em;color:#50654f;font-weight:700}
+.commentary-status{font-size:13px;border-bottom:1px solid #c8cdbf;padding-bottom:10px;margin:0 0 8px}.commentary-scope{font-size:11px;line-height:1.6;margin:9px 0 0;color:#596456}
+.half-history{max-height:220px;overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable;padding:0 5px 0 0}
+.half-archive{border-bottom:1px solid #c4ccbc}.half-archive>summary{font-size:13px;padding:11px 3px;cursor:pointer;font-weight:700}.half-archive ol{list-style:none;padding:0;margin:0}
+.commentary-row{border-top:1px solid #dde1d5;padding:9px 4px}.commentary-row p{font-size:14px;line-height:1.65;margin:3px 0}.commentary-source summary{font-size:10px;color:#606c5c;cursor:pointer}.commentary-source small{display:block;font-size:10px;overflow-wrap:anywhere;padding:5px 0;line-height:1.6}.detailed-pitch p{font-size:12px}.boundary p{font-size:12px;font-weight:700}
+.commentary-live{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+body[data-commentary-primary="true"] .result-column>.latest-result,body[data-commentary-primary="true"] #art-stage-host{display:none}
+body[data-commentary-primary="true"] .half-history{max-height:355px}
+body[data-commentary-primary="false"] .match-commentary{order:4;margin-top:12px}
+body[data-commentary-primary="false"] .half-history{max-height:170px}
+/* Keep the existing detailed result/replay visible during Director playback. */
+body[data-commentary-primary="true"]:is([data-phase="execute"],[data-phase="hold"],[data-phase="complete"],[data-phase="reveal"]) .match-commentary{display:none}
+body[data-commentary-primary="true"]:is([data-phase="execute"],[data-phase="hold"],[data-phase="complete"],[data-phase="reveal"]) .result-column>.latest-result,body[data-commentary-primary="true"]:is([data-phase="execute"],[data-phase="hold"],[data-phase="complete"],[data-phase="reveal"]) #art-stage-host{display:block}
+.half-history:focus-visible,.half-archive summary:focus-visible,.commentary-source summary:focus-visible{outline:2px solid #254a36;outline-offset:2px}
+@media(min-width:1600px){body[data-commentary-primary="true"] .half-history{max-height:570px}.match-commentary{padding:23px}.commentary-row p{font-size:16px}}
+@media(max-height:760px){body[data-commentary-primary="true"] .half-history{max-height:330px}.match-commentary{padding:12px}.commentary-scope{line-height:1.4}}

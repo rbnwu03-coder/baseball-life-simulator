@@ -1,0 +1,46 @@
+{
+  "status": "PASS_FUNCTIONAL_CONTENT_PROTECTED_ADMIN_REF_DRIFT_REPORTED",
+  "runtimeDigest": "b2bffd98c23f434fce2f329cb06f3986e96e36204dc7346d999b1541216953f2",
+  "gates": {
+    "sourceIntegrity": "PASS",
+    "incrementalCommentary": "PASS",
+    "halfInningArchive": "PASS",
+    "gameplayPreservation": "PASS_NEW_EXACT_REPLAY_AND_EXPLICIT_AUTHORITY_REUSE",
+    "chromeKeyboard": "PASS_BOTH_PC_VIEWPORTS",
+    "preservationCost": "CONTENT_PASS_REFS_EQUALITY_EXCEPTION_REPORTED"
+  },
+  "newAuthoritySimulation": {
+    "score": {
+      "home": 4,
+      "away": 2
+    },
+    "apiCalls": 122,
+    "formalReceiptCount": 109,
+    "detailedPAs": 2,
+    "ledgerEvents": 135,
+    "commentaryRows": 126,
+    "compressed": 85,
+    "fullStateExact": true,
+    "saveBytesExact": true
+  },
+  "canonical3to2": "Existing official Save restored and displayed in Chrome; historical 3:2 formal simulation authority reused, not rerun.",
+  "fiveTerminalAuthority": "Unchanged Runtime and historical 0.5-A/A.1 authority reused. New pure projection checks cover all five; Groundout and Single also executed anew in Chrome.",
+  "originalA1GroundoutConditionAndDirectorUnchanged": true,
+  "gitWriteCommands": [],
+  "nextSprintStarted": false,
+  "refDrift": [
+    {
+      "ref": "refs/codex/turn-diffs/captures/1796461779251/65717a9a-9a49-4277-b98e-957ca9614b96/base",
+      "before": "f7210a6e5176071c26d8397fcf9dd7cadd65e32d",
+      "after": null
+    },
+    {
+      "ref": "refs/codex/turn-diffs/captures/1796461779251/ff1b67c6-1703-4591-acef-a802db6207b2/base",
+      "before": "f7210a6e5176071c26d8397fcf9dd7cadd65e32d",
+      "after": null
+    }
+  ],
+  "allRefsEqual": false,
+  "originalIntegrationFilesProtected": 31778,
+  "stoppedAfterDelivery": true
+}

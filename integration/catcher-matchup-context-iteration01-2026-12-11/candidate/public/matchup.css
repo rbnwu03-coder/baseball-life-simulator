@@ -1,0 +1,7 @@
+body[data-ui=decision-hierarchy] #matchup-context{flex:none;border:1px solid #47696b;border-left:3px solid #65e4d1;background:#102631;padding:10px 12px;font-size:12px;min-width:0}
+#matchup-context h2{font-size:14px;color:#9be2d6;margin:0 0 5px}
+#matchup-context p{margin:4px 0;line-height:1.5;overflow-wrap:anywhere}
+#matchup-context summary{cursor:pointer;padding:5px 2px;color:#d9f35b;min-height:28px}
+#matchup-context details>div{max-height:125px;overflow:auto;scrollbar-width:thin;padding:0 5px 3px}
+#matchup-context details[open]{border-top:1px solid #47696b}
+@media(min-width:1600px){body[data-ui=decision-hierarchy] #matchup-context{padding:12px 16px;font-size:14px}#matchup-context h2{font-size:16px}#matchup-context details>div{max-height:180px}}
