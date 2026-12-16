@@ -1,0 +1,8 @@
+{
+  "status":"FAIL_NEW_TEST_CONTRACT_ASSUMPTION",
+  "failedAssertion":"runtime.cjs line 58: worldResultCount expected 1, observed 0",
+  "lastProgress":{"step":100,"inning":9,"half":"上","officialCommandsCompared":101},
+  "observed":"All per-command deep official-state comparisons before the final assertion passed. The loop reached completed=true, then the unsupported World count expectation failed. Final Save equality assertions had not yet run, so this attempt is not recorded as a full PASS.",
+  "contractEvidence":["Imported match-game-record.js finalize sets record.status=final, record.result and finalizedAtEventId","Imported bip-flow-runtime/factory.cjs finalizes through original Native engine and committed flow; it does not dispatch a World career result"],
+  "correction":"Assert one official gameEnd, final GameRecord, exact original World results and full official state/Save equivalence. No expected baseball result, algorithm or historical test changed. Rerun from normal initialization."
+}

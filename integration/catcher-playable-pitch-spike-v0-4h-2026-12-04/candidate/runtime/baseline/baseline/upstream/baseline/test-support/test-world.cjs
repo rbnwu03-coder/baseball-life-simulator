@@ -1,0 +1,24 @@
+'use strict';
+// Explicit TEST ONLY genesis/capability wiring. No Match state or outcomes are fixtures.
+const fs=require('node:fs'),path=require('node:path'),{Session,WorldResult:W}=require('../portable-runtime.cjs');
+require('../portable-runtime.cjs').integrity.verifyDistribution();
+const A=W.A,C=require('../foundation/capability-schema.js'),definition=require('./world-definition.json');
+const binding=Object.freeze({authorityVersion:A.VERSION,catalogId:'TEST_ONLY:professional-s4.1-capability-authority',catalogVersion:'0.3'});
+function worldRequest(host,type,data){const w=host.inspect().world;return {scope:host.scope(),commandId:'fixture:world-action:'+w.calendar.clock.sequence,expectedSequence:w.calendar.clock.sequence,sourceRef:'TEST-ONLY:s2-host',type,data};}
+function setup({seed=25,label='A'}={}){
+ const counts=new Map(),calls=[],refs=definition.data.persons.map(p=>p.ref),personByRef={};
+ function allocateId(kind){calls.push(kind);const n=(counts.get(kind)||0)+1;counts.set(kind,n);const value='s3-test-S41-'+label+':'+kind+':'+n;if(kind==='person'&&refs.length)personByRef[refs.shift()]=value;return value;}
+ const scope=A.issueScope(allocateId),host=Session.createHost({expectedScope:scope,sourceBinding:binding,allocateId});host.newGame(W.J.copy(definition.data),{creationSourceRef:'TEST_ONLY:existing-S3-professional-identities-new-0.3-world-no-migration'});
+ const bytes=fs.readFileSync(path.join(__dirname,'capabilities.json')),fixture=JSON.parse(bytes);
+ const catalog={version:C.SOURCE_VERSION,schemaVersion:C.VERSION,sourceType:fixture.sourceType,scale:fixture.scale,scope:host.scope(),artifactRef:fixture.artifactRef,artifactVersion:fixture.artifactVersion,artifactFileSha256:require('../shared/platform.cjs').sha(bytes),entries:fixture.entries.map(row=>({sourceEntryId:row.sourceEntryId,personId:personByRef[row.fixturePersonRef],data:Object.fromEntries(Object.entries(fixture.fields).map(([group,fields])=>[group,Object.fromEntries(fields.map((field,i)=>[field,row[group][i]]))]))}))};
+ catalog.contentSha256=C.sourceDigest(catalog);C.validateSourceBody(catalog,scope);const admission=host.dispatchWorld(worldRequest(host,'admit-capability-source',{catalog})),source=host.inspect().world.capabilitySources.find(s=>s.eventId===admission.eventId);
+ for(const row of source.body.entries){const prior=C.latest(host.inspect().world,row.personId);host.dispatchWorld(worldRequest(host,'revise-capability',{personId:row.personId,expectedCapabilityRevision:prior?.revision||0,capabilitySourceId:source.capabilitySourceId,sourceEntryId:row.sourceEntryId}));}
+ let w=host.inspect().world;host.dispatchWorld(worldRequest(host,'create-schedule',{scheduledDay:3,homeClubId:w.clubs[0].clubId,awayClubId:w.clubs[1].clubId,venueId:w.venues[0].venueId,rulesetId:w.rulesets[0].rulesetId,status:'confirmed',reason:'TEST_ONLY:capability projection; no Runtime'}));host.dispatchWorld(worldRequest(host,'advance-time',{seasonDay:3}));w=host.inspect().world;
+ const teams=['home','away'].map((side,i)=>{const clubId=w.clubs[i].clubId,roster=w.rosterRevisions.filter(r=>r.clubId===clubId).at(-1),members=w.memberships.filter(m=>m.clubId===clubId&&m.registration.duty!=='staff'),starting=definition.assignments[side].map(a=>({personId:personByRef[a.ref],position:a.position}));
+  return {clubId,worldRosterRevisionId:roster.rosterRevisionId,entries:members.map(m=>{const a=starting.find(a=>a.personId===m.personId);return {personId:m.personId,membershipId:m.membershipId,registrationId:m.registration.registrationId,registrationRevision:m.registration.revisions.at(-1).revision,eligiblePositions:[a?.position||(m.registration.duty==='pitcher'?'P':'C')],availability:'available',eligibilitySourceRef:'TEST_ONLY:existing-S3-eligibility-declaration',capabilityRevisionId:C.latest(w,m.personId).capabilityRevisionId};}),activeLineup:starting.map((a,i)=>({slot:i+1,...a})),benchPersonIds:members.filter(m=>!starting.some(a=>a.personId===m.personId)).map(m=>m.personId)};});
+ host.prepare({scope,scheduleEntryId:w.schedule[0].scheduleEntryId,expectedScheduleRevision:1,rulesetVersion:W.R.RULESET_VERSION,sourceRef:'TEST_ONLY:explicit-roster-capability-pins',teams});
+ const request={scope,scheduleEntryId:w.schedule[0].scheduleEntryId,expectedScheduleRevision:1,expectedRosterRevisionId:host.inspect().preparation.revisions.at(-1).rosterRevisionId,sourceRef:'TEST_ONLY:professional-capability-projection'};
+ return {host,runtime:host.createRuntime({request,seed}),request,identity:{calls},binding,scope};
+}
+function next(r){const m=r.inspect();return r.submit({commandId:'case:'+m.simulationSeed+':'+Object.keys(r.receipts()).length,type:m.outs===3?'advanceHalfInning':'advanceCompressedPlateAppearance',matchId:m.id,expectedEventSequence:m.simulationLog.length,sourceDigest:m.professionalSource.digest,expectedState:r.expectedState(),strategy:{classification:'EXPLICIT_TEST_HOST_STRATEGY',mode:'nativeAutomatic'}});}
+module.exports={setup,next,binding};

@@ -1,0 +1,27 @@
+{
+  "version": "professional-target-zone-contract/0.1",
+  "revision": 1,
+  "reference": "TEST_ONLY:user-authorized-nine-directional-target-semantics-2026-11-28",
+  "authority": "USER_SPRINT_5_0C_Z_TARGET_UI_SEMANTICS",
+  "scope": "EXISTING_APPROVED_TEST_ONLY_EMPTY_BASE_FIRST_PA",
+  "productionEligible": false,
+  "stance": "R",
+  "frame": "batterRelative",
+  "precision": "NATIVE_CATEGORICAL_HV_CLASS_BAND_ONLY",
+  "bandPolicy": "NATIVE_CLASS_DERIVED_NOT_GUARANTEED_STRIKE",
+  "nativeInputModel": "pitch-target-intent-v1",
+  "nativeActualFrame": "fixedRHBReference",
+  "inputSourceRuntimeDigest": "0f6b8602de7239fe5deb636cfb60b5474bdf7b3af125ec6419fac931c2050654",
+  "screen": {"bats":"R","rows":["high","middle","low"],"columns":["inside","middle","away"]},
+  "zones": [
+    {"id":"high-inside","horizontal":"inside","vertical":"high","label":"高內角"},
+    {"id":"high-middle","horizontal":"middle","vertical":"high","label":"高中央"},
+    {"id":"high-away","horizontal":"away","vertical":"high","label":"高外角"},
+    {"id":"middle-inside","horizontal":"inside","vertical":"middle","label":"中內角"},
+    {"id":"middle-middle","horizontal":"middle","vertical":"middle","label":"正中央"},
+    {"id":"middle-away","horizontal":"away","vertical":"middle","label":"中外角"},
+    {"id":"low-inside","horizontal":"inside","vertical":"low","label":"低內角"},
+    {"id":"low-middle","horizontal":"middle","vertical":"low","label":"低中央"},
+    {"id":"low-away","horizontal":"away","vertical":"low","label":"低外角"}
+  ]
+}

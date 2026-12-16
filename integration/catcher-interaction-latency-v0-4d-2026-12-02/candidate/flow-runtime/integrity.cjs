@@ -1,0 +1,4 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),root=path.resolve(__dirname,'..'),sha=x=>crypto.createHash('sha256').update(x).digest('hex');
+function verify(){const bytes=fs.readFileSync(path.join(root,'foundation-manifest.json'));if(sha(bytes)!==require('../foundation-pin.cjs').manifestSha256)throw Error('FOUNDATION_MANIFEST_DRIFT');const m=JSON.parse(bytes);for(const row of m.files){if(!/^(?:flow-runtime|reception-runtime|strikeout-runtime)\/(?:native\/)?[a-z-]+\.(?:cjs|js|json)$/.test(row.file)||sha(fs.readFileSync(path.join(root,row.file)))!==row.sha256)throw Error('FOUNDATION_SOURCE_DRIFT:'+row.file);}if(require('../zone-runtime/index.cjs').integrity.digest()!==m.g1RuntimeDigest)throw Error('G1_BASELINE_DRIFT');return m;}
+function runtimeDigest(){return sha(JSON.stringify(verify()));}module.exports=Object.freeze({verify,runtimeDigest,digest:runtimeDigest,acceptsRuntimeDigest:x=>x===runtimeDigest()});

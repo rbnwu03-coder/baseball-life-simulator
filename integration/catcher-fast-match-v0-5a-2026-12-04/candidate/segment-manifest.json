@@ -1,0 +1,1398 @@
+{
+  "version": "fast-match-runtime-vertical-slice/0.5-A",
+  "legacyRuntimeDigest": "9c4ab4dac88b52a7e5b5db87170204671265eb508b54c5ea6510d8d00356f721",
+  "files": [
+    {
+      "file": "baseline.cjs",
+      "sha256": "57081a1460cccb8092e315e0e99ede11cae45aec3dcbf710e70241025c72b8a8"
+    },
+    {
+      "file": "bip-flow-runtime/bridge.js",
+      "sha256": "7a79619e93d25e5bdd9d355435c18dc85b27cad48dfcec22a441dc2533d9444c"
+    },
+    {
+      "file": "bip-flow-runtime/engine.cjs",
+      "sha256": "dbba1febc711ba21aa5d0fb331446d385dcb5f1cf4f33392792d3c0e0198993b"
+    },
+    {
+      "file": "bip-flow-runtime/factory.cjs",
+      "sha256": "15b12549f42a48ccd26795718416b11c1cf163741adabd0c2ffdaedc141dfa6e"
+    },
+    {
+      "file": "bip-flow-runtime/handoff.cjs",
+      "sha256": "8cc025a5828fb4bc24e1860a23115618e44dd88b2980e2641a85f99a70328798"
+    },
+    {
+      "file": "bip-flow-runtime/integrity.cjs",
+      "sha256": "bb7dc12dd83c2334f543d9327200c999427b7e60d79fd201e6bc7b0625ad7910"
+    },
+    {
+      "file": "bip-flow-runtime/lifecycle.js",
+      "sha256": "a6c0f47222625f6250a15fc7759a8ae4c17e2834b3db9e347ff0798218e7e725"
+    },
+    {
+      "file": "bip-flow-runtime/provenance.cjs",
+      "sha256": "b6b636c29e17a2f9d348137256dd37f563232e71c310b2654a0e62a1062e478d"
+    },
+    {
+      "file": "bip-flow-runtime/record-identity-admission.cjs",
+      "sha256": "217c646b0ee30ab65316879413e3283301736a1ca267968f326bd8b90a34570f"
+    },
+    {
+      "file": "bip-flow-runtime/snapshot.cjs",
+      "sha256": "a1a3e2096ff05a91bd6bee359f9b19bd930f2665ea5581225f7cc8735aefd78f"
+    },
+    {
+      "file": "bip-host.cjs",
+      "sha256": "4fb0416a16334cd9bc2f2ea976b15fd16ac3ad946f3e61b4c6629ab0c8afedd6"
+    },
+    {
+      "file": "bip-manifest.json",
+      "sha256": "09e06d55799e248bb6cf915d7fe996a8ebdfdf10320f12c6e0093b8ade7e4f67"
+    },
+    {
+      "file": "bip-observation.cjs",
+      "sha256": "eb81e3ce08fa04ff8f72eb81fc3d789a0019544c94fa1233e48eddd44b4d4233"
+    },
+    {
+      "file": "bip-pin.cjs",
+      "sha256": "5ada2275e7c92ec59dd2571eb82644a387e076259a3657c47f15fb7a1653b08b"
+    },
+    {
+      "file": "bip-reception-runtime/adapter.cjs",
+      "sha256": "980c634acbd9f6034c54a4cd86fc0ed2e14a1aa1549befa17e493f62e83fa062"
+    },
+    {
+      "file": "bip-reception-runtime/record-identity.cjs",
+      "sha256": "94519fc2286e9c9b1b963ecb11901e23bb0922cdb3dd7cfd2e8bfb823b3895c0"
+    },
+    {
+      "file": "bip-runtime/approval.json",
+      "sha256": "7c77603d2bc6b1afc3d47a5361977a02b9971819b93e68f34aa605819252fd93"
+    },
+    {
+      "file": "bip-runtime/authority.cjs",
+      "sha256": "25777bf80826d3706942a57aed0bf24aff9f1f05e0b04acc7187e41b59579c21"
+    },
+    {
+      "file": "bip-runtime/bip-terminal.cjs",
+      "sha256": "379db06f5c0d89dee569cf93293e85c4013762b32339e4a5d635ec8ddd9c72e3"
+    },
+    {
+      "file": "bip-runtime/candidate-once.cjs",
+      "sha256": "b43a5217da43b535286de0017ded1746ffe0a87b0cb94f48985eed7666092e26"
+    },
+    {
+      "file": "bip-runtime/caught-terminal.cjs",
+      "sha256": "39569f2d5f3b60a4fbec1b8d77ef3f6e562c564d4d9befeed94024b50e4aecb5"
+    },
+    {
+      "file": "bip-runtime/contract.cjs",
+      "sha256": "c5d04f482c86236a8fffcf8126485ecaab7ec17d8dcc010eee31d589829df98a"
+    },
+    {
+      "file": "bip-runtime/defense-source.cjs",
+      "sha256": "c7307dd763f2bcabeaf1548c6e8d008d966dc554ef5d22e40f437453f67f3249"
+    },
+    {
+      "file": "bip-runtime/first-host.cjs",
+      "sha256": "d0fec96147c5517c05b63a69238be024822e027b923d8896f729326fb61cb0a9"
+    },
+    {
+      "file": "bip-runtime/first-source.cjs",
+      "sha256": "be1664feceadb0db09acc714547e1b083da891cd57be4a10a6ed3ad6e4be0a90"
+    },
+    {
+      "file": "bip-runtime/groundout-identity.cjs",
+      "sha256": "313bcf2909005dc8f31ed18e87e1d94f0bc414c7cda0f1c3b2997d7d1381f943"
+    },
+    {
+      "file": "bip-runtime/groundout-terminal.cjs",
+      "sha256": "d9ec05459f1999e69cddc0df3a108ed89e4fe8c9ef72abdb334f1bd4bc7d2ff0"
+    },
+    {
+      "file": "bip-runtime/half-inning.cjs",
+      "sha256": "da10957d4f8ae441d053484b86a0c95f5a53ad6aeb8cfa7ad7f74fba8494768d"
+    },
+    {
+      "file": "bip-runtime/host-api.cjs",
+      "sha256": "bb8b82545234713fed400a3841aeaaba87af8cc8ae39c2c3b0f7709f61df1125"
+    },
+    {
+      "file": "bip-runtime/host.cjs",
+      "sha256": "45a0ae4397969164bcc714bc6feed3feea5af6055cdc88e2eb5c7c6f943c4198"
+    },
+    {
+      "file": "bip-runtime/index.cjs",
+      "sha256": "92615048a4044ab80e46b7eb8d008d9d23f106b82dd9b9fe2d3bce49cfce1aac"
+    },
+    {
+      "file": "bip-runtime/integrity.cjs",
+      "sha256": "824dfcf7e9c0140966a4bf094e134a6c77a4d4e6eef29e6f3f3fa4068c7da34a"
+    },
+    {
+      "file": "bip-runtime/live-record.cjs",
+      "sha256": "02acf04980e5f1ca078468b03951fe30effd621d85cc4faf2cd571f349bb4361"
+    },
+    {
+      "file": "bip-runtime/live-source.cjs",
+      "sha256": "ea0e5ea14959a58e2881fc6ae079e38ccf21f6f775a07f89d9c76695179bce7a"
+    },
+    {
+      "file": "bip-runtime/live-transaction.cjs",
+      "sha256": "6766e299a04ff3fade1807d199b022f2e945f407594ca0f634e379e6bbdbd39b"
+    },
+    {
+      "file": "bip-runtime/native/offensive-plate-approach.js",
+      "sha256": "c30c21bf9b0c73a1f6a44cb5927e69da0850cea7d4f8d40be6f365a2192f21fc"
+    },
+    {
+      "file": "bip-runtime/native/pitcher-catcher-tactical-integration.js",
+      "sha256": "de167c0d7778966a0a68b5f96d8ebc45578c7513ef70e62a4786743f5fbcadea"
+    },
+    {
+      "file": "bip-runtime/producer.cjs",
+      "sha256": "4ca6d7b4626330c24b6ff977caa61d51b57ec352ea881f12c31437b07e2ca1f1"
+    },
+    {
+      "file": "bip-runtime/record.cjs",
+      "sha256": "086d16d5cdb77b7732855cbd0e751afbf1ef483bd64fbb95741f9c39dd8368fd"
+    },
+    {
+      "file": "bip-runtime/repertoire.cjs",
+      "sha256": "8f03cc4819b21c2514adf8f42c16b879d90d9707e4e8ccc021c584273a13f028"
+    },
+    {
+      "file": "bip-runtime/segment-host.cjs",
+      "sha256": "07b156f294eabd220a0830c704fc9acbfbb3d676b0ed4ef4b3f6f38d26c55943"
+    },
+    {
+      "file": "bip-runtime/segment-registry.cjs",
+      "sha256": "0b68b9678110af23dbd4c2074db37739ae720fdba2d1e31189ef69b73d235070"
+    },
+    {
+      "file": "bip-runtime/segment-source.cjs",
+      "sha256": "5b2bb693d2cfbbe6da5e75f9424e612d13f4803a87497b6a9515d5d9ae00aa1d"
+    },
+    {
+      "file": "bip-runtime/single-terminal.cjs",
+      "sha256": "a7acb5cedafc5a9a8850edff64fb515e0b6c857c667e7e02a830912d5afc8a6f"
+    },
+    {
+      "file": "bip-runtime/target-semantics.json",
+      "sha256": "042c5832241e08523ab091029f6462ce09df286bacd747a92e269fae1ce82b44"
+    },
+    {
+      "file": "bip-runtime/targets.cjs",
+      "sha256": "d6e558a9d137f43f5714e5cae6f919337773a501545f00577fea20c5d1472a2c"
+    },
+    {
+      "file": "bip-runtime/terminal.cjs",
+      "sha256": "599ca65bb8dcf135c6165d15e617edf4c041593a372c7de11386f7de580884f4"
+    },
+    {
+      "file": "bip-runtime/verify-ground-pitch.cjs",
+      "sha256": "3158789f3d5ec2da79f9eee667682d535659c2ebbe1bcc88f55ef6a4e3599952"
+    },
+    {
+      "file": "bip-runtime/walk-terminal.cjs",
+      "sha256": "3b8a3d2689be67d230835061f4f8feaab246123eba32e77ff80b2e35a9f0dc32"
+    },
+    {
+      "file": "bip-server.cjs",
+      "sha256": "56990e1f31d941909ae0ee1a191bfe93e0fc06daa01ba3d94b3f9f6405b8e4c0"
+    },
+    {
+      "file": "compat-g.cjs",
+      "sha256": "9abe44416373d00f7f136efd3b86f37b2259a667a6e7f3a8d65ed2f8e32c8213"
+    },
+    {
+      "file": "compat-h.cjs",
+      "sha256": "6a2a41f12cd89b876d04327d676cc220de7e396858880f5b2e1739d27e6dd4fb"
+    },
+    {
+      "file": "compat.cjs",
+      "sha256": "4ff43e89c6f762e56a332e5864f707d5b40a9acacee24fe1d2e714e76f534a9d"
+    },
+    {
+      "file": "fixture/bip-setup.cjs",
+      "sha256": "cccbb620000b87583a474d80127097c976fcab48da51fc1772777ff956c145af"
+    },
+    {
+      "file": "fixture/initialize.cjs",
+      "sha256": "1b9b7191b18a4a2464b28bfc02f4c1f4b71e4514f77751251c3ee866a0956e93"
+    },
+    {
+      "file": "fixture/prepare-bip.cjs",
+      "sha256": "05eb51dff4929dd65323b81e74d3a14523879537b4633db433697e85ba5f01f7"
+    },
+    {
+      "file": "fixture/prepare-repertoire.cjs",
+      "sha256": "577e426500706b356657e7a467f23ae769d5566636a747049829639024e48d1d"
+    },
+    {
+      "file": "fixture/prepare-strikeout.cjs",
+      "sha256": "77562ae272d1d6e77fc5f8f52527c56f231ea8ed249652133981674bc87e8655"
+    },
+    {
+      "file": "fixture/prepare-type.cjs",
+      "sha256": "9886bc371bd53582582fd79347c05e405002c8512fba0c71fa36fe8c006bedf0"
+    },
+    {
+      "file": "fixture/prepare-zone.cjs",
+      "sha256": "5f492fcb71ef8eb5e4802805f8afa277481e5bdb5dcc25e4c86168696ff3635e"
+    },
+    {
+      "file": "fixture/repertoire-setup.cjs",
+      "sha256": "2d7385805edf83778d0f7e24c5e7edbc0ca0c60d182af2570a7ebfc7989bebcd"
+    },
+    {
+      "file": "fixture/setup.cjs",
+      "sha256": "fe6479bb2bb527fb8e892623550883652a67182fb998b9eeb78a7c18553e7d67"
+    },
+    {
+      "file": "fixture/strikeout-setup.cjs",
+      "sha256": "4353a29ac48629345d110e0fb8c81821253e45254eea4d7f0d8bf9d0b55b0f25"
+    },
+    {
+      "file": "fixture/type-setup.cjs",
+      "sha256": "52b9bca696cfa30443c441c634963682b662e074a08ebf870a1c16c2b336c29f"
+    },
+    {
+      "file": "fixture/zone-setup.cjs",
+      "sha256": "9538a00f3a5cab4e8115c05889b007d3d1b289b06eb874c9f0b1ed7a2b95e2b6"
+    },
+    {
+      "file": "flow-runtime/bridge.js",
+      "sha256": "7a79619e93d25e5bdd9d355435c18dc85b27cad48dfcec22a441dc2533d9444c"
+    },
+    {
+      "file": "flow-runtime/engine.cjs",
+      "sha256": "114280be47869886019044e608fee599b6c00323dada0a98cdf8dde43982b6d4"
+    },
+    {
+      "file": "flow-runtime/factory.cjs",
+      "sha256": "25558464a2f6ee03fd571ad55f114fa9a0c4bd5bd624e7c1aaaa2780a8ea56f6"
+    },
+    {
+      "file": "flow-runtime/handoff.cjs",
+      "sha256": "9bebc135c35f63f4b74ca2bba3f8e8c76a73209c1542d52c72a03d89c968c26e"
+    },
+    {
+      "file": "flow-runtime/integrity.cjs",
+      "sha256": "d06329f3d05a9be0d8359b5c8315f3a7595f7152013f27c3682361ca0e60e79c"
+    },
+    {
+      "file": "flow-runtime/lifecycle.js",
+      "sha256": "c56c87ace20b45bd2d2e37d5bbe6162f6ff6a02a315a97f3439ed177c279e4ea"
+    },
+    {
+      "file": "flow-runtime/provenance.cjs",
+      "sha256": "4bcd7f8aa4c5bb4dbc9bb2c3ce3add2559d04afdfb731ef0a96124b5955a89e2"
+    },
+    {
+      "file": "flow-runtime/snapshot.cjs",
+      "sha256": "0fb63f049b9681566ff406d1fc8b891218c35e153c12c660b1742c1de3a4cc78"
+    },
+    {
+      "file": "foundation-manifest.json",
+      "sha256": "e7d00fbd78380c5eea43a6b628c0d19a243e0be4361a3becf50cd6fa9128b59a"
+    },
+    {
+      "file": "foundation-pin.cjs",
+      "sha256": "7d31af5323a7eebd6b1e0f7d7b2823da0fe53821037124d9f599d7b6a0e88860"
+    },
+    {
+      "file": "host.cjs",
+      "sha256": "5760296e97e05ef020a8dd397a559a7f2767c8bc67cdf75b0b2514634c12d3fe"
+    },
+    {
+      "file": "observation.cjs",
+      "sha256": "b3420fc6d748e215a6def699a6b0dca65b3b7c729ca65ec75c820e44f9ee7fe4"
+    },
+    {
+      "file": "performance.cjs",
+      "sha256": "eaaac966153c6419d4c5d1278d257d42f78e95ac91105b10e5bed733d3f76f9b"
+    },
+    {
+      "file": "previous.cjs",
+      "sha256": "913733e1dc24062913c459c07db00477d90545180f4aa79263309cad536f48d5"
+    },
+    {
+      "file": "public/app.css",
+      "sha256": "de658cced003f645d8e4bd12b6e0d3de93ea8972c3a47a7b1323e91ffe222fef"
+    },
+    {
+      "file": "public/app.mjs",
+      "sha256": "330bf6bf33c4d8dd4818df49bf58af7bbd0e1229b778f3004ce8894d81af2bbf"
+    },
+    {
+      "file": "public/director.mjs",
+      "sha256": "af60535886daade8922a001259179beee86670624ffddd88c91109ebd54970cf"
+    },
+    {
+      "file": "public/four-screen.css",
+      "sha256": "0bd3014d3e74310a3b51c0d8e838a15b489b6045df7b5bc1a63c6145e825aca8"
+    },
+    {
+      "file": "public/index.html",
+      "sha256": "7cb1ee6d88a42406d2c9922daab45fdc1ec359c882235c5cd56a25ab017fd6f8"
+    },
+    {
+      "file": "public/preview-stage.mjs",
+      "sha256": "3f1ac7e155f4f8735546d8f8ae7a7caab1974931c5e90d325cbba3c281db6c93"
+    },
+    {
+      "file": "public/preview.html",
+      "sha256": "ec5a82747849c05de1bff412a0355a94f9b413b39b4977a16dc0c84d2535c5e0"
+    },
+    {
+      "file": "public/preview.mjs",
+      "sha256": "12edf887dd977b50e85dc1838a2868fe124d1bee995906818937643c127754fb"
+    },
+    {
+      "file": "public/shell.mjs",
+      "sha256": "59cf1f30fa49af94fd739daf47fd90496e4951be9112b164f32bd2fbcb18a173"
+    },
+    {
+      "file": "public/stage.svg",
+      "sha256": "20ca38eb31de8dc02feb8ef8b72b8806f487589c9d065c2e301218a925167824"
+    },
+    {
+      "file": "read-scope.cjs",
+      "sha256": "4bff688417f9f656e2dfb6999f13fdec42f5e88865d43d5bad1d2ce3435bffe0"
+    },
+    {
+      "file": "reception-runtime/adapter.cjs",
+      "sha256": "be548f08453c85a51f84a68b57ef8a4c45eb9ed6276ec4ed25083f49ef3a8f90"
+    },
+    {
+      "file": "reception-runtime/record-identity.cjs",
+      "sha256": "94519fc2286e9c9b1b963ecb11901e23bb0922cdb3dd7cfd2e8bfb823b3895c0"
+    },
+    {
+      "file": "repertoire-runtime/approval.json",
+      "sha256": "7c77603d2bc6b1afc3d47a5361977a02b9971819b93e68f34aa605819252fd93"
+    },
+    {
+      "file": "repertoire-runtime/authority.cjs",
+      "sha256": "84f6923d89226a48df040a364c37c79038ff4555d11f467833e4d939576f0e09"
+    },
+    {
+      "file": "repertoire-runtime/contract.cjs",
+      "sha256": "22b8923fc280edb8cc476b5a16425ab258adc5bf407fd5637da773035cc82f91"
+    },
+    {
+      "file": "repertoire-runtime/host-api.cjs",
+      "sha256": "11a2a20c50d2ccb93ecc6bda1e9b8ea80a57d4e24ccc9cb2510d66fe789c457e"
+    },
+    {
+      "file": "repertoire-runtime/host.cjs",
+      "sha256": "186046532e78a4d22927db2c181f7b71c6a30b71aa8a8d1d4dca288c2b58d854"
+    },
+    {
+      "file": "repertoire-runtime/index.cjs",
+      "sha256": "5f8ba304057039a05b86864b3073239b9ca600ee2fd930f262f1aa50730d9670"
+    },
+    {
+      "file": "repertoire-runtime/integrity.cjs",
+      "sha256": "64ff99343b846848add58948f5ce1d583afbfc7aa2080f610034ca0e47bc5a37"
+    },
+    {
+      "file": "repertoire-runtime/manifest.json",
+      "sha256": "848b802bb8de2f25a8fe5efab1be7f735a3f0d26ea77642d6776c78c6a8afd68"
+    },
+    {
+      "file": "repertoire-runtime/producer.cjs",
+      "sha256": "231736fbe76db919ca8ea1a8ca01892292b7d4e7e1117b3eb19b583b479cd222"
+    },
+    {
+      "file": "repertoire-runtime/record.cjs",
+      "sha256": "d4084c55202796988eb0ac4f757ec841556c073af846d766e3294b92a20d2d0d"
+    },
+    {
+      "file": "repertoire-runtime/release-pin.cjs",
+      "sha256": "bfdbb6b7f9a517164c6bd5997e35d8f68f98707a26b40625b19fab9eab082e5f"
+    },
+    {
+      "file": "repertoire-runtime/repertoire.cjs",
+      "sha256": "e2ed28a83748caaa7e32555a52aef7ec7208140fe0abb4ce87a7ab421a65311c"
+    },
+    {
+      "file": "repertoire-runtime/terminal.cjs",
+      "sha256": "ec604b8f6ffb7affbe2855b5848be6ca740bce914339c8fceb9a09710fb9f72a"
+    },
+    {
+      "file": "runtime/authority.cjs",
+      "sha256": "d04edd90583c3cfa6ebc893fac18a805c57acf6068e040366855652e245a66fb"
+    },
+    {
+      "file": "runtime/baseline/authority.cjs",
+      "sha256": "a8cfcae1dad37f72b38d3ba71569ad6dc546726e12e9442c8b83177b54892e3d"
+    },
+    {
+      "file": "runtime/baseline/baseline/contract.cjs",
+      "sha256": "bf4af1b3e78f5f69c910f25d9d5aaf12ccaf60d964c89cb64322d4b3e040e93f"
+    },
+    {
+      "file": "runtime/baseline/baseline/host.cjs",
+      "sha256": "4ec55ecaad2dce8a25ea131b73c673ad0a05c2f2a84472d00d5dbbb5ad719215"
+    },
+    {
+      "file": "runtime/baseline/baseline/index.cjs",
+      "sha256": "b66db75b3c9061272ceb1ea36b1323df6ec2fdc341ea818bfbf0cb9ef97da0c7"
+    },
+    {
+      "file": "runtime/baseline/baseline/integrity.cjs",
+      "sha256": "8c73e9868f86bc751d3c6e2bf10aaa8e4404e320c8d1b503a9017e0a4b425a78"
+    },
+    {
+      "file": "runtime/baseline/baseline/manifest.json",
+      "sha256": "d17ced8bbfb7f34e0bfdc64928b4f605708945d3515a5b8532a6d04ae4564b82"
+    },
+    {
+      "file": "runtime/baseline/baseline/producer.cjs",
+      "sha256": "37503f0a2a6b034958823e25f73934023645d3a2d9e97ed2cb0c914b77b33f3a"
+    },
+    {
+      "file": "runtime/baseline/baseline/record.cjs",
+      "sha256": "c666785a119deb85c628aeb5f7998d39913252c209cbda86eb2f1e47e3a25638"
+    },
+    {
+      "file": "runtime/baseline/baseline/release-pin.cjs",
+      "sha256": "576f7d18c21cc8c3340798f9a7d90965115900775c730b147c4abf1ee5f44bf6"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/bin/runtime.cjs",
+      "sha256": "0c52b85869edc41addf9a30fa7054df2a45fe51880c4145cb9a98afad282cb38"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/core/provenance.js",
+      "sha256": "646581f36a30338edf6e61a31695d160eaff31a7ef88d271d5cc6fe2c1785a00"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/ai-plate-appearance-outcome.js",
+      "sha256": "20c847305711103e20a3409a761de0a1601ee735fd8605c878ca754c21d299a4"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/baseball-defense-prototype.js",
+      "sha256": "3fea86df174a2ad707d48ef3d55d40addc554a6707242580dd5cc50935afa142"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/baseball-gameplay-integration.js",
+      "sha256": "ee9276244e722e52623f67cbe7184f9d934b3cfad106ac7bf23e48833cd7b8be"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/baseball-gameplay-prototype-utils.js",
+      "sha256": "5db144e765f2657a849f41153ef6069b9568c11257258765e9887ed3a92c9d0d"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/baseball-offense-prototype.js",
+      "sha256": "298c426c7762003226de34667a86af11680f6db0bdb2cc02bcbb947f67194f99"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/baseball-training-resolver.js",
+      "sha256": "d4813e7355c7a19e9b106807c5cf812bb0869f45a7857c04d10804f2b6cc02ef"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/batted-ball-fly-ball-defense.js",
+      "sha256": "58b0bc5ef4c1c697342582753bae0e08f73695f24eba975fb626db1465fa6068"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/batted-ball-ground-defense.js",
+      "sha256": "90c283242c424734bb487baba46c20e0b32098755fc8f5af5c770cda98d1cb50"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/batted-ball-line-drive-defense.js",
+      "sha256": "b302a4ce84762b9ddca2e354bd21978dae8dd6fb85131bb361d42128ca71a47d"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/batted-ball-outcome-mapping.js",
+      "sha256": "bbe408262284a2725fd3487d9da58f9bf48d61c8cc8070d77904fcc36ff35c1c"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/batted-ball-physical.js",
+      "sha256": "4795b47aadbf5ad92694dcabe4094559bf5be4e44e6aa0b37a5fcbfe42fc5d1c"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/batted-ball-tag-up-execution.js",
+      "sha256": "6d6fc27413f4fa684ff7a6f975f6bcf2502cdd341b68f8ef214486b3208744ed"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/batter-anticipation.js",
+      "sha256": "7142221bf7253ee678e22d1fd156080b9ac2d866ff88f21cf88af677abc74162"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/boot-order.json",
+      "sha256": "671910be92763b6070c177b64e3eb302cb6e329cb93fa332d50edd897a5f5a88"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/bunt-continuation-match.js",
+      "sha256": "1ab94c2c1ada1b298abad9bdf31845f31884d24b2378d712a7ce3eb8bf2a51e8"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/bunt-continuation-realization.js",
+      "sha256": "8f1ed2ee050d6bfb03bfe9cd179f4920adddb52de1ac3f05bcfabe42267751bb"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/career-age22-outcome-resolver.js",
+      "sha256": "cec047ca4d717d7ba2aaf1a7db8f5575962c104193a54aacf3c8a3442153a516"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/career-development-progression.js",
+      "sha256": "175670636c4d0fd17b02c0f219e4d78cb6bf2b704354b4276b26881b0fbac633"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/career-development-runtime-resolver.js",
+      "sha256": "f1d220afdda68f11e27613d6e586cad3ba994a4e3858f028faf17904a5aae14b"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/career-save-admission.js",
+      "sha256": "7fa2fba90d2f83d50de3927c45cc83c5d969673381b0f409370a9c9949ae8bd3"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/career-spine-contract.js",
+      "sha256": "6ff5718cd44968579a1a81c48650b765800bc53ddd419d5c1a13df11d31396c9"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/career-transition-commit.js",
+      "sha256": "f959250e74624b5513ced0c4bf4dca30ec5ce861e69628a6042c0148f2782c4f"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/career-transition-progression.js",
+      "sha256": "60f3e80ba15f61813cd6405c9b6d854a7c6a002f6da45270c9823ca585e57287"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/career-transition-resolver.js",
+      "sha256": "380d6e73325d4a26e2be44062059161752d9a4c0f0e7be504d4911f6bccdfa72"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/career-transition-runtime-resolver.js",
+      "sha256": "caee6f44887554306544b70dc8e6c214cefc6fc413127c3b192902cf82d0c62e"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/coach-evaluation-boundary.js",
+      "sha256": "017b449a513477c6d38d0fb66cd0f4927ddb75d6ab6c8965e0b78aec359f4377"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/coach-response-flow.js",
+      "sha256": "6050736a0b659245dae50bae2c5331485f1be1e06fd05b403944c7fc5f363054"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/coach.js",
+      "sha256": "79ecda72276276d44ec384d2c96b2f8f5a16c8e5fb43dd2f48c3752353595266"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/competition-presentation.js",
+      "sha256": "0037f017fa861173c7eaca720b58c9b631c29ff525d391cf379e361e137f7f5d"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/competition-rules.js",
+      "sha256": "3f352d923dfb75941cef2213901024f1b4b16652b1336a6b20ddd8afc66e333b"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/contracts/match-vnext-execution-v0.1.cjs",
+      "sha256": "8f830252ab266612eafa2da4587356e3e9bb0380fefe2d3e00322eba8f13af44"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/county-selection-opportunity.js",
+      "sha256": "bdb0014272514e56b5e14e95b999c30d065ec3c040b32201a5d5b94c5d72ec52"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/current-state-boundary.js",
+      "sha256": "23ca63309946290fb74692e725ab12357bb5dbfb05102b327acbdfc5da3c98d6"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/day-completion-flow.js",
+      "sha256": "22ff4803d0d946d119610098d0af84289847ace3185c4e8e5686fafda15480f8"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/decision-flow.js",
+      "sha256": "d565de3068f7143856036891478a03ee1468606bf27257c8f4fd29f21b0d704f"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/defensive-decision-throw-foundation.js",
+      "sha256": "e6cdac0856a3e950ff4ded3f43a4920983055554d89a2cf1c96bc78a0e0c20cf"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/defensive-opportunity-foundation.js",
+      "sha256": "33bc0d206eac48a6d68aab035fc66751b01bc3963b436ca331cc386f8512664f"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/defensive-reach-secure-foundation.js",
+      "sha256": "12d4226db2f012de80d1126b75c1e6362df1fb43e9a14b4cef7ff8329301c184"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/defensive-runner-throw-settlement-foundation.js",
+      "sha256": "892b630cedbfe79a060514d071a4c43ea03387cd7d173821bae86ee0c304151f"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/evaluation-registry-bootstrap.js",
+      "sha256": "f0ba29c1b716e2b99fd95e9695d3b1034692741e2bd65df2d8434f641b1f5c1a"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/evaluation-registry.js",
+      "sha256": "28d42e22fefe7495f597304b985a7c89252c288d4366533c9d4e6068d325151b"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/fly-retouch-match.js",
+      "sha256": "caa4dd486bec3a2ce6751bff382168eeeab4672f77d80fe7d272577242448d14"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/fly-retouch-rules.js",
+      "sha256": "e6b71df0cbad3bd7434b80cea919652252a382c8a9d09609835aeaef46179bc7"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/force-advancement.js",
+      "sha256": "bb0134c9a5b79325737caa8bd2c5c1cd091f9c9dc51914aa5c4125b1691986a4"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/game-ending-match.js",
+      "sha256": "1f96b8429d8c2920a7d9af49f8dbafea9692679605856f9dc05af9782551480f"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/high-school-career-evaluation.js",
+      "sha256": "354a52b38062e82d779e88cb3bb96fcda6510a485f9970fa70275a02ab2866e2"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/high-school-career-offers.js",
+      "sha256": "953907a0b7f63a16750a24e977a629bae03030e6d63e0fff3d38d4331a126e80"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/high-school-competition-evidence.js",
+      "sha256": "b9c1ffe4eaa77234a41cc42b76ac96cea9440d9b7dcb1091e1fbdc01fd468b74"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/high-school-competition-foundation.js",
+      "sha256": "2074a35a8d9f3b796acdd2f671eb8507cdaa261460abee8e3e3fedaa2657b569"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/high-school-competition-reassessment.js",
+      "sha256": "d4b244fd86eaed37ee48b810b67e560c23a12aa3eddb42c9bc1dc4a79b370307"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/high-school-entry-roster-context.js",
+      "sha256": "1003dd1eb9f75668593ddc7a12bfdd864d471fb61fe3ac288093fcd3da8d19b5"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/high-school-exchange-network.js",
+      "sha256": "a7e33281d24cf1fcbd9c54f66373000794340a4784728bf68af000b4c3b5fec5"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/high-school-friendly-invitation-producer.js",
+      "sha256": "ccb031b097d827b7864889ea846b4ae5dab55f57a7d66911360a4ee927b2f075"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/high-school-match-opportunity-generation.js",
+      "sha256": "a944fa098ad56087b9a536dd5aa23518e8e5283ccdb9b6025067d21e93b70fd1"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/high-school-opportunity-probability.js",
+      "sha256": "36f7118488b3a20e71125b7b0fe8c2ae674a68a6bfbaceb4b5f4632ad243d92f"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/high-school-opportunity-selection.js",
+      "sha256": "c58311fd26947fe7d031697ed2e2e8985489b2f04cb2370f4af64638f15d237b"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/high-school-relationship-recency.js",
+      "sha256": "a3ff965f3314da69f542398b820879512858866ab0053331797b8c9333dec2b6"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/high-school-relationship-temporal-authority.js",
+      "sha256": "1c426ee4a6b028542d766435d713b078ad7c505f8ea5930d38a443e54039543e"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/high-school-relative-opportunity.js",
+      "sha256": "34b96768e4e90af9f383d8f7d75602ba214ee79f86da77c3a928546fbbc5c17b"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/high-school-role-competition-evidence.js",
+      "sha256": "c7a23f889fcd490470bb18740b0291792a59a4e0599082c536b5faf2b11504f8"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/high-school-schedule-opportunity.js",
+      "sha256": "2451109ebbdcd70a47f7e0049a1bc3d114008a3124bc5858d502e8179e4db67c"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/high-school-training-camp-producer.js",
+      "sha256": "cd6fb121baf5f96d2f730e1920ad5226eca8cd99553a90344207bac483b656b3"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/high-school-training-choice.js",
+      "sha256": "73045d31467d053d757c2d8a99c4e3ca9a0d8274094c3074d5ca64392e604ed2"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/high-school-year-transition.js",
+      "sha256": "1c969df8c04031922d1a3c0a600c9b2c54e612f779a20732c17fac54e0ad70ea"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/match-context-foundation.js",
+      "sha256": "0c16c2204f7f845946423b7f24b8bbdb5909852a3109131df0260eea09a04133"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/match-development-settlement-presentation.js",
+      "sha256": "d7945656afdfe236e2d5e02b3fb14fe013b1970434ab0481f53ccec3599d6bf2"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/match-ending-foundation.js",
+      "sha256": "83f29b55c16085b51d91ca5851e0da9729fb594777b26388902188c4bff6f0ff"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/match-experience-development.js",
+      "sha256": "9682064cf770a41abf859fe584b13802b6e803e3344cab39d5f6b02c782a16e8"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/match-game-record.js",
+      "sha256": "02e12130319f3d24dcc2902444314cf87a1fdd203711d41853749d03982b4181"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/match-situation-lifecycle.js",
+      "sha256": "000d9352009d1b0aad7a6ddf98293fc16d9950f280f26c718e25ae81aa1d8351"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/match-vnext-same-ball-execution-adapter.js",
+      "sha256": "6b2aa3dfcf9db2770cc2656b0cdb49bc2ef85e9c5e1b91cd0f9859fec26258ab"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/narrative-condition-boundary.js",
+      "sha256": "20390251d2844498836398047a2cb94d524482ccb77d64b3dd57d355add63a43"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/narrative-condition-flow.js",
+      "sha256": "35d6b4b7a63fc8f570e6b9554eeab367cf2ffc54b24403ad9f1d50e958554cee"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/national-selection-pipeline.js",
+      "sha256": "78453883713c4c1afce00e8c555658dae836e66e199652b4dee2609ff9ea34c4"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/native-match-closeout.js",
+      "sha256": "a93cf6892c8a8cd4d3497966b43aff6946bb9d3d8ed3639d84b6b796613bc0ab"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/native-match-state.js",
+      "sha256": "621c39331126bde3a4a4e33e263194fe40798395b11ea095c8187bd32c67f400"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/npc.js",
+      "sha256": "d9faa55802e60437e5c51c58ab75cb4a29f854147ded1af9bd39f5c7e35c11bb"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/offensive-bunt-count-rules.js",
+      "sha256": "c03c064bf33ff39f5666d1fa513124282b64d3c8d1f7935569320705d43e0e8c"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/offensive-bunt-defensive-handoff.js",
+      "sha256": "067a84e29fb35c30116d4e42a29991a30c05ab134a549abbcaae867cc79d09f4"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/offensive-bunt-execution.js",
+      "sha256": "23f3cfbba9ad1a5dbdd88fa7d55918bfdb09437c560dc4dd1f03171c5ca2b736"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/offensive-plate-approach.js",
+      "sha256": "3271ec08d5402fdb812f5065b48a296adb187a0d52f8cec441b580a472becebd"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/offensive-tactical-action.js",
+      "sha256": "c4b762798ddf08ce1f64e215aa236888ad3aa552b7c63d30b5bef2162b5a2420"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/offensive-tactical-decision.js",
+      "sha256": "93f4799112053918fe78e973317557a03b304b2c72ec17375308c19ee44bbf9b"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/offensive-tactical-opportunity.js",
+      "sha256": "9472f91ccea228f2c3f2554debd12817e8701b9840c721636d8c7331d306ddbb"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/official-scoring.js",
+      "sha256": "0a931d778b1863d4bc5f114e666aefdd7bf715b86f121c24aba671676f72bc60"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/pitch-observation-foundation.js",
+      "sha256": "f6e2de98a37ae06a222bd79042dc213eab8769c95a5bcb38ae0a5a9ee8a7bf6d"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/pitch-pa-lifecycle.js",
+      "sha256": "8d49531650e5516ab66e59d2ec3dff8b6092d5c25be945fd3838f2658748aeda"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/pitch-pa-match.js",
+      "sha256": "192a3ed03c0fbdd60ee4d6823c1845587c7ce9b202ba38c2916516a55b327e71"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/pitch-sequence-state-foundation.js",
+      "sha256": "e1310a57bbac828e191d3caeead358aba46932f4ebac151e87f583f65f25a533"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/pitch-sequencing.js",
+      "sha256": "c2a06dfe1e0e6f7677ffd6147234eb43edda2cb7653c4d3a2daee3ef8e65d3b4"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/pitch-tactical-decision-foundation.js",
+      "sha256": "0516b5a46ad08dd6eec1204ad493fc3f04c9bbcb83ee909a64af5f952e06d818"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/pitch-tactical-decision-production-adapter.js",
+      "sha256": "0db8fb2519ad41d716d2ec26124fd59172042302b7a36c210c1748a1cf53402b"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/pitch-tactical-interpretation-foundation.js",
+      "sha256": "fb46b0456bb269d60efe3642fe6240952b881f8ab9cefb116839bca66df2471e"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/pitcher-catcher-tactical-integration.js",
+      "sha256": "daafacdd3e5daefd87aa2cf8a12fbcec601af26151fec6a42e1883bead738bd7"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/pitcher-mental-state.js",
+      "sha256": "cdd12f783b117efada472e0604b26494844b870d85b306924c54e67d2aa1bca7"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/pitcher-process-state.js",
+      "sha256": "25cd52149c5c0f0a5c9fa25ef150fecec60140a797b11a873e0396cc9cf77521"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/plate-decision-foundation.js",
+      "sha256": "d8ebcc13397198bb8bf8b090ab492381fd0020690946ff3ede78177cda876f89"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/player.js",
+      "sha256": "3414f5a93429bc1a4adbe3c632485e70b5d9175822261b689543a77fa0eb38bd"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/playing-time-game-exposure.js",
+      "sha256": "a6fff19f33d8f22f6a253b236e4e5d57d9b69a554c51639aa056510818642d2a"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/professional-rules.js",
+      "sha256": "60b29d99aa51c7354345dd823df94a2282e01d78d51aa27f38ab8c94cb1bff8f"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/receiver-source-snapshot.js",
+      "sha256": "9c338600def5f2335793b277b8ad9e5d722413454312657402de9d7b745677b6"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/relationship-boundary.js",
+      "sha256": "8f7bdcc517ad44258f8314a8758b6196710eb4239c5ae33ca85866abe1d4ca18"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/relationship-flow.js",
+      "sha256": "6454e0ffa4fd3250c77e117a23099778c33829f9856e65c2234c8d935c768248"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/rival.js",
+      "sha256": "e5d89a3f3dba829b3d253955547e8c9c12d068d38afba03f2f98cc0089652515"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/save.js",
+      "sha256": "b66d79bd2471ec73ef77f4c4aeda0f344546cfd4c49b5ec3358a73e9b0cfabdd"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/script.js",
+      "sha256": "838a429ece10aed43f3c92328300b6049120eb0ef2bc7ddc5acb1e08b91e73eb"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/story.js",
+      "sha256": "f0837ada293d1def2594fbb816c79e7484178e2d024ef9a76a8adb0d314f4526"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/team-roster-foundation.js",
+      "sha256": "7850d38cc690ac3d303278e9012c9d5638e92ddd2f78a7b507f2ef9448889c17"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/team-strength-model.js",
+      "sha256": "3b60bb1a41a41743f848872a8b3bf59b9c18104c1b57ae410225784a0ba995f4"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/third-strike-continuation.js",
+      "sha256": "f46eca67b66db265bc34b34b85616289f04c7dd07e73427969ea9d547dfa2922"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/third-strike-match.js",
+      "sha256": "272a337d973a8cf061c683850e29c9356d0fe934cddd067b15b161bb5e330834"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/engine/time-boundary.js",
+      "sha256": "a81221abf8b44e5f65257fb4dc85548121b7387136d9b96349f3fa94b72e29c5"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/foundation/approved-test-sources.json",
+      "sha256": "0d346a84dd851b61ff8f9731e490ac6c019edba7d8fba7c7942e800f740987d2"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/foundation/capability-schema.js",
+      "sha256": "3c1ad5d9417ff909b2d5819eec88b2e07610ca309bcbea0542a9efcd80ad7656"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/foundation/host-seam.js",
+      "sha256": "26899ec492b528a02e0d732919b095fb19b2610b1a41970293fe951fecb82668"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/foundation/professional-roster.js",
+      "sha256": "760954e307b33af44fd948026f07c7a82f41c23e28130324a858c1460697733c"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/foundation/professional-world.js",
+      "sha256": "e75fae238ac79ca8f10a2ace16147e57df58c2bf7d1643e03087ccdf92394e34"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/package.json",
+      "sha256": "cc4a8290a6a5649b98f0df093076611aa827a358e4db8f59cc1ec68eda0190fe"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/portable-runtime.cjs",
+      "sha256": "96b3787011689daf71a0ae289f1948ef161096c8fd6953ffcbe7e38efa7d27dd"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/README.md",
+      "sha256": "6d7c1d25fa80a0f7bbabb749d78fcfb1cbd6d7c40c88e05ba69b738970dd319e"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/release-pin.cjs",
+      "sha256": "0e73cdd9dd8021050ab285b989b9aab53fb8c56a26fb4aa72bb1fadd86d2f53b"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/runtime/bridge.js",
+      "sha256": "1e4c6fa3cbe7b7ca9f629dbe0d7a2d6d96469fbcddf389eeda147c7790d584e4"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/runtime/engine.cjs",
+      "sha256": "a87bf5bf0bf04ddd560b0e7b128182c5ed1e6d449cbf47c89536d75e2344bb87"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/runtime/factory.cjs",
+      "sha256": "b52b2845854c9f27bd4a840ab1fdcc0f60157a78cfc2e2042a5a6eec0680028f"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/runtime/file-store.cjs",
+      "sha256": "c6348dc9927f3125fa77813eceb5e4878f6609782ffe19ee2d61051f961b1d9a"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/runtime/lifecycle.js",
+      "sha256": "b9da32a74463721204b14b01f373f1844280bada65e114cff32cbd3137d27225"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/runtime/provenance.js",
+      "sha256": "64c7116720b58aafa6a87658812459d76eedbb5d43afb15fcc0d082965dc2bd7"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/runtime/result-save.cjs",
+      "sha256": "911be7b0df38af8904ae24421f594ea06daeb3211240237906b7f5f39d7e37f0"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/runtime/session.cjs",
+      "sha256": "edcd4bdc5b82e1569b9cc33462412fc56c326c08d6018c05127711bdd7b40c08"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/runtime/snapshot.cjs",
+      "sha256": "c2007e255784c5c26aae0f34df3d26fc086a5872f883482d46b54e055f5977f6"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/runtime/world-result.cjs",
+      "sha256": "947d037dd369abc6dc129c0db7aff630abdce354fb22fff818b847bd7bacc774"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/shared/json-data.cjs",
+      "sha256": "15fdca0dace9497d9b73fd72bd7bfb88d2e13cea252db7b349c650679c431258"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/shared/platform.cjs",
+      "sha256": "89a06d5452dd3f5161da601487e82e8fe41bc6aad576d3ef8acf58fe696164ce"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/shared/source-integrity.cjs",
+      "sha256": "4cc80d6507aabcb0f6b4d99d2a066161ecdfd1eebff2d9303fe29e03bc98bb0b"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/source-manifest.json",
+      "sha256": "f0c2568fefc19ba2fc75b9d7d59627257d718966bcdade48a9ae5ef889a959aa"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/test-support/capabilities.json",
+      "sha256": "aa4b0aac8d5bc79ace28626af55d77ffd650513df87f7dbdfbe7c17dd9ec9468"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/test-support/test-world.cjs",
+      "sha256": "8380f05f830ae04f343e041e437c8a73eeb7a4e89d8b9f0a1c888f2a348f3121"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/test-support/world-definition.json",
+      "sha256": "ac6f622ebbee361b257a46b3030273b4637f936436b23fc5101b4f5d536e29aa"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/tests/host-readiness.cjs",
+      "sha256": "c1d4f6cab7d26f56c2035203e145cadde293acf0fdbeda4c33a0abc9f74879ac"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/tests/read-guard.cjs",
+      "sha256": "961cea9721143b0ad85a4398de5971ff86c50a08bdac823da676ea648f8866da"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/baseline/tests/reproduce.cjs",
+      "sha256": "6d6956fb925eb6ea0488956d3c14ad4a537694164bf0dc3b6492ceaf5cdf3309"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/index.cjs",
+      "sha256": "3fef6e63ed76219c4c0cca65396a358a6478a96f2d910344e1d8e923f90792d0"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/mental-host.cjs",
+      "sha256": "bc8f67272c4e30d4201f2341c95b943956500ac9eb9e4f639a5ab50f7ee80a59"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/mental-source-manifest.json",
+      "sha256": "7caf6751c8ee48a8a1a08011044307d52b8f1168e525f7c0b779ae773d3d01cc"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/psychological-source.cjs",
+      "sha256": "106f56046338b191c2cb9e8969f8a4c496241bd838443b77dacffc53fdf6bce2"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/release-pin.cjs",
+      "sha256": "1dc195c2a594e1616098523096d848c3bd713bf398e1d59edd99e539ac8b9be3"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/source-integrity.cjs",
+      "sha256": "2ee1aa95bf6c2673a5701374a62b6ddbbb37822c07a04c2d0e292286c557c355"
+    },
+    {
+      "file": "runtime/baseline/baseline/upstream/test-support/setup.cjs",
+      "sha256": "fbd4b3efd5a92f5358e4207bb890caa2b7d18c504e753fd64b9066a1caf9baee"
+    },
+    {
+      "file": "runtime/baseline/contract.cjs",
+      "sha256": "4e8dbc5abf3d281d184c9dcebb0dd17e410d1ae303eb946923d2b6177d581cf6"
+    },
+    {
+      "file": "runtime/baseline/host-api.cjs",
+      "sha256": "6edcf08a5425580e5b95ed8c11f17682916fa6a22bcff670fcccd35ca581ad23"
+    },
+    {
+      "file": "runtime/baseline/host.cjs",
+      "sha256": "2ba4226231d0f3bc74e8b40c22a58233783ac6a0b47b991e1d92642e2fd86bef"
+    },
+    {
+      "file": "runtime/baseline/index.cjs",
+      "sha256": "9ef1926c5c18ee78ad3a770ccb8ae5a78c1bac2944531db7d49a30d87fdfc6db"
+    },
+    {
+      "file": "runtime/baseline/integrity.cjs",
+      "sha256": "d66467efd60aac36c8a30bf6b25eaba46005fce30a98f5aae6eef8942e7856cc"
+    },
+    {
+      "file": "runtime/baseline/manifest.json",
+      "sha256": "edaf95424a942dc4d4c3cfd7b5b28c4076d6c931549eea2ccf38f3ee60fb7cb2"
+    },
+    {
+      "file": "runtime/baseline/producer.cjs",
+      "sha256": "1774bc285f1914a5dc52b01b786c0901d6f223707c381cd9b87810a7e69708b1"
+    },
+    {
+      "file": "runtime/baseline/record.cjs",
+      "sha256": "732582d6cff3d45a35815f4dde6e06dfe02196eddbb6c123513eec116bf37be0"
+    },
+    {
+      "file": "runtime/baseline/release-pin.cjs",
+      "sha256": "a70cf28d06fc3eb7f0c4e64c3be7f93ba6fd6af6e6e03ce63b127b6ad9bb2cee"
+    },
+    {
+      "file": "runtime/contract.cjs",
+      "sha256": "a39f7ae5d3114100f0cad521b04b716209f40417f2bfcc9603ed34a1ce9894f0"
+    },
+    {
+      "file": "runtime/host-api.cjs",
+      "sha256": "8093bb173d84cf9479d26016fc6828b91d5f6b132e65f9898a535bae68f6dd2b"
+    },
+    {
+      "file": "runtime/host.cjs",
+      "sha256": "639936e68a88c4510d80a4c09dfe2be3d63ef68429db32110ddfd05b554119a4"
+    },
+    {
+      "file": "runtime/index.cjs",
+      "sha256": "734b7809f063a1df4c1ba57c7d25ac9eef1a4a4309f00085278dba1c1468cc68"
+    },
+    {
+      "file": "runtime/integrity.cjs",
+      "sha256": "211f7f4b8675ac1ca172d0abac70a4a092fcd8d1d136cd12f85d6007dde9c47c"
+    },
+    {
+      "file": "runtime/manifest.json",
+      "sha256": "38345525398f93410e897985ef2688a988bc82cf83dc0c64b1a2ca408b40d464"
+    },
+    {
+      "file": "runtime/producer.cjs",
+      "sha256": "798b3b3ed3fcfcd665e3bf74f5597b2cf407c0bcf5c2889b63744bd5a9fd0cd5"
+    },
+    {
+      "file": "runtime/record.cjs",
+      "sha256": "90f7a66729a59df4cfad513f540bf88a48c164f7e30c9b4541560e1b710512db"
+    },
+    {
+      "file": "runtime/release-pin.cjs",
+      "sha256": "73185df76be4d8ef60c6ed66008411494284ad06c168471e3c25eff2bd4f3399"
+    },
+    {
+      "file": "runtime/terminal.cjs",
+      "sha256": "57c29c4d1efd51f41546b9ebac4c95a75f24b639a9ef3b95c2293f6fe2fff787"
+    },
+    {
+      "file": "safe-first-foundation/adapter.cjs",
+      "sha256": "a4848a7304eed6f8cdf367a0ab0e4d19557a5cf4b15e67c83bebb287b01ce50b"
+    },
+    {
+      "file": "safe-first-foundation/native-loader.cjs",
+      "sha256": "dd0f71a9a3b1791a7e5a81418bca430a04d22e13345ec34120d7bd16257365a5"
+    },
+    {
+      "file": "server.cjs",
+      "sha256": "a26a09032ce7578b1b75a4f512fd44927025c6a70d8a88a63795c95e48b4e9fe"
+    },
+    {
+      "file": "store.cjs",
+      "sha256": "d84fca8d8d853aabcf0ddd4db9e2ff7c3784b7f84a24c0f7a0ac275a8da86780"
+    },
+    {
+      "file": "strikeout-host.cjs",
+      "sha256": "d175b4648d4ebe497b5d6f6c08a3baf7d0f459f383207b951b13afa973e19091"
+    },
+    {
+      "file": "strikeout-observation.cjs",
+      "sha256": "ad09dfd0fe01faf3b52ca332e065f681b6ecfbcff9b514afd327d965a10a04ce"
+    },
+    {
+      "file": "strikeout-runtime/approval.json",
+      "sha256": "7c77603d2bc6b1afc3d47a5361977a02b9971819b93e68f34aa605819252fd93"
+    },
+    {
+      "file": "strikeout-runtime/authority.cjs",
+      "sha256": "20cc5ce9cd0bb374a0112a03b04d8d9c718feef42364379050f18078a42f005a"
+    },
+    {
+      "file": "strikeout-runtime/caught-terminal.cjs",
+      "sha256": "776eb5da448cec4aa5146d89ddf850ee9a41a1409b0ee06ad5d885568fe36104"
+    },
+    {
+      "file": "strikeout-runtime/contract.cjs",
+      "sha256": "e4853f4e6e48db8cd7642c96903747453be4b68d22225f3c3d02fb2cbbd6ba94"
+    },
+    {
+      "file": "strikeout-runtime/host-api.cjs",
+      "sha256": "954af5c38a3d1b78cc980abc4b5ac23f38e272bfd62f151f766ca3ffdc9dfee9"
+    },
+    {
+      "file": "strikeout-runtime/host.cjs",
+      "sha256": "66d07f9b6a0e3705661055f903599243780fe919a918fa321f183af8a16e7d38"
+    },
+    {
+      "file": "strikeout-runtime/index.cjs",
+      "sha256": "087cd83415cc52666acada12f8ee8e557fd7a72fb1bf1db772341311b70f4bbe"
+    },
+    {
+      "file": "strikeout-runtime/integrity.cjs",
+      "sha256": "4c7069fe6438cf99dd6ef4b584a374b6ffb370a04d28b6a50ab59a051711dbe3"
+    },
+    {
+      "file": "strikeout-runtime/native/offensive-plate-approach.js",
+      "sha256": "c30c21bf9b0c73a1f6a44cb5927e69da0850cea7d4f8d40be6f365a2192f21fc"
+    },
+    {
+      "file": "strikeout-runtime/native/pitcher-catcher-tactical-integration.js",
+      "sha256": "de167c0d7778966a0a68b5f96d8ebc45578c7513ef70e62a4786743f5fbcadea"
+    },
+    {
+      "file": "strikeout-runtime/producer.cjs",
+      "sha256": "52ded0ee18460aca789b523203a3ac602500e09e0b3e529ba379ad0a0a306c6b"
+    },
+    {
+      "file": "strikeout-runtime/record.cjs",
+      "sha256": "d7216545b15af7512aa5936d3726143844d63251ccaa3afed4a0eff8576fb160"
+    },
+    {
+      "file": "strikeout-runtime/repertoire.cjs",
+      "sha256": "e2ed28a83748caaa7e32555a52aef7ec7208140fe0abb4ce87a7ab421a65311c"
+    },
+    {
+      "file": "strikeout-runtime/target-semantics.json",
+      "sha256": "042c5832241e08523ab091029f6462ce09df286bacd747a92e269fae1ce82b44"
+    },
+    {
+      "file": "strikeout-runtime/targets.cjs",
+      "sha256": "94fc8d149578c725a0e8a4d954bc453ced95eb1c4d99db5cc44a5a48f97d3e17"
+    },
+    {
+      "file": "strikeout-runtime/terminal.cjs",
+      "sha256": "190f4f4e38366df3c8247bbbd600593369bcc72caf14fd62affe1562970ffa6b"
+    },
+    {
+      "file": "strikeout-server.cjs",
+      "sha256": "1225d85ee0acbf0c195b14e7153c2ff9501103e90aae36463a98b927970ad2f7"
+    },
+    {
+      "file": "type-runtime/approval.json",
+      "sha256": "7c77603d2bc6b1afc3d47a5361977a02b9971819b93e68f34aa605819252fd93"
+    },
+    {
+      "file": "type-runtime/authority.cjs",
+      "sha256": "b401590dde4fc839863695dd14072fa2e12424de232190af614b02a919fe6949"
+    },
+    {
+      "file": "type-runtime/contract.cjs",
+      "sha256": "759eaf892cdc642a252c19ca45aa9ffcec39bb645a4ae94211b3b6e318c8407b"
+    },
+    {
+      "file": "type-runtime/host-api.cjs",
+      "sha256": "1aac0a28b32fcf72fae2bf1527afd422538dd1cd6cff64ea5ff4387c1bdae218"
+    },
+    {
+      "file": "type-runtime/host.cjs",
+      "sha256": "d4bd5053eaf56488b9f4a03a6b37a63ad1625a1730da90d32af9e52ade1f40ea"
+    },
+    {
+      "file": "type-runtime/index.cjs",
+      "sha256": "dcaad83167c1fc7e7a19d9948fff461c2d788a787c3924c61339d261ddd59839"
+    },
+    {
+      "file": "type-runtime/integrity.cjs",
+      "sha256": "64ff99343b846848add58948f5ce1d583afbfc7aa2080f610034ca0e47bc5a37"
+    },
+    {
+      "file": "type-runtime/manifest.json",
+      "sha256": "97f12b450cc48c5f6e1dc48ae2e9beadfa37bbfc8aa388e0e7b09067d5d263e2"
+    },
+    {
+      "file": "type-runtime/native/offensive-plate-approach.js",
+      "sha256": "e35c140291064c3d45e18722fefb0635cee252daf43e1370123d66837fb14a03"
+    },
+    {
+      "file": "type-runtime/native/pitcher-catcher-tactical-integration.js",
+      "sha256": "1d4d3f2d1a2672f1366dbb2884b53290ccf20b978b2c2dc55cdbcf0295c7c3fa"
+    },
+    {
+      "file": "type-runtime/producer.cjs",
+      "sha256": "acc01ab3f70b5e3693cd355d2396f8f4d044b3e2005d0366254299ff981a4133"
+    },
+    {
+      "file": "type-runtime/record.cjs",
+      "sha256": "d8de0391b8cc149af68ab93e456dec728c92ebf2950c6c3a01ee5647fb357ee9"
+    },
+    {
+      "file": "type-runtime/release-pin.cjs",
+      "sha256": "74811459fc8801f26886b19f123a8449608256a447d41a82f393996028512a4b"
+    },
+    {
+      "file": "type-runtime/repertoire.cjs",
+      "sha256": "e2ed28a83748caaa7e32555a52aef7ec7208140fe0abb4ce87a7ab421a65311c"
+    },
+    {
+      "file": "type-runtime/terminal.cjs",
+      "sha256": "ec604b8f6ffb7affbe2855b5848be6ca740bce914339c8fceb9a09710fb9f72a"
+    },
+    {
+      "file": "type-server.cjs",
+      "sha256": "9b9ed0d394ad070efd0381cf904a717f06a86386b73ee7f075c34acc788e76b3"
+    },
+    {
+      "file": "typed-host.cjs",
+      "sha256": "ceb248a21c8d9ac28ff8bd36d7f909e247ab8ee6d8c2aa888e3f44e0ee8539ca"
+    },
+    {
+      "file": "typed-observation.cjs",
+      "sha256": "16a82ee9f60dcbbd6fb047723dbab8e36ad6bfab75f1d0c4bf3978ab239cc94a"
+    },
+    {
+      "file": "ui-server.cjs",
+      "sha256": "09bdac593be2dc1d82a73cb709d43d97795914074c9235028c7797765525b1d1"
+    },
+    {
+      "file": "ux-server.cjs",
+      "sha256": "65acfb8fb5795008dbe94be9bc067dc3f88d0b24db1576dceba70f504c91f70b"
+    },
+    {
+      "file": "zone-host.cjs",
+      "sha256": "8c9ee19a9166e5f4bf431007ba57825f678956e683d95d860d6f9dda7bef2635"
+    },
+    {
+      "file": "zone-observation.cjs",
+      "sha256": "f5c7622676cd563d891643163e785447790c5e2d7959e1a8adfa1da4e955479f"
+    },
+    {
+      "file": "zone-runtime/approval.json",
+      "sha256": "7c77603d2bc6b1afc3d47a5361977a02b9971819b93e68f34aa605819252fd93"
+    },
+    {
+      "file": "zone-runtime/authority.cjs",
+      "sha256": "20cc5ce9cd0bb374a0112a03b04d8d9c718feef42364379050f18078a42f005a"
+    },
+    {
+      "file": "zone-runtime/contract.cjs",
+      "sha256": "22596ab1bbfa34c33785921e8c7ec2f60722c4584415513e58ce34d261677bf6"
+    },
+    {
+      "file": "zone-runtime/host-api.cjs",
+      "sha256": "954af5c38a3d1b78cc980abc4b5ac23f38e272bfd62f151f766ca3ffdc9dfee9"
+    },
+    {
+      "file": "zone-runtime/host.cjs",
+      "sha256": "2494569981979a757845c33ade6992422f5a779d6578e6e6d762c24409935f62"
+    },
+    {
+      "file": "zone-runtime/index.cjs",
+      "sha256": "087cd83415cc52666acada12f8ee8e557fd7a72fb1bf1db772341311b70f4bbe"
+    },
+    {
+      "file": "zone-runtime/integrity.cjs",
+      "sha256": "80bf8f24f79c2198971792c220253bbe5293721b04c3238be6b244da7f9040e6"
+    },
+    {
+      "file": "zone-runtime/manifest.json",
+      "sha256": "97babff826d51de62e97e13eaf39ca867d409fafd74415de2532b1200d689e9b"
+    },
+    {
+      "file": "zone-runtime/native/offensive-plate-approach.js",
+      "sha256": "c30c21bf9b0c73a1f6a44cb5927e69da0850cea7d4f8d40be6f365a2192f21fc"
+    },
+    {
+      "file": "zone-runtime/native/pitcher-catcher-tactical-integration.js",
+      "sha256": "de167c0d7778966a0a68b5f96d8ebc45578c7513ef70e62a4786743f5fbcadea"
+    },
+    {
+      "file": "zone-runtime/producer.cjs",
+      "sha256": "52ded0ee18460aca789b523203a3ac602500e09e0b3e529ba379ad0a0a306c6b"
+    },
+    {
+      "file": "zone-runtime/record.cjs",
+      "sha256": "7d41cad2c4e56b8071b4d46da300bc2a4113caab2b0ae1e91e4f5f25e0f9c80c"
+    },
+    {
+      "file": "zone-runtime/release-pin.cjs",
+      "sha256": "e76307731d4f74878601e127c17cf02a65d8c8e4870540b76af36dff4fdbea3f"
+    },
+    {
+      "file": "zone-runtime/repertoire.cjs",
+      "sha256": "e2ed28a83748caaa7e32555a52aef7ec7208140fe0abb4ce87a7ab421a65311c"
+    },
+    {
+      "file": "zone-runtime/target-semantics.json",
+      "sha256": "042c5832241e08523ab091029f6462ce09df286bacd747a92e269fae1ce82b44"
+    },
+    {
+      "file": "zone-runtime/targets.cjs",
+      "sha256": "94fc8d149578c725a0e8a4d954bc453ced95eb1c4d99db5cc44a5a48f97d3e17"
+    },
+    {
+      "file": "zone-runtime/terminal.cjs",
+      "sha256": "ec604b8f6ffb7affbe2855b5848be6ca740bce914339c8fceb9a09710fb9f72a"
+    },
+    {
+      "file": "zone-server.cjs",
+      "sha256": "a22a7069758c812cb444756189304a951d36953f7e04536587b4bc1526b13949"
+    }
+  ],
+  "previousRuntimeDigest": "0eaa12a5c0ef42c95ad9966a94bf0bc0a10ac1813eb68ca7faaf2f68bcaf0b82",
+  "compatRuntimeDigest": "a9a2088d3223fa582a5141cac0aa5a0807e9c4ae18e555d78e380fc3d0b2d78e",
+  "gRuntimeDigest": "65a1a1cc1dc41e5ff51e00079b07ac890ec1af5851af5bbaffdcc1208d55c30c",
+  "hRuntimeDigest": "5447d041ee66c1029daafdf09175c2aa294a61eb873408ea015403a8cee12726"
+}

@@ -1,0 +1,13 @@
+{
+  "name": "behind-home-plate-professional-runtime",
+  "version": "0.1.0-s4.7",
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "demo": "node bin/runtime.cjs baseline --test-only --out run-data",
+    "verify": "node tests/reproduce.cjs"
+  }
+}

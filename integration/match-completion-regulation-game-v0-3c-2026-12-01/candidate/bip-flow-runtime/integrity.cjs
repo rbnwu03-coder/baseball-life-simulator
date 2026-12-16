@@ -1,0 +1,4 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),root=path.resolve(__dirname,'..'),sha=x=>crypto.createHash('sha256').update(x).digest('hex');
+function verify(){const bytes=fs.readFileSync(path.join(root,'bip-manifest.json'));if(sha(bytes)!==require('../bip-pin.cjs').manifestSha256)throw Error('BIP_MANIFEST_DRIFT');const m=JSON.parse(bytes);for(const x of m.files)if(!/^(?:bip-runtime|bip-flow-runtime|bip-reception-runtime|safe-first-foundation)\/(?:native\/)?[a-z-]+\.(?:cjs|js|json)$/.test(x.file)||sha(fs.readFileSync(path.join(root,x.file)))!==x.sha256)throw Error('BIP_SOURCE_DRIFT:'+x.file);if(require('../strikeout-runtime/integrity.cjs').digest()!==m.baselineRuntimeDigest)throw Error('G2_BASELINE_DRIFT');return m;}
+const digest=()=>sha(JSON.stringify(verify()));module.exports=Object.freeze({verify,digest,runtimeDigest:digest,acceptsRuntimeDigest:x=>x===digest()});

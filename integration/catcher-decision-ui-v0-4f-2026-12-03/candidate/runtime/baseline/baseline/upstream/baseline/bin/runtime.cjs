@@ -1,0 +1,44 @@
+'use strict';
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
+const Runtime=require('../portable-runtime.cjs'),{Session,FileStore,WorldResult:W,ResultSave,integrity}=Runtime;
+const mode=process.argv[2],get=k=>process.argv[process.argv.indexOf(k)+1],out=path.resolve(get('--out'));
+fs.mkdirSync(out,{recursive:true});const emit=(name,v)=>fs.writeFileSync(path.join(out,name+'.json'),JSON.stringify(v,null,2)+'\n'),P=W.P;
+function next(r){const m=r.inspect();return r.submit({commandId:'case:'+m.simulationSeed+':'+Object.keys(r.receipts()).length,type:m.outs===3?'advanceHalfInning':'advanceCompressedPlateAppearance',matchId:m.id,expectedEventSequence:m.simulationLog.length,sourceDigest:m.professionalSource.digest,expectedState:r.expectedState(),strategy:{classification:'EXPLICIT_TEST_HOST_STRATEGY',mode:'nativeAutomatic'}});}
+function restoreRaw(raw){const e=JSON.parse(raw);let ids=0;const host=Session.createHost({expectedScope:e.scope,sourceBinding:e.sourceBinding,allocateId(){ids++;throw Error('RESTORE_ID_ALLOCATION_FORBIDDEN');}});const result=host.restoreJSON(raw);assert.equal(ids,0);return {host,result,e};}
+if(mode==='baseline'||mode==='checkpoint'){
+ assert.ok(process.argv.includes('--test-only'),'Explicit --test-only required');const T=require('../test-support/test-world.cjs'),x=T.setup({seed:25});x.runtime.markInProgress('start:25');
+ const allocations=x.identity.calls.length;
+ while(!x.runtime.inspect().completed&&!x.runtime.inspect().endingBlocker){T.next(x.runtime);const m=x.runtime.inspect();
+  if(mode==='checkpoint'&&m.inning===5&&m.outs<3&&m.simulationLog.at(-1).type==='plateAppearance'){
+   const s=x.host.inspect(),store=FileStore.createStore({directory:path.join(out,'store'),expectedScope:s.world.scope,sourceBinding:s.world.provenance.sourceBinding}),receipt=x.host.saveToStore(store,{commandId:'portable:fifth',expectedCommitDigest:null}),json=store.read().json;
+   fs.writeFileSync(path.join(out,'checkpoint.session.json'),json);emit('producer',{status:'PASS',pid:process.pid,matchDigest:P.hash(m),state:x.runtime.expectedState(),runtimeRevision:Object.keys(x.runtime.receipts()).length,rngCursor:m.simulationCursor,commit:receipt,implementationDigest:JSON.parse(json).runtimeSnapshot.implementationDigest,candidateVersion:Runtime.version,originStopsHere:true});console.log(JSON.stringify({status:'PASS',mode,pid:process.pid,cursor:m.simulationCursor}));process.exit(0);
+  }
+ }
+ assert.equal(mode,'baseline');const m=x.runtime.inspect();assert.equal(m.completed,true);assert.equal(x.identity.calls.length,allocations);const q=x.runtime.settlementCommand('settle:25'),r=x.runtime.submitResult(q);
+ emit('baseline',{status:'PASS',pid:process.pid,match:m,receipts:x.runtime.receipts(),world:x.host.inspect().world,receipt:r.receipt,settlementCommand:q,matchDigest:P.hash(m),recordDigest:P.hash(m.gameRecord),receiptDigest:P.hash(x.runtime.receipts()),candidateVersion:Runtime.version,implementationDigest:integrity.runtimeDigest()});
+ fs.writeFileSync(path.join(out,'completed.session.json'),x.host.exportJSON());fs.writeFileSync(path.join(out,'world-result-0.4.json'),x.host.exportWorldJSON());console.log(JSON.stringify({status:'PASS',mode,pid:process.pid,score:m.scores,worldResults:x.host.inspect().world.results.length}));
+}else if(mode==='resume'){
+ const raw=fs.readFileSync(path.join(out,'checkpoint.session.json'),'utf8'),e=JSON.parse(raw),baseline=JSON.parse(fs.readFileSync(path.join(out,'baseline.json'),'utf8')),producer=JSON.parse(fs.readFileSync(path.join(out,'producer.json'),'utf8'));
+ let ids=0;const host=Session.createHost({expectedScope:e.scope,sourceBinding:e.sourceBinding,allocateId(){ids++;throw Error('NO_RESTORE_ID');}}),store=FileStore.createStore({directory:path.join(out,'store'),expectedScope:e.scope,sourceBinding:e.sourceBinding});
+ const restored=host.loadFromStore(store),r=host.runtime();assert.deepEqual(restored.telemetry,{rngCalls:0,eventAppends:0,nativePaCalls:0,lexicalPlayerReads:0});assert.deepEqual(r.inspect(),e.runtimeSnapshot.match);assert.deepEqual(r.expectedState(),e.runtimeSnapshot.expectedState);assert.deepEqual(r.receipts(),e.runtimeSnapshot.receipts);
+ const old=Object.values(r.receipts()).at(-1);assert.deepEqual(r.submit(old.request),old);assert.equal(r.telemetry().rngCalls,0);
+ while(!r.inspect().completed&&!r.inspect().endingBlocker)next(r);assert.deepEqual(r.inspect(),baseline.match);assert.deepEqual(r.receipts(),baseline.receipts);const settled=r.submitResult(r.settlementCommand('settle:25'));assert.deepEqual(host.inspect().world,baseline.world);assert.deepEqual(settled.receipt,baseline.receipt);assert.equal(r.submitResult(baseline.settlementCommand).created,false);assert.equal(ids,0);
+ emit('resume',{status:'PASS',pid:process.pid,producerPid:producer.pid,baselinePid:baseline.pid,fullMatchEqual:true,allReceiptsEqual:true,worldEqual:true,recordDigest:P.hash(r.inspect().gameRecord),matchDigest:P.hash(r.inspect()),rngSaved:e.runtimeSnapshot.match.simulationCursor,rngFinal:r.inspect().simulationCursor,restoreTelemetry:restored.telemetry,continuationTelemetry:r.telemetry(),ids,results:host.inspect().world.results.length,sourceAdmissions:host.inspect().world.resultAuthority.sourcePins.length,implementationDigest:integrity.runtimeDigest(),snapshotImplementationDigest:e.runtimeSnapshot.implementationDigest});
+ console.log(JSON.stringify({status:'PASS',mode,pid:process.pid,fullMatchEqual:true}));
+}else if(mode==='negative'){
+ const raw=fs.readFileSync(path.join(out,'checkpoint.session.json'),'utf8'),x=restoreRaw(raw),before=x.host.inspect(),last=Object.values(x.host.runtime().receipts()).at(-1),rows=[];
+ assert.throws(()=>x.host.runtime().submit({...last.request,expectedEventSequence:999}),/COMMAND_ID_PAYLOAD_CONFLICT/);
+ for(const [name,edit]of Object.entries({scope:e=>e.runtimeSnapshot.scope.careerId='foreign:career',source:e=>e.runtimeSnapshot.sourceDigest='0'.repeat(64),implementation:e=>e.runtimeSnapshot.implementationDigest='0'.repeat(64),version:e=>e.runtimeSnapshot.version='runtime/999'})){
+  const e=JSON.parse(raw);edit(e);const {integrity:a,...s}=e.runtimeSnapshot;e.runtimeSnapshot.integrity.checksum=P.hash(s);const {integrity:b,...all}=e;e.integrity.checksum=P.hash(all);let error;try{x.host.restoreJSON(JSON.stringify(e));}catch(caught){error=caught.code||caught.message;}assert.ok(error,name);assert.deepEqual(x.host.inspect(),before);rows.push({name,error});
+ }
+ // This is a required catcher readiness guard, not a new strategy feature.
+ const r=x.host.runtime(),m=r.inspect();assert.throws(()=>r.submit({commandId:'not-a-catcher-strategy',type:'advanceCompressedPlateAppearance',matchId:m.id,expectedEventSequence:m.simulationLog.length,sourceDigest:m.professionalSource.digest,expectedState:r.expectedState(),strategy:{classification:'EXPLICIT_TEST_HOST_STRATEGY',mode:'challenge'}}),/NATIVE_STRATEGY_NOT_ADMITTED/);
+ emit('negative',{status:'PASS',rows,canonicalCommandConflictRejected:true,catcherTextStrategyRejected:true,worldUnchanged:true});console.log(JSON.stringify({status:'PASS',mode}));
+}else if(mode==='compatibility'){
+ const names=['s46-fifth.session.json','s46-observed.session.json'];const rows=[];
+ for(const name of names){const raw=fs.readFileSync(path.join(out,'compat',name),'utf8'),x=restoreRaw(raw);assert.equal(x.host.exportJSON(),raw);assert.deepEqual(x.result.telemetry,{rngCalls:0,eventAppends:0,nativePaCalls:0,lexicalPlayerReads:0});rows.push({name,bytesEqual:true,profilePreserved:JSON.parse(x.host.exportJSON()).runtimeSnapshot.implementationDigest===x.e.runtimeSnapshot.implementationDigest});}
+ const worldRaw=fs.readFileSync(path.join(out,'compat/world-result-0.4.json'),'utf8'),we=JSON.parse(worldRaw),worldHost=ResultSave.createHost({expectedScope:we.scope,sourceBinding:we.sourceBinding,allocateId(){throw Error('WORLD_RESTORE_NO_ID');}});
+ (async()=>{await worldHost.restoreJSON(worldRaw);assert.equal(await worldHost.exportJSON(),worldRaw);assert.equal(worldHost.inspect().world.results.length,1);emit('compatibility',{status:'PASS',rows,world04BytesEqual:true,world04Results:1,legacyProfile:integrity.legacy46Digest(),currentProfile:integrity.runtimeDigest(),explicitSourceProfile:true});console.log(JSON.stringify({status:'PASS',mode}));})().catch(error=>{console.error(error);process.exitCode=1;});
+}else if(mode==='readiness'){assert.ok(process.argv.includes('--test-only'));emit('host-readiness',require('../tests/host-readiness.cjs')());console.log(JSON.stringify({status:'PASS',mode,classification:'READINESS ONLY'}));}
+else if(mode==='fingerprint'){emit('fingerprint',{status:'PASS',candidateVersion:Runtime.version,implementationDigest:integrity.runtimeDigest()});console.log(JSON.stringify({status:'PASS',mode,digest:integrity.runtimeDigest()}));}
+else throw Error('Use baseline/checkpoint/resume/negative/compatibility/readiness/fingerprint');

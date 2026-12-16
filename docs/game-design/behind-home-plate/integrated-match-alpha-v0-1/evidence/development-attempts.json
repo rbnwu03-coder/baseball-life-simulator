@@ -1,0 +1,7 @@
+{
+  "failuresPreserved": [
+    { "stage": "Phase 0", "issue": "Node git subprocess reported dubious ownership in the sandbox identity after additive file import.", "resolution": "Command-local safe.directory for the explicitly named repository; no global Git setting changed; import resumed only for byte-identical files." },
+    { "stage": "Browser first load", "issue": "Unused empty data: CSS import blocked by CSP.", "resolution": "Removed the unused import; CSP retained." },
+    { "stage": "Browser panels attempt 1", "issue": "Skip button remained disabled during Director.play because locks were set before director.active became true. Playwright timed out while trying to skip; the actual pitch had already committed once.", "resolution": "Refresh control locks on Director phase callbacks; no Native changes. First screenshots and committed test session retained; final run uses distinct filenames and a new match." }
+  ]
+}
