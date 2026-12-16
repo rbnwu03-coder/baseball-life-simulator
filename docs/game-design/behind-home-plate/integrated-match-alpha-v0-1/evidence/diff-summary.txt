@@ -1,0 +1,96 @@
+Imported baseline is tracked separately in baseline.json; exact original bytes, not a newly written engine.
+
+New Alpha/validation/delivery scope at code checkpoint:
+ .gitattributes                                     |     7 +
+ .gitignore                                         |     1 +
+ Start-Alpha.cmd                                    |     8 +
+ alpha/public/app.css                               |     8 +
+ alpha/public/app.mjs                               |   285 +
+ alpha/public/index.html                            |    30 +
+ alpha/public/scene.mjs                             |    39 +
+ alpha/server.cjs                                   |    56 +
+ alpha/session.cjs                                  |   142 +
+ alpha/verify.cjs                                   |    15 +
+ .../integrated-match-alpha-v0-1/DELIVERY-REPORT.md |    64 +
+ .../integrated-match-alpha-v0-1/EVIDENCE-INDEX.md  |    25 +
+ .../IMPLEMENTATION-MATRIX.md                       |    41 +
+ .../OPEN-DESIGN-DECISIONS.md                       |    12 +
+ .../integrated-match-alpha-v0-1/PLAYTEST-GUIDE.md  |    62 +
+ .../integrated-match-alpha-v0-1/README.md          |    46 +
+ .../VERIFICATION-REPORT.md                         |    61 +
+ .../evidence/01-pregame-720.png                    |   Bin 0 -> 116595 bytes
+ .../evidence/02-spectator-offense-720.png          |   Bin 0 -> 146047 bytes
+ .../evidence/03-key-window-720.png                 |   Bin 0 -> 176867 bytes
+ .../evidence/03-later-key-window-720.png           |   Bin 0 -> 139968 bytes
+ .../evidence/04-calling-1080.png                   |   Bin 0 -> 245905 bytes
+ .../evidence/04-calling-720.png                    |   Bin 0 -> 157031 bytes
+ .../evidence/05-left-batter-final-1080.png         |   Bin 0 -> 230376 bytes
+ .../evidence/05-left-batter-final-720.png          |   Bin 0 -> 138283 bytes
+ .../evidence/05-left-batter-observation-1080.png   |   Bin 0 -> 236175 bytes
+ .../evidence/05-left-batter-observation-720.png    |   Bin 0 -> 144550 bytes
+ .../evidence/06-second-person-history-720.png      |   Bin 0 -> 131556 bytes
+ .../evidence/06-wristband-1080.png                 |   Bin 0 -> 238456 bytes
+ .../evidence/06-wristband-720.png                  |   Bin 0 -> 131835 bytes
+ .../evidence/07-hypothesis-720.png                 |   Bin 0 -> 114765 bytes
+ .../evidence/08-dugout-live-720.png                |   Bin 0 -> 145548 bytes
+ .../09-negotiation-persuade-prototype-720.png      |   Bin 0 -> 148879 bytes
+ .../evidence/09-negotiation-prototype-720.png      |   Bin 0 -> 147364 bytes
+ .../evidence/10-automatic-manga-720.png            |   Bin 0 -> 116002 bytes
+ .../evidence/10-execution-720.png                  |   Bin 0 -> 140050 bytes
+ .../evidence/12-second-terminal-720.png            |   Bin 0 -> 145132 bytes
+ .../evidence/13-return-to-automatic-720.png        |   Bin 0 -> 143715 bytes
+ .../evidence/14-official-final-720.png             |   Bin 0 -> 151298 bytes
+ .../evidence/15-postgame-1080.png                  |   Bin 0 -> 162514 bytes
+ .../evidence/15-postgame-720.png                   |   Bin 0 -> 103679 bytes
+ .../evidence/alpha-manifest.json                   |   102 +
+ .../evidence/automatic-manga.json                  |    15 +
+ .../evidence/baseline.json                         | 10416 +++++++++++++++++++
+ .../evidence/browser-match.json                    |    64 +
+ .../evidence/browser-panels.json                   |    21 +
+ .../evidence/checkpoints.json                      |    12 +
+ .../evidence/creator-pregame-1080.png              |   Bin 0 -> 158773 bytes
+ .../evidence/creator-pregame-720.png               |   Bin 0 -> 115803 bytes
+ .../evidence/creator-startup.json                  |    23 +
+ .../evidence/development-attempts.json             |    14 +
+ .../evidence/diff-summary.txt                      |    88 +
+ .../evidence/final-04-calling-1080.png             |   Bin 0 -> 245563 bytes
+ .../evidence/final-04-calling-720.png              |   Bin 0 -> 156580 bytes
+ .../evidence/final-06-wristband-1080.png           |   Bin 0 -> 236991 bytes
+ .../evidence/final-06-wristband-720.png            |   Bin 0 -> 130610 bytes
+ .../evidence/final-06-wristband-committed-720.png  |   Bin 0 -> 121703 bytes
+ .../evidence/final-07-hypothesis-720.png           |   Bin 0 -> 114605 bytes
+ .../evidence/final-08-dugout-live-720.png          |   Bin 0 -> 146758 bytes
+ ...final-09-negotiation-persuade-prototype-720.png |   Bin 0 -> 150234 bytes
+ .../final-09-negotiation-prototype-720.png         |   Bin 0 -> 148641 bytes
+ .../evidence/final-10-execution-720.png            |   Bin 0 -> 139772 bytes
+ .../evidence/final-11-result-and-terminal-720.png  |   Bin 0 -> 151312 bytes
+ .../evidence/final-verification.json               |   107 +
+ .../integrated-match-alpha-v0-1/evidence/http.json |    56 +
+ .../evidence/journal-safety.json                   |    10 +
+ .../evidence/left-batter.json                      |    22 +
+ .../evidence/native-contracts.json                 |    70 +
+ .../evidence/offline-retry.json                    |     8 +
+ .../evidence/package-a-attempt-1.json              |     8 +
+ .../evidence/package-a.json                        |  1029 ++
+ .../evidence/pause.json                            |     8 +
+ .../evidence/presentation.json                     |    11 +
+ .../evidence/reference/page-1.jpg                  |   Bin 0 -> 411774 bytes
+ .../evidence/reference/page-2.jpg                  |   Bin 0 -> 542374 bytes
+ .../evidence/reference/page-3.jpg                  |   Bin 0 -> 532054 bytes
+ .../evidence/reference/page-4.jpg                  |   Bin 0 -> 441942 bytes
+ .../evidence/second-active-restore.json            |    11 +
+ .../evidence/second-active-restored-720.png        |   Bin 0 -> 139917 bytes
+ .../evidence/ui-command-replay.json                |    19 +
+ .../evidence/ui-final-save.json.gz                 |   Bin 0 -> 1372324 bytes
+ scripts/alpha/finalize.cjs                         |    28 +
+ scripts/alpha/import-baseline.cjs                  |    59 +
+ tests/alpha/browser-manga.js                       |    23 +
+ tests/alpha/browser-panels.js                      |    75 +
+ tests/alpha/creator-smoke.js                       |    12 +
+ tests/alpha/http.cjs                               |    23 +
+ tests/alpha/journal-safety.cjs                     |    18 +
+ tests/alpha/native-contracts.cjs                   |    48 +
+ tests/alpha/presentation.cjs                       |    17 +
+ tests/alpha/runtime.cjs                            |    77 +
+ tests/alpha/ui-command-replay.cjs                  |    36 +
+ 92 files changed, 13432 insertions(+)

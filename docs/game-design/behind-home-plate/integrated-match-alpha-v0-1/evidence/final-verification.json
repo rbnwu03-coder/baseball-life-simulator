@@ -1,0 +1,107 @@
+{
+  "status": "PASS",
+  "overall": "PARTIAL PASS — PLAYTEST WITH LIMITATIONS",
+  "sourceBytePreservation": true,
+  "originalMainWorkingTreePreserved": true,
+  "original": {
+    "branch": "checkpoint/narrative-feedback-2026-10-28",
+    "head": "33abdcb151d0a6becef640aab778a87ce3cbec68",
+    "status": " M docs/design-optimization/README.md\n M tests/baseball-match-foundation-2-2-test.js\n M tests/goal-balance-test.js\n M tests/high-school-integration-1-2-2-2-test.js\n M tests/high-school-integration-1-2-test.js\n?? .worktrees/\n?? PHASE2-SLIMMING-CANDIDATES.csv\n?? PHASE2-SLIMMING-REPORT.md\n?? alpha-720-initial.png\n?? catcher_gdd_v0.5_D16/\n?? docs/design-optimization/10-checkpoint-regression-baseline.md\n?? docs/design-optimization/11-health-flow-and-design-contract.md\n?? docs/design-optimization/12-high-school-health-opportunity-candidate.md\n?? docs/design-optimization/13-y1-health-integration-acceptance.md\n?? docs/design-optimization/checkpoint-regression-v1/\n?? docs/design-optimization/feedback-repair-v1/after-acceptance.json\n?? docs/design-optimization/feedback-repair-v1/after.json\n?? docs/design-optimization/feedback-repair-v1/before-acceptance.json\n?? docs/design-optimization/feedback-repair-v1/before-final.json\n?? docs/design-optimization/health-flow-v1/\n?? docs/design-optimization/health-opportunity-candidate-v1/\n?? docs/design-optimization/health-opportunity-candidate-v2/\n?? docs/design-optimization/health-opportunity-candidate-v3/\n?? docs/design-optimization/legacy-feedback-v1/original-14-acceptance.json\n?? docs/design-optimization/legacy-feedback-v1/original-14-final.json\n?? docs/design-optimization/legacy-feedback-v1/original-14-initial.json\n?? docs/design-optimization/y1-health-integration-acceptance-v1/\n?? docs/design-optimization/y1-health-page-acceptance-retry-v1/\n?? docs/game-design/\n?? docs/ss-reach-access-rejection-proof-v0.1-candidate-replay-facts-evidence.json\n?? docs/ss-reachable-controlled-scenario-v0.1-candidate-replay-facts-evidence.json\n?? docs/ss-strategic-scenario-fixture-pa-ledger-integration-v0.1-candidate-replay-facts-evidence.json\n?? integration/\n?? research-phase1-2026-11-11/\n?? research-phase2-decision-loop-2026-11-11/\n?? \"\\345\\234\\250\\346\\234\\254\\345\\243\\230\\346\\235\\277\\347\\232\\204\\345\\276\\214\\346\\226\\271\\357\\275\\234\\346\\257\\224\\350\\263\\275\\344\\273\\213\\351\\235\\242\\350\\250\\255\\350\\250\\210.pdf\"\n",
+    "diffSha": "10b02c72d709810ab539ce08bd65a81687c587ce3db68b2d39618d69cbd17673",
+    "stagedSha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "importedFilesVerified": 2068,
+  "runtimeDigest": "b2bffd98c23f434fce2f329cb06f3986e96e36204dc7346d999b1541216953f2",
+  "branch": "feat/bhp-integrated-match-experience-alpha-v0-1",
+  "worktree": "E:\\meng\\baseball_life_sim_semirefactor\\.worktrees\\bhp-integrated-match-alpha-v0-1",
+  "codeCheckpoint": "83b18f557a24b4b5914fe8358f3a09daa2163a55",
+  "gateA": "PASS_WITH_ORIGINAL_ADMISSION_LIMITS",
+  "gateB": "PASS_WITH_EXPLICIT_PROTOTYPES",
+  "gateC": "PARTIAL",
+  "gateD": "READY_WITH_LIMITATIONS",
+  "stage1": "PARTIAL",
+  "stage2": "PASS_WITH_ORIGINAL_ADMISSION_LIMITS",
+  "humanParticipants": 0,
+  "externalTesters": 0,
+  "push": false,
+  "merge": false,
+  "stage3Started": false,
+  "checks": [
+    {
+      "file": "evidence/package-a.json",
+      "status": "PASS",
+      "sha256": "a97f176615fc74d48964e8e12b562b81af33a8907764479180c95fbce670423c"
+    },
+    {
+      "file": "evidence/native-contracts.json",
+      "status": "PASS",
+      "sha256": "dc7b042d41c677b403c18281dc2bdf8d0a45b9da599f3e09401bf03a68bc1da5"
+    },
+    {
+      "file": "evidence/browser-panels.json",
+      "status": "PASS",
+      "sha256": "23771c444f978f9a4c2f25095ecb778208a07ae48f7e78d706a2ec593a754e9a"
+    },
+    {
+      "file": "evidence/browser-match.json",
+      "status": "PASS",
+      "sha256": "26dcac42666b18f5df75c089f4e3d69d1c594469cb353c89eab96cebe024c9bb"
+    },
+    {
+      "file": "evidence/ui-command-replay.json",
+      "status": "PASS",
+      "sha256": "a31c56b0f41ce54790f26b8349926589fa547c97b1e8cb2cc5fd79a07ec5ed44"
+    },
+    {
+      "file": "evidence/journal-safety.json",
+      "status": "PASS",
+      "sha256": "060436569fac44af236700fa88e53c96cf4da977c6077ba24b37d830f15d3b08"
+    },
+    {
+      "file": "evidence/second-active-restore.json",
+      "status": "PASS",
+      "sha256": "a65a154b2b14f6d63274c81d9eca85f36d0f16aece1616549511299445d137d6"
+    },
+    {
+      "file": "evidence/presentation.json",
+      "status": "PASS",
+      "sha256": "84cb343e5ea4a64825b81b3d20373c86b475519c39f4d7c2108e91d5544162a1"
+    },
+    {
+      "file": "evidence/automatic-manga.json",
+      "status": "PASS",
+      "sha256": "506e30a7ff78a01278a60e8f6ceb23a1d571c561b3632b573dc6007fbdf53cbe"
+    },
+    {
+      "file": "evidence/http.json",
+      "status": "PASS",
+      "sha256": "029fb91f07db9872f7fc25c453629959816ae5ea9bb687e812d4dbd7697d9ecd"
+    },
+    {
+      "file": "evidence/offline-retry.json",
+      "status": "PASS",
+      "sha256": "82d60141556ee994c927270764e73e186586f65a2ed809d1dad538db3bd7b771"
+    },
+    {
+      "file": "evidence/pause.json",
+      "status": "PASS",
+      "sha256": "fcad520b857293496450cd58df6801e0a4e49ed733732e524a7835e7125527f5"
+    },
+    {
+      "file": "evidence/creator-startup.json",
+      "status": "PASS",
+      "sha256": "467fd064249fd66aa2f13322523bd6d121004882cd0ebf452b1b5a8f40a29d6a"
+    }
+  ],
+  "graphCoverage": "Unavailable; bounded source fallback. No exhaustive graph claim.",
+  "unrun": [
+    "unrelated high-school full suite",
+    "manual second-pitcher repertoire",
+    "left-handed live target consumer",
+    "formal scouting/dynamic approach/negotiation"
+  ],
+  "failedAttemptEvidence": [
+    "package-a-attempt-1.json",
+    "development-attempts.json"
+  ]
+}

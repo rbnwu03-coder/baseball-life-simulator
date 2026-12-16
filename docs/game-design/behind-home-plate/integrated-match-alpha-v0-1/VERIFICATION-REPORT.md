@@ -25,7 +25,7 @@ Stage 1 為 PARTIAL；Stage 2 在既有合法來源範圍 PASS。沒有用 UI �
 | `node tests/alpha/journal-safety.cjs` | PASS | `journal-safety.json`；舊 Load receipt、重封 seed／生命週期／未來筆記拒絕；失敗前後正式 state 不變，合法 Load 仍成功 |
 | `node tests/alpha/presentation.cjs` | PASS | `presentation.json`；R／L 鏡射、S 未知、帶外不假定位、取消舊 reveal、skip／replay 不改資料；此處是明示 Presentation Fixture，不冒稱 Native 投球 |
 | `node tests/alpha/http.cjs`（服務執行中） | PASS | `http.json`；token／origin／Host、額外 read 欄位、未知方法、舊 session、超量 body、未授權球種及私有路徑拒絕，完整 public projection 不變 |
-| `node tests/alpha/ui-command-replay.cjs evidence路徑` | PASS | `ui-command-replay.json`／`ui-final-save.json.gz`；直接使用本輪 UI 的原命令 ID，不安裝 checkpoint、不注入結果；110 原命令／receipt 與完整 Native Save bytes exact |
+| `node tests/alpha/ui-command-replay.cjs` | PASS | `ui-command-replay.json`／`ui-final-save.json.gz`；直接使用本輪 UI 的原命令 ID，不安裝 checkpoint、不注入結果；110 原命令／receipt 與完整 Native Save bytes exact；重現時可把保存的 gzip 路徑作參數 |
 | Playwright `tests/alpha/browser-panels.js` | PASS，修正 Skip 鎖後的新場次 | `browser-panels.json`；兩尺寸、筆記、四種原型聲音與協商、按住 Enter 一球、真 type／zone、UI Save／Load exact |
 | Playwright `tests/alpha/browser-manga.js` | PASS | `automatic-manga.json`；實際已提交自動事件 L2／L3、略過與回顧、Record 不變；L0 不強迫演出 |
 | 實際瀏覽器完整內部遊玩 | PASS | `browser-match.json`、`second-active-restore.json`、`left-batter.json`、`pause.json`、`offline-retry.json`；原始畫面見索引 |
