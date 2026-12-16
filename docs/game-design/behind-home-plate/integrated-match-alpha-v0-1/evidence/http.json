@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "missing-token",
+      "status": 403
+    },
+    {
+      "name": "foreign-origin",
+      "status": 403
+    },
+    {
+      "name": "non-json-content-type",
+      "status": 403
+    },
+    {
+      "name": "extra-read-field",
+      "status": 400
+    },
+    {
+      "name": "unknown-method",
+      "status": 400
+    },
+    {
+      "name": "stale-session",
+      "status": 400
+    },
+    {
+      "name": "oversized-body",
+      "status": 413
+    },
+    {
+      "name": "unauthorized-pitch-type",
+      "status": 400
+    },
+    {
+      "name": "/app.mjs?x=1",
+      "status": 404
+    },
+    {
+      "name": "/.alpha/play/alpha-slot.json",
+      "status": 404
+    },
+    {
+      "name": "/unknown",
+      "status": 404
+    },
+    {
+      "name": "foreign-host",
+      "status": 403
+    }
+  ],
+  "fullPublicProjectionUnchanged": true,
+  "recordSha": "2c83042735146e8a564f7db7db430a8a183a66a90178598c729df3c655929db7",
+  "privateDataPathsNotServed": true
+}

@@ -1,6 +1,6 @@
 # Alpha v0.1 Implementation Matrix
 
-2026-12-16。Phase 0 初始矩陣；驗收完成後以同檔更新。LIVE 指正式比賽 owner 接線，初始人物／能力仍為已 admission 的 TEST_ONLY_FIXTURE，並不等於正式聯盟資料。
+2026-12-16。Phase 0 建立並於交付更新。下表分類表示本輪處理方式，實際完成狀態及證據見末表。LIVE 指正式比賽 owner 接線，初始人物／能力仍為已 admission 的 TEST_ONLY_FIXTURE，並不等於正式聯盟資料。
 
 | 功能／設計 | 分類 | Existing owner／程式 | 本輪處理／驗證 | 依賴與限制 |
 |---|---|---|---|---|
@@ -19,3 +19,23 @@
 | Stage 3、完整聯盟、贊助、媒體、生涯 | DEFERRED | 不施工 | 保留 D16／Stage 3 Gate | 本輪到 Alpha 交付停止 |
 
 Baseline 與全部原樣匯入檔 SHA：`evidence/baseline.json`。原主工作區五個 tracked 修改與既有候選不改。
+
+## 最終完成狀態
+
+| 項目 | 完成狀態 | 證據／實際位置 |
+|---|---|---|
+| A 正常開局到正式終場與 once-only | 已沿用＋已整合；有限範圍 PASS | `alpha/session.cjs`；`evidence/package-a.json`：105 命令全狀態／Save exact；`ui-command-replay.json`：實際 UI 的 110 命令／receipt／最終 bytes exact |
+| 共用 UI、三種狀態、場景熱點、兩解析度 | 已完成 | `alpha/public/index.html`、`app.mjs`、`app.css`；`browser-panels.json`／`browser-match.json` |
+| 透視、左右站位與方向語義 | 已完成觀戰與 RHB calling；LHB calling BLOCKED | `scene.mjs`；`left-batter.json`、`presentation.json`，最後版代表圖為 `05-left-batter-final-*` |
+| Match Director／Importance／速度／略過／回顧 | 已沿用＋已完成 Alpha 配置 | 原 Director bytes 未變；新 `AlphaDirector.summary`；`automatic-manga.json`／`presentation.json`／`ui-command-replay.json` |
+| 真球種／九方向 consumer／四階因果 | 已整合 | 原 repertoire／targets／authority；`native-contracts.json`、`browser-panels.json`；只有江越具手動來源 |
+| 本場 person ID 歷史／公開觀察 | 已沿用＋已整合 | 原 `matchup.cjs`／`bip-observation.cjs`／commentary；第二次實際接管與先前 PA：`second-active-restore.json` |
+| 私人假說、來源引用、支持／抵觸 | 已完成；不自動判對錯 | `alpha/session.cjs` journal；`journal-safety.json`／`browser-panels.json` |
+| 球探預設假說／動態策略 | BLOCKED | 沒有注入虛構報告；D08／D19 見待決文件 |
+| 四類休息區訊息與投捕協商 | 已完成 PROTOTYPE；正式 owner BLOCKED | `app.mjs` rehearsal，獨立 localStorage；瀏覽器證明正式 Record 與私人 journal 均不變 |
+| Save／Load／舊 callback／失敗安全 | 已完成接線；效能仍有限制 | 原 slot bytes＋Alpha envelope；`journal-safety.json`、`second-active-restore.json`、`offline-retry.json`；跨程序 UI 冷讀 46.052 秒 |
+| 下一場 reset／獨立創作者 profile | 已完成 | `newMatch`；`.alpha/creator` 與技術資料隔離；最終啟動 smoke 證據 |
+| 投手更換／額外手動投手／帶外八區 | BLOCKED／DEFERRED | 目前沒有可接通的正式來源與公開流程，不以新標籤偽裝功能 |
+| Stage 3 與完整聯盟 | DEFERRED | 無施工，D16／Stage 3 Gate 保留 |
+
+工程 Gate：A 有限範圍 PASS；B PASS（人物畫面明示 PROTOTYPE）；C PARTIAL；D 可接受有限創作者試玩。Stage 1 PARTIAL，Stage 2 在既有合法來源範圍 PASS，整體為 PARTIAL PASS。

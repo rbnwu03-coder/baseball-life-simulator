@@ -106,7 +106,7 @@ async function createExperience({ directory, seed = 2 } = {}) {
     shape(request, ['method','input','id','sessionId']);
     check(typeof request.id === 'string' && /^[a-zA-Z0-9:_-]{8,100}$/.test(request.id), 'ALPHA_COMMAND_ID_REQUIRED');
     const fingerprint = sha(request), prior = receipts.get(request.id);
-    if (prior) { check(prior.fingerprint === fingerprint, 'ALPHA_COMMAND_ID_CONFLICT'); if (!prior.response) prior.response = await publicView(); return clone(prior.response); }
+    if (prior) { check(prior.fingerprint === fingerprint, 'ALPHA_COMMAND_ID_CONFLICT'); check(prior.generation === generation, 'ALPHA_COMMAND_FROM_PREVIOUS_LOAD'); if (!prior.response) prior.response = await publicView(); return clone(prior.response); }
     check(!busy, 'ALPHA_OPERATION_IN_PROGRESS');
     check(request.sessionId === ownerId, 'ALPHA_STALE_SESSION');
     check(receipts.size < 5000, 'ALPHA_SESSION_COMMAND_LIMIT');
@@ -132,7 +132,7 @@ async function createExperience({ directory, seed = 2 } = {}) {
         check(['submitCatcherIntent','continueMatch','beginDetailedSegment','returnDetailedSegment'].includes(method), 'ALPHA_METHOD_NOT_ALLOWED');
         await session.invoke(method, input);
       }
-      const committed = { fingerprint, response: null }; receipts.set(request.id, committed);
+      const committed = { fingerprint, generation, response: null }; receipts.set(request.id, committed);
       const response = await publicView(); committed.response = response;
       return clone(response);
     } finally { busy = false; }
