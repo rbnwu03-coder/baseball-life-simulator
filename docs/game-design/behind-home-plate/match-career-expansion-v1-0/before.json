@@ -1,0 +1,1657 @@
+﻿{
+  "games": 512,
+  "selected": 20,
+  "scenarios": {
+    "large": {
+      "seed": 1,
+      "start": {
+        "home": 8,
+        "away": 2
+      }
+    },
+    "tie": {
+      "seed": 2,
+      "start": {
+        "home": 6,
+        "away": 6
+      }
+    },
+    "low": {
+      "seed": 11,
+      "start": {
+        "home": 1,
+        "away": 2
+      }
+    }
+  },
+  "endings": {
+    "homeAheadAfterTop": 306,
+    "walkOff": 27,
+    "exhibitionDraw": 31,
+    "awayAheadAfterBottom": 148
+  },
+  "outcomes": {
+    "single": 2119,
+    "out": 2589,
+    "strikeout": 1763,
+    "walk": 50,
+    "doublePlay": 128,
+    "double": 202,
+    "triple": 30,
+    "homeRun": 1
+  },
+  "modes": {
+    "auto": 13604,
+    "manual": 6448
+  },
+  "paired": {
+    "strong": {
+      "PA": 120,
+      "hits": 65,
+      "walks": 0,
+      "swings": 166,
+      "heldClass": 233,
+      "pitches": 252,
+      "outs": 55
+    },
+    "developing": {
+      "PA": 120,
+      "hits": 34,
+      "walks": 0,
+      "swings": 181,
+      "heldClass": 289,
+      "pitches": 309,
+      "outs": 86
+    },
+    "expand": {
+      "PA": 120,
+      "hits": 35,
+      "walks": 21,
+      "swings": 168,
+      "heldClass": 429,
+      "pitches": 475,
+      "outs": 64
+    },
+    "challenge": {
+      "PA": 120,
+      "hits": 52,
+      "walks": 0,
+      "swings": 180,
+      "heldClass": 267,
+      "pitches": 286,
+      "outs": 68
+    },
+    "lowControl": {
+      "PA": 120,
+      "hits": 56,
+      "walks": 0,
+      "swings": 178,
+      "heldClass": 222,
+      "pitches": 280,
+      "outs": 64
+    },
+    "fastball": {
+      "PA": 120,
+      "hits": 52,
+      "walks": 0,
+      "swings": 180,
+      "heldClass": 261,
+      "pitches": 280,
+      "outs": 68
+    },
+    "middle": {
+      "PA": 120,
+      "hits": 55,
+      "walks": 0,
+      "swings": 177,
+      "heldClass": 262,
+      "pitches": 281,
+      "outs": 65
+    },
+    "fielding": {
+      "PA": 120,
+      "hits": 40,
+      "walks": 0,
+      "swings": 180,
+      "heldClass": 267,
+      "pitches": 286,
+      "outs": 80
+    }
+  },
+  "resume": {
+    "checkpointPitchDigest": "9d626b9dbcf41df8252a415509f7fc42306f2de4cca402762abd3244222086e4",
+    "archiveDigest": "97828b52fe6ea881f713ef7f82c82b5260e3a5199bc702577d517e7687f5d589",
+    "coldReplay": true,
+    "choices": [
+      "battery",
+      "film"
+    ]
+  },
+  "strata": {
+    "PA": {
+      "compressed / away": {
+        "out": 5828,
+        "productiveOut": 1874,
+        "single": 2986,
+        "double": 1094,
+        "strikeout": 1514,
+        "walk": 1572,
+        "triple": 328,
+        "homeRun": 181
+      },
+      "compressed / home": {
+        "out": 8250,
+        "single": 4226,
+        "walk": 2405,
+        "triple": 537,
+        "homeRun": 417,
+        "productiveOut": 2706,
+        "strikeout": 1902,
+        "double": 1561
+      },
+      "detailed / away": {
+        "single": 2119,
+        "out": 2717,
+        "strikeout": 1763,
+        "walk": 50,
+        "double": 202,
+        "triple": 30,
+        "homeRun": 1
+      }
+    },
+    "execution": {
+      "fastball/middle-away/challenge/competitiveStrike": {
+        "competitiveStrike/outer-middle": 198,
+        "competitiveStrike/inner-low-strike": 16,
+        "hitterPitch/middle-middle": 8,
+        "competitiveStrike/inner-middle-strike": 82,
+        "competitiveStrike/outer-high-strike": 44,
+        "competitiveStrike/outer-low-strike": 38,
+        "competitiveStrike/middle-middle-strike": 115,
+        "hitterPitch/outer-middle-core": 7,
+        "hitterPitch/inner-middle-core": 4,
+        "competitiveStrike/inner-high-strike": 16,
+        "edgeStrike/inner-middle-edge": 3,
+        "hitterPitch/outer-high-core": 2,
+        "chasePitch/inner-high-chase": 1,
+        "edgeStrike/middle-middle-edge": 5,
+        "edgeStrike/outer-low": 2,
+        "edgeStrike/inner-high-edge": 1,
+        "edgeStrike/outer-high-edge": 1,
+        "hitterPitch/inner-high-core": 1,
+        "edgeStrike/outer-middle-edge": 3
+      },
+      "slider/high-middle/challenge/competitiveStrike": {
+        "competitiveStrike/middle-high-strike": 283,
+        "competitiveStrike/outer-high-strike": 50,
+        "edgeStrike/inner-high-edge": 3,
+        "competitiveStrike/inner-high-strike": 56,
+        "competitiveStrike/middle-middle-strike": 108,
+        "edgeStrike/middle-middle-edge": 5,
+        "hitterPitch/middle-middle": 3,
+        "hitterPitch/middle-high-core": 9,
+        "edgeStrike/middle-high-edge": 13,
+        "hitterPitch/inner-high-core": 3,
+        "chasePitch/middle-high-chase": 2,
+        "hitterPitch/outer-high-core": 2,
+        "edgeStrike/outer-high-edge": 1,
+        "chasePitch/inner-high-chase": 1
+      },
+      "slider/middle-inside/challenge/competitiveStrike": {
+        "competitiveStrike/middle-middle-strike": 92,
+        "competitiveStrike/inner-high-strike": 40,
+        "edgeStrike/inner-middle-edge": 7,
+        "competitiveStrike/inner-middle-strike": 189,
+        "competitiveStrike/outer-middle": 64,
+        "competitiveStrike/outer-low-strike": 20,
+        "competitiveStrike/inner-low-strike": 41,
+        "edgeStrike/outer-middle-edge": 2,
+        "edgeStrike/middle-middle-edge": 3,
+        "chasePitch/inner-middle-chase": 2,
+        "competitiveStrike/outer-high-strike": 15,
+        "hitterPitch/inner-middle-core": 5,
+        "hitterPitch/outer-middle-core": 1,
+        "edgeStrike/inner-high-edge": 2,
+        "hitterPitch/outer-high-core": 1,
+        "clearBall/inner-middle-ball": 1,
+        "edgeStrike/outer-high-edge": 2,
+        "chasePitch/middle-middle-chase": 1,
+        "hitterPitch/middle-middle": 2,
+        "edgeStrike/inner-low-edge": 1,
+        "edgeStrike/outer-low": 1
+      },
+      "fastball/middle-inside/challenge/competitiveStrike": {
+        "competitiveStrike/middle-middle-strike": 95,
+        "competitiveStrike/outer-high-strike": 13,
+        "competitiveStrike/outer-middle": 94,
+        "competitiveStrike/inner-middle-strike": 180,
+        "competitiveStrike/inner-low-strike": 42,
+        "competitiveStrike/inner-high-strike": 27,
+        "competitiveStrike/outer-low-strike": 18,
+        "hitterPitch/inner-middle-core": 6,
+        "chasePitch/inner-middle-chase": 4,
+        "edgeStrike/inner-middle-edge": 6,
+        "hitterPitch/middle-middle": 3,
+        "hitterPitch/inner-high-core": 1,
+        "hitterPitch/outer-low-core": 3,
+        "hitterPitch/outer-middle-core": 3,
+        "edgeStrike/outer-middle-edge": 5,
+        "edgeStrike/outer-high-edge": 1,
+        "edgeStrike/middle-middle-edge": 9,
+        "edgeStrike/outer-low": 2,
+        "edgeStrike/inner-low-edge": 1
+      },
+      "fastball/middle-middle/expand/edgeStrike": {
+        "edgeStrike/middle-middle-edge": 213,
+        "edgeStrike/middle-low-edge": 69,
+        "edgeStrike/inner-middle-edge": 61,
+        "hitterPitch/middle-low-core": 1,
+        "competitiveStrike/middle-middle-strike": 10,
+        "competitiveStrike/inner-middle-strike": 4,
+        "edgeStrike/outer-middle-edge": 52,
+        "competitiveStrike/middle-high-strike": 1,
+        "edgeStrike/middle-high-edge": 54,
+        "competitiveStrike/outer-middle": 7,
+        "chasePitch/middle-middle-chase": 6,
+        "clearBall/middle-low-ball": 2,
+        "clearBall/middle-middle-ball": 2,
+        "chasePitch/outer-middle-chase": 3,
+        "competitiveStrike/middle-low-strike": 6,
+        "chasePitch/middle-low-chase": 3,
+        "chasePitch/middle-high-chase": 2,
+        "chasePitch/inner-middle-chase": 2
+      },
+      "fastball/high-inside/expand/chasePitch": {
+        "chasePitch/inner-middle-chase": 58,
+        "chasePitch/middle-high-chase": 100,
+        "chasePitch/inner-high-chase": 118,
+        "chasePitch/outer-high-chase": 52,
+        "chasePitch/outer-middle-chase": 20,
+        "edgeStrike/inner-middle-edge": 4,
+        "clearBall/inner-middle-ball": 4,
+        "competitiveStrike/inner-high-strike": 2,
+        "clearBall/well-outside": 1,
+        "competitiveStrike/outer-high-strike": 1,
+        "clearBall/middle-high-ball": 4,
+        "competitiveStrike/middle-high-strike": 1,
+        "edgeStrike/outer-middle-edge": 2,
+        "edgeStrike/inner-high-edge": 5,
+        "competitiveStrike/inner-middle-strike": 2,
+        "clearBall/inner-high-ball": 3,
+        "edgeStrike/middle-high-edge": 3,
+        "clearBall/outer-high-ball": 1
+      },
+      "fastball/high-away/expand/chasePitch": {
+        "chasePitch/outer-high-chase": 130,
+        "chasePitch/outer-middle-chase": 77,
+        "chasePitch/inner-high-chase": 50,
+        "chasePitch/middle-high-chase": 95,
+        "edgeStrike/inner-high-edge": 2,
+        "edgeStrike/outer-middle-edge": 5,
+        "edgeStrike/middle-high-edge": 13,
+        "chasePitch/inner-middle-chase": 28,
+        "edgeStrike/outer-high-edge": 6,
+        "clearBall/outer-high-ball": 6,
+        "clearBall/middle-high-ball": 5,
+        "clearBall/inner-middle-ball": 5,
+        "clearBall/well-outside": 3,
+        "clearBall/inner-high-ball": 1,
+        "competitiveStrike/outer-high-strike": 1
+      },
+      "fastball/high-middle/expand/edgeStrike": {
+        "edgeStrike/middle-high-edge": 77,
+        "edgeStrike/middle-middle-edge": 40,
+        "competitiveStrike/middle-high-strike": 6,
+        "edgeStrike/outer-high-edge": 20,
+        "chasePitch/middle-high-chase": 3,
+        "edgeStrike/inner-high-edge": 22,
+        "chasePitch/outer-high-chase": 1,
+        "clearBall/middle-high-ball": 1,
+        "chasePitch/middle-middle-chase": 1,
+        "hitterPitch/middle-middle": 1
+      },
+      "slider/high-away/expand/chasePitch": {
+        "chasePitch/middle-high-chase": 104,
+        "chasePitch/outer-middle-chase": 87,
+        "clearBall/outer-high-ball": 6,
+        "chasePitch/inner-high-chase": 37,
+        "chasePitch/outer-high-chase": 108,
+        "clearBall/well-outside": 8,
+        "edgeStrike/outer-middle-edge": 4,
+        "edgeStrike/inner-high-edge": 4,
+        "chasePitch/inner-middle-chase": 27,
+        "edgeStrike/outer-high-edge": 5,
+        "competitiveStrike/inner-high-strike": 1,
+        "clearBall/middle-high-ball": 4,
+        "edgeStrike/inner-middle-edge": 3,
+        "edgeStrike/middle-high-edge": 4
+      },
+      "fastball/high-middle/expand/chasePitch": {
+        "clearBall/middle-high-ball": 8,
+        "chasePitch/middle-middle-chase": 95,
+        "chasePitch/outer-high-chase": 68,
+        "chasePitch/middle-high-chase": 189,
+        "competitiveStrike/middle-high-strike": 3,
+        "chasePitch/inner-high-chase": 38,
+        "edgeStrike/middle-high-edge": 3,
+        "competitiveStrike/middle-middle-strike": 2,
+        "clearBall/outer-high-ball": 4,
+        "edgeStrike/outer-high-edge": 4,
+        "clearBall/inner-high-ball": 2,
+        "edgeStrike/inner-high-edge": 1,
+        "edgeStrike/middle-middle-edge": 4,
+        "competitiveStrike/inner-high-strike": 2,
+        "clearBall/middle-middle-ball": 4
+      },
+      "fastball/low-inside/challenge/competitiveStrike": {
+        "competitiveStrike/middle-low-strike": 95,
+        "competitiveStrike/inner-low-strike": 160,
+        "competitiveStrike/outer-low-strike": 70,
+        "competitiveStrike/inner-middle-strike": 80,
+        "edgeStrike/middle-low-edge": 4,
+        "competitiveStrike/outer-middle": 23,
+        "hitterPitch/inner-middle-core": 2,
+        "hitterPitch/outer-low-core": 2,
+        "edgeStrike/inner-low-edge": 4,
+        "hitterPitch/inner-low-core": 10,
+        "hitterPitch/outer-middle-core": 1,
+        "hitterPitch/middle-low-core": 5,
+        "edgeStrike/inner-middle-edge": 3,
+        "edgeStrike/outer-low": 2,
+        "chasePitch/outer-middle-chase": 1,
+        "chasePitch/middle-low-chase": 3
+      },
+      "slider/low-away/expand/chasePitch": {
+        "chasePitch/middle-low-chase": 235,
+        "chasePitch/outer-middle-chase": 175,
+        "chasePitch/outer-below": 321,
+        "chasePitch/inner-middle-chase": 72,
+        "edgeStrike/inner-low-edge": 9,
+        "edgeStrike/outer-middle-edge": 8,
+        "edgeStrike/middle-low-edge": 9,
+        "clearBall/middle-low-ball": 10,
+        "chasePitch/inner-low-chase": 88,
+        "edgeStrike/inner-middle-edge": 2,
+        "clearBall/inner-low-ball": 13,
+        "clearBall/well-outside": 10,
+        "clearBall/outer-low-ball": 14,
+        "edgeStrike/outer-low": 16,
+        "competitiveStrike/outer-middle": 5,
+        "clearBall/inner-middle-ball": 2,
+        "competitiveStrike/outer-low-strike": 2,
+        "competitiveStrike/middle-low-strike": 1,
+        "hitterPitch/outer-low-core": 1,
+        "competitiveStrike/inner-low-strike": 1,
+        "competitiveStrike/inner-middle-strike": 1
+      },
+      "fastball/middle-away/expand/chasePitch": {
+        "chasePitch/outer-high-chase": 43,
+        "chasePitch/inner-low-chase": 17,
+        "chasePitch/outer-middle-chase": 111,
+        "edgeStrike/middle-middle-edge": 7,
+        "chasePitch/outer-below": 39,
+        "chasePitch/inner-middle-chase": 53,
+        "chasePitch/middle-middle-chase": 104,
+        "clearBall/inner-high-ball": 3,
+        "chasePitch/inner-high-chase": 15,
+        "edgeStrike/inner-high-edge": 1,
+        "edgeStrike/inner-low-edge": 1,
+        "clearBall/middle-middle-ball": 7,
+        "clearBall/inner-middle-ball": 3,
+        "edgeStrike/outer-middle-edge": 10,
+        "competitiveStrike/outer-low-strike": 2,
+        "clearBall/outer-low-ball": 3,
+        "competitiveStrike/outer-middle": 1,
+        "clearBall/outer-high-ball": 1,
+        "edgeStrike/inner-middle-edge": 2,
+        "edgeStrike/outer-high-edge": 1,
+        "clearBall/well-outside": 1,
+        "edgeStrike/outer-low": 1,
+        "competitiveStrike/outer-high-strike": 1
+      },
+      "slider/low-inside/expand/edgeStrike": {
+        "competitiveStrike/middle-low-strike": 5,
+        "edgeStrike/inner-low-edge": 52,
+        "edgeStrike/middle-low-edge": 41,
+        "competitiveStrike/inner-low-strike": 3,
+        "edgeStrike/outer-low": 20,
+        "chasePitch/inner-middle-chase": 2,
+        "edgeStrike/inner-middle-edge": 28,
+        "chasePitch/middle-low-chase": 2,
+        "edgeStrike/outer-middle-edge": 8,
+        "competitiveStrike/inner-middle-strike": 2,
+        "clearBall/inner-middle-ball": 1,
+        "chasePitch/outer-below": 1,
+        "chasePitch/outer-middle-chase": 1,
+        "clearBall/inner-low-ball": 1
+      },
+      "slider/middle-middle/expand/edgeStrike": {
+        "edgeStrike/middle-middle-edge": 159,
+        "edgeStrike/outer-middle-edge": 40,
+        "edgeStrike/middle-high-edge": 51,
+        "edgeStrike/inner-middle-edge": 37,
+        "edgeStrike/middle-low-edge": 45,
+        "competitiveStrike/outer-middle": 1,
+        "chasePitch/middle-middle-chase": 12,
+        "chasePitch/inner-middle-chase": 2,
+        "competitiveStrike/middle-middle-strike": 9,
+        "clearBall/inner-middle-ball": 3,
+        "chasePitch/middle-high-chase": 2,
+        "chasePitch/outer-middle-chase": 2,
+        "clearBall/middle-middle-ball": 2,
+        "chasePitch/middle-low-chase": 3,
+        "clearBall/middle-low-ball": 2,
+        "competitiveStrike/middle-high-strike": 2,
+        "competitiveStrike/middle-low-strike": 1,
+        "clearBall/middle-high-ball": 1,
+        "competitiveStrike/inner-middle-strike": 1
+      },
+      "slider/low-middle/challenge/competitiveStrike": {
+        "competitiveStrike/outer-low-strike": 50,
+        "competitiveStrike/middle-middle-strike": 102,
+        "hitterPitch/outer-low-core": 6,
+        "competitiveStrike/middle-low-strike": 302,
+        "competitiveStrike/inner-low-strike": 63,
+        "hitterPitch/inner-low-core": 7,
+        "chasePitch/middle-low-chase": 4,
+        "edgeStrike/outer-low": 2,
+        "hitterPitch/middle-middle": 7,
+        "edgeStrike/middle-low-edge": 11,
+        "chasePitch/middle-middle-chase": 2,
+        "hitterPitch/middle-low-core": 12,
+        "edgeStrike/middle-middle-edge": 2
+      },
+      "slider/low-away/challenge/competitiveStrike": {
+        "competitiveStrike/outer-low-strike": 192,
+        "competitiveStrike/inner-low-strike": 72,
+        "edgeStrike/inner-low-edge": 5,
+        "competitiveStrike/middle-low-strike": 96,
+        "competitiveStrike/inner-middle-strike": 37,
+        "competitiveStrike/outer-middle": 59,
+        "edgeStrike/middle-low-edge": 2,
+        "hitterPitch/outer-low-core": 5,
+        "edgeStrike/outer-middle-edge": 3,
+        "hitterPitch/outer-middle-core": 3,
+        "edgeStrike/outer-low": 6,
+        "chasePitch/inner-low-chase": 2,
+        "hitterPitch/middle-low-core": 2,
+        "hitterPitch/inner-middle-core": 2,
+        "chasePitch/outer-middle-chase": 1,
+        "hitterPitch/inner-low-core": 1,
+        "edgeStrike/inner-middle-edge": 1
+      },
+      "slider/high-away/challenge/competitiveStrike": {
+        "competitiveStrike/middle-high-strike": 110,
+        "competitiveStrike/outer-middle": 74,
+        "competitiveStrike/outer-high-strike": 172,
+        "competitiveStrike/inner-middle-strike": 28,
+        "competitiveStrike/inner-high-strike": 81,
+        "edgeStrike/outer-high-edge": 6,
+        "hitterPitch/middle-high-core": 7,
+        "hitterPitch/outer-high-core": 3,
+        "chasePitch/outer-high-chase": 2,
+        "hitterPitch/outer-middle-core": 8,
+        "hitterPitch/inner-high-core": 2,
+        "edgeStrike/middle-high-edge": 2,
+        "edgeStrike/outer-middle-edge": 1,
+        "edgeStrike/inner-middle-edge": 1
+      },
+      "fastball/low-inside/expand/edgeStrike": {
+        "edgeStrike/middle-low-edge": 35,
+        "edgeStrike/inner-low-edge": 33,
+        "edgeStrike/inner-middle-edge": 28,
+        "edgeStrike/outer-low": 15,
+        "edgeStrike/outer-middle-edge": 7,
+        "competitiveStrike/middle-low-strike": 3,
+        "chasePitch/middle-low-chase": 3,
+        "competitiveStrike/inner-low-strike": 1,
+        "competitiveStrike/inner-middle-strike": 1
+      },
+      "fastball/low-middle/challenge/competitiveStrike": {
+        "competitiveStrike/middle-low-strike": 234,
+        "competitiveStrike/outer-low-strike": 42,
+        "hitterPitch/inner-low-core": 4,
+        "competitiveStrike/middle-middle-strike": 118,
+        "edgeStrike/middle-low-edge": 3,
+        "edgeStrike/middle-middle-edge": 3,
+        "competitiveStrike/inner-low-strike": 54,
+        "hitterPitch/middle-low-core": 10,
+        "hitterPitch/middle-middle": 3,
+        "edgeStrike/outer-low": 1,
+        "edgeStrike/inner-low-edge": 1,
+        "hitterPitch/outer-low-core": 2
+      },
+      "fastball/high-inside/expand/edgeStrike": {
+        "edgeStrike/middle-high-edge": 35,
+        "edgeStrike/inner-high-edge": 40,
+        "edgeStrike/outer-middle-edge": 8,
+        "hitterPitch/middle-high-core": 1,
+        "chasePitch/middle-high-chase": 2,
+        "edgeStrike/outer-high-edge": 17,
+        "edgeStrike/inner-middle-edge": 18,
+        "competitiveStrike/inner-middle-strike": 2,
+        "chasePitch/inner-middle-chase": 2,
+        "chasePitch/outer-high-chase": 2,
+        "competitiveStrike/middle-high-strike": 1,
+        "chasePitch/inner-high-chase": 3,
+        "chasePitch/outer-middle-chase": 1,
+        "hitterPitch/outer-middle-core": 1
+      },
+      "slider/middle-inside/expand/chasePitch": {
+        "chasePitch/outer-below": 23,
+        "chasePitch/inner-middle-chase": 101,
+        "chasePitch/inner-low-chase": 32,
+        "chasePitch/middle-middle-chase": 97,
+        "chasePitch/inner-high-chase": 33,
+        "clearBall/inner-middle-ball": 7,
+        "chasePitch/outer-middle-chase": 55,
+        "clearBall/outer-low-ball": 1,
+        "edgeStrike/outer-middle-edge": 3,
+        "edgeStrike/inner-middle-edge": 8,
+        "chasePitch/outer-high-chase": 26,
+        "edgeStrike/outer-low": 1,
+        "clearBall/well-outside": 2,
+        "edgeStrike/middle-middle-edge": 1,
+        "clearBall/middle-middle-ball": 6,
+        "edgeStrike/inner-low-edge": 1,
+        "clearBall/inner-high-ball": 1,
+        "competitiveStrike/inner-high-strike": 1,
+        "competitiveStrike/inner-middle-strike": 2,
+        "edgeStrike/inner-high-edge": 1,
+        "clearBall/inner-low-ball": 1
+      },
+      "fastball/high-away/challenge/competitiveStrike": {
+        "competitiveStrike/inner-middle-strike": 36,
+        "competitiveStrike/middle-high-strike": 108,
+        "competitiveStrike/outer-high-strike": 203,
+        "competitiveStrike/inner-high-strike": 88,
+        "competitiveStrike/outer-middle": 91,
+        "hitterPitch/outer-high-core": 8,
+        "edgeStrike/outer-high-edge": 9,
+        "edgeStrike/middle-high-edge": 4,
+        "chasePitch/outer-high-chase": 1,
+        "hitterPitch/inner-high-core": 2,
+        "hitterPitch/middle-high-core": 1,
+        "edgeStrike/inner-high-edge": 3,
+        "edgeStrike/outer-middle-edge": 1,
+        "hitterPitch/inner-middle-core": 1
+      },
+      "slider/middle-away/expand/chasePitch": {
+        "clearBall/inner-middle-ball": 2,
+        "chasePitch/middle-middle-chase": 90,
+        "chasePitch/outer-middle-chase": 103,
+        "edgeStrike/inner-high-edge": 2,
+        "chasePitch/inner-low-chase": 12,
+        "chasePitch/inner-middle-chase": 49,
+        "chasePitch/outer-below": 36,
+        "competitiveStrike/outer-middle": 2,
+        "edgeStrike/inner-low-edge": 2,
+        "chasePitch/outer-high-chase": 37,
+        "edgeStrike/middle-middle-edge": 7,
+        "clearBall/well-outside": 9,
+        "edgeStrike/outer-middle-edge": 9,
+        "clearBall/outer-low-ball": 3,
+        "chasePitch/inner-high-chase": 20,
+        "clearBall/middle-middle-ball": 5,
+        "edgeStrike/inner-middle-edge": 7,
+        "clearBall/inner-low-ball": 1,
+        "edgeStrike/outer-low": 3,
+        "edgeStrike/outer-high-edge": 2,
+        "clearBall/inner-high-ball": 1
+      },
+      "fastball/high-away/expand/edgeStrike": {
+        "edgeStrike/middle-high-edge": 37,
+        "edgeStrike/inner-high-edge": 24,
+        "edgeStrike/outer-high-edge": 28,
+        "competitiveStrike/outer-high-strike": 3,
+        "chasePitch/inner-high-chase": 1,
+        "chasePitch/outer-high-chase": 4,
+        "edgeStrike/inner-middle-edge": 9,
+        "edgeStrike/outer-middle-edge": 23,
+        "competitiveStrike/outer-middle": 3,
+        "competitiveStrike/inner-high-strike": 4,
+        "chasePitch/inner-middle-chase": 1,
+        "chasePitch/middle-high-chase": 1,
+        "competitiveStrike/middle-high-strike": 1
+      },
+      "fastball/middle-middle/challenge/competitiveStrike": {
+        "competitiveStrike/middle-middle-strike": 295,
+        "competitiveStrike/middle-low-strike": 58,
+        "competitiveStrike/inner-middle-strike": 68,
+        "edgeStrike/inner-middle-edge": 3,
+        "competitiveStrike/middle-high-strike": 60,
+        "competitiveStrike/outer-middle": 59,
+        "edgeStrike/outer-middle-edge": 2,
+        "hitterPitch/inner-middle-core": 4,
+        "hitterPitch/middle-middle": 11,
+        "edgeStrike/middle-middle-edge": 5,
+        "chasePitch/inner-middle-chase": 1,
+        "hitterPitch/middle-high-core": 4,
+        "chasePitch/middle-low-chase": 1,
+        "edgeStrike/middle-high-edge": 1,
+        "hitterPitch/middle-low-core": 1,
+        "edgeStrike/middle-low-edge": 2,
+        "chasePitch/middle-middle-chase": 1
+      },
+      "fastball/low-inside/expand/chasePitch": {
+        "chasePitch/inner-low-chase": 131,
+        "chasePitch/middle-low-chase": 96,
+        "chasePitch/outer-below": 51,
+        "chasePitch/inner-middle-chase": 55,
+        "clearBall/inner-low-ball": 5,
+        "clearBall/middle-low-ball": 5,
+        "chasePitch/outer-middle-chase": 25,
+        "edgeStrike/inner-middle-edge": 5,
+        "clearBall/well-outside": 4,
+        "edgeStrike/outer-middle-edge": 3,
+        "edgeStrike/middle-low-edge": 5,
+        "edgeStrike/inner-low-edge": 9,
+        "clearBall/inner-middle-ball": 8,
+        "edgeStrike/outer-low": 1,
+        "competitiveStrike/inner-low-strike": 1,
+        "competitiveStrike/middle-low-strike": 1,
+        "hitterPitch/outer-low-core": 1,
+        "clearBall/outer-low-ball": 1
+      },
+      "slider/high-inside/challenge/competitiveStrike": {
+        "competitiveStrike/inner-high-strike": 200,
+        "competitiveStrike/middle-high-strike": 121,
+        "competitiveStrike/inner-middle-strike": 89,
+        "competitiveStrike/outer-high-strike": 87,
+        "edgeStrike/inner-high-edge": 5,
+        "hitterPitch/middle-high-core": 3,
+        "competitiveStrike/outer-middle": 40,
+        "chasePitch/outer-high-chase": 1,
+        "hitterPitch/outer-high-core": 5,
+        "hitterPitch/inner-high-core": 7,
+        "edgeStrike/middle-high-edge": 4,
+        "edgeStrike/outer-middle-edge": 1,
+        "edgeStrike/outer-high-edge": 3,
+        "hitterPitch/inner-middle-core": 2,
+        "chasePitch/inner-high-chase": 1,
+        "hitterPitch/outer-middle-core": 1,
+        "edgeStrike/inner-middle-edge": 2
+      },
+      "slider/low-inside/challenge/competitiveStrike": {
+        "competitiveStrike/inner-low-strike": 165,
+        "competitiveStrike/inner-middle-strike": 73,
+        "competitiveStrike/middle-low-strike": 106,
+        "competitiveStrike/outer-low-strike": 99,
+        "edgeStrike/inner-middle-edge": 6,
+        "competitiveStrike/outer-middle": 28,
+        "edgeStrike/inner-low-edge": 6,
+        "chasePitch/outer-below": 1,
+        "hitterPitch/inner-low-core": 3,
+        "hitterPitch/outer-low-core": 2,
+        "hitterPitch/middle-low-core": 3,
+        "hitterPitch/inner-middle-core": 4,
+        "edgeStrike/outer-low": 4,
+        "edgeStrike/middle-low-edge": 4,
+        "chasePitch/inner-low-chase": 1
+      },
+      "slider/middle-inside/expand/edgeStrike": {
+        "edgeStrike/inner-high-edge": 9,
+        "edgeStrike/outer-middle-edge": 17,
+        "edgeStrike/outer-low": 9,
+        "edgeStrike/inner-middle-edge": 39,
+        "edgeStrike/middle-middle-edge": 37,
+        "chasePitch/inner-high-chase": 2,
+        "competitiveStrike/inner-middle-strike": 1,
+        "clearBall/outer-high-ball": 1,
+        "chasePitch/middle-middle-chase": 3,
+        "edgeStrike/outer-high-edge": 2,
+        "chasePitch/inner-low-chase": 1,
+        "competitiveStrike/outer-middle": 1,
+        "edgeStrike/inner-low-edge": 7,
+        "clearBall/well-outside": 1,
+        "competitiveStrike/middle-middle-strike": 1,
+        "hitterPitch/inner-middle-core": 1,
+        "chasePitch/inner-middle-chase": 2,
+        "chasePitch/outer-high-chase": 1,
+        "competitiveStrike/outer-low-strike": 1
+      },
+      "slider/high-middle/expand/chasePitch": {
+        "chasePitch/middle-middle-chase": 112,
+        "chasePitch/outer-high-chase": 50,
+        "hitterPitch/outer-high-core": 1,
+        "chasePitch/middle-high-chase": 166,
+        "chasePitch/inner-high-chase": 49,
+        "edgeStrike/outer-high-edge": 2,
+        "edgeStrike/middle-high-edge": 14,
+        "clearBall/middle-high-ball": 9,
+        "clearBall/middle-middle-ball": 9,
+        "edgeStrike/middle-middle-edge": 6,
+        "edgeStrike/inner-high-edge": 3,
+        "clearBall/outer-high-ball": 3,
+        "competitiveStrike/middle-middle-strike": 1,
+        "hitterPitch/middle-high-core": 2,
+        "competitiveStrike/middle-high-strike": 1,
+        "clearBall/inner-high-ball": 2
+      },
+      "slider/middle-middle/challenge/competitiveStrike": {
+        "competitiveStrike/middle-middle-strike": 223,
+        "competitiveStrike/middle-high-strike": 50,
+        "competitiveStrike/middle-low-strike": 40,
+        "competitiveStrike/outer-middle": 49,
+        "competitiveStrike/inner-middle-strike": 38,
+        "edgeStrike/middle-middle-edge": 6,
+        "hitterPitch/inner-middle-core": 3,
+        "hitterPitch/middle-low-core": 4,
+        "hitterPitch/middle-middle": 9,
+        "chasePitch/middle-middle-chase": 2,
+        "edgeStrike/inner-middle-edge": 2,
+        "hitterPitch/outer-middle-core": 1,
+        "hitterPitch/middle-high-core": 1
+      },
+      "slider/low-inside/expand/chasePitch": {
+        "chasePitch/inner-middle-chase": 80,
+        "chasePitch/inner-low-chase": 128,
+        "chasePitch/middle-low-chase": 111,
+        "chasePitch/outer-below": 52,
+        "chasePitch/outer-middle-chase": 26,
+        "edgeStrike/middle-low-edge": 9,
+        "edgeStrike/inner-low-edge": 5,
+        "edgeStrike/outer-low": 11,
+        "clearBall/outer-low-ball": 5,
+        "clearBall/inner-low-ball": 9,
+        "clearBall/middle-low-ball": 3,
+        "edgeStrike/inner-middle-edge": 3,
+        "competitiveStrike/inner-middle-strike": 1,
+        "clearBall/inner-middle-ball": 3,
+        "clearBall/well-outside": 2,
+        "competitiveStrike/inner-low-strike": 2
+      },
+      "slider/high-inside/expand/chasePitch": {
+        "chasePitch/inner-high-chase": 115,
+        "chasePitch/inner-middle-chase": 73,
+        "chasePitch/middle-high-chase": 100,
+        "chasePitch/outer-high-chase": 57,
+        "edgeStrike/middle-high-edge": 10,
+        "edgeStrike/inner-high-edge": 5,
+        "edgeStrike/outer-high-edge": 2,
+        "clearBall/inner-high-ball": 8,
+        "clearBall/middle-high-ball": 10,
+        "chasePitch/outer-middle-chase": 30,
+        "clearBall/well-outside": 3,
+        "competitiveStrike/middle-high-strike": 1,
+        "edgeStrike/inner-middle-edge": 2,
+        "clearBall/inner-middle-ball": 4,
+        "clearBall/outer-high-ball": 2,
+        "competitiveStrike/inner-high-strike": 1,
+        "competitiveStrike/outer-high-strike": 1
+      },
+      "fastball/middle-inside/expand/edgeStrike": {
+        "chasePitch/inner-middle-chase": 6,
+        "edgeStrike/middle-middle-edge": 44,
+        "edgeStrike/inner-middle-edge": 39,
+        "chasePitch/middle-middle-chase": 3,
+        "edgeStrike/outer-high-edge": 9,
+        "edgeStrike/inner-high-edge": 16,
+        "chasePitch/outer-middle-chase": 1,
+        "edgeStrike/outer-middle-edge": 14,
+        "competitiveStrike/inner-middle-strike": 3,
+        "chasePitch/inner-high-chase": 1,
+        "edgeStrike/inner-low-edge": 9,
+        "edgeStrike/outer-low": 2,
+        "clearBall/outer-low-ball": 1,
+        "chasePitch/inner-low-chase": 1,
+        "hitterPitch/inner-middle-core": 1
+      },
+      "slider/low-middle/expand/chasePitch": {
+        "chasePitch/middle-low-chase": 163,
+        "chasePitch/outer-below": 44,
+        "chasePitch/middle-middle-chase": 90,
+        "chasePitch/inner-low-chase": 54,
+        "edgeStrike/middle-low-edge": 14,
+        "clearBall/middle-low-ball": 5,
+        "competitiveStrike/middle-low-strike": 1,
+        "clearBall/middle-middle-ball": 10,
+        "edgeStrike/outer-low": 3,
+        "edgeStrike/middle-middle-edge": 6,
+        "clearBall/outer-low-ball": 2,
+        "edgeStrike/inner-low-edge": 1
+      },
+      "slider/middle-away/challenge/competitiveStrike": {
+        "competitiveStrike/middle-middle-strike": 108,
+        "competitiveStrike/inner-middle-strike": 80,
+        "competitiveStrike/outer-middle": 187,
+        "competitiveStrike/outer-high-strike": 30,
+        "competitiveStrike/outer-low-strike": 37,
+        "hitterPitch/outer-middle-core": 7,
+        "competitiveStrike/inner-low-strike": 8,
+        "competitiveStrike/inner-high-strike": 8,
+        "hitterPitch/outer-high-core": 3,
+        "edgeStrike/inner-middle-edge": 3,
+        "edgeStrike/outer-middle-edge": 5,
+        "edgeStrike/outer-low": 1,
+        "edgeStrike/middle-middle-edge": 3,
+        "hitterPitch/middle-middle": 6,
+        "chasePitch/inner-low-chase": 1,
+        "hitterPitch/inner-middle-core": 3,
+        "hitterPitch/inner-low-core": 2
+      },
+      "slider/low-away/expand/edgeStrike": {
+        "chasePitch/outer-middle-chase": 5,
+        "edgeStrike/outer-low": 118,
+        "edgeStrike/outer-middle-edge": 85,
+        "edgeStrike/middle-low-edge": 92,
+        "competitiveStrike/outer-low-strike": 6,
+        "chasePitch/outer-below": 7,
+        "edgeStrike/inner-low-edge": 47,
+        "competitiveStrike/outer-middle": 4,
+        "edgeStrike/inner-middle-edge": 32,
+        "chasePitch/inner-middle-chase": 2,
+        "competitiveStrike/middle-low-strike": 6,
+        "clearBall/middle-low-ball": 2,
+        "chasePitch/inner-low-chase": 5,
+        "chasePitch/middle-low-chase": 4,
+        "competitiveStrike/inner-middle-strike": 2,
+        "clearBall/outer-low-ball": 1,
+        "hitterPitch/middle-low-core": 1,
+        "clearBall/inner-low-ball": 1,
+        "clearBall/well-outside": 1,
+        "competitiveStrike/inner-low-strike": 1,
+        "clearBall/inner-middle-ball": 1
+      },
+      "fastball/high-middle/challenge/competitiveStrike": {
+        "competitiveStrike/middle-middle-strike": 84,
+        "competitiveStrike/middle-high-strike": 259,
+        "competitiveStrike/outer-high-strike": 59,
+        "competitiveStrike/inner-high-strike": 67,
+        "edgeStrike/outer-high-edge": 3,
+        "edgeStrike/middle-high-edge": 4,
+        "hitterPitch/middle-high-core": 8,
+        "hitterPitch/middle-middle": 3,
+        "chasePitch/outer-high-chase": 1,
+        "edgeStrike/inner-high-edge": 1,
+        "edgeStrike/middle-middle-edge": 2,
+        "chasePitch/middle-high-chase": 1
+      },
+      "fastball/middle-inside/expand/chasePitch": {
+        "chasePitch/inner-middle-chase": 128,
+        "chasePitch/outer-middle-chase": 55,
+        "chasePitch/inner-low-chase": 32,
+        "chasePitch/middle-middle-chase": 98,
+        "chasePitch/inner-high-chase": 35,
+        "edgeStrike/middle-middle-edge": 7,
+        "chasePitch/outer-high-chase": 16,
+        "clearBall/well-outside": 2,
+        "clearBall/inner-high-ball": 1,
+        "edgeStrike/inner-middle-edge": 8,
+        "edgeStrike/inner-low-edge": 2,
+        "edgeStrike/inner-high-edge": 3,
+        "clearBall/outer-high-ball": 1,
+        "chasePitch/outer-below": 20,
+        "competitiveStrike/inner-low-strike": 1,
+        "hitterPitch/inner-middle-core": 1,
+        "clearBall/middle-middle-ball": 9,
+        "clearBall/inner-low-ball": 4,
+        "clearBall/outer-low-ball": 1,
+        "edgeStrike/outer-middle-edge": 3,
+        "edgeStrike/outer-high-edge": 1,
+        "clearBall/inner-middle-ball": 4,
+        "competitiveStrike/inner-middle-strike": 1,
+        "competitiveStrike/outer-middle": 1
+      },
+      "fastball/low-middle/expand/chasePitch": {
+        "chasePitch/middle-low-chase": 148,
+        "chasePitch/middle-middle-chase": 90,
+        "chasePitch/inner-low-chase": 45,
+        "competitiveStrike/middle-low-strike": 4,
+        "competitiveStrike/outer-low-strike": 1,
+        "clearBall/inner-low-ball": 6,
+        "chasePitch/outer-below": 48,
+        "clearBall/middle-low-ball": 8,
+        "edgeStrike/middle-middle-edge": 4,
+        "clearBall/middle-middle-ball": 4,
+        "edgeStrike/middle-low-edge": 3,
+        "competitiveStrike/middle-middle-strike": 1,
+        "edgeStrike/outer-low": 3,
+        "clearBall/outer-low-ball": 2
+      },
+      "slider/middle-away/expand/edgeStrike": {
+        "edgeStrike/middle-middle-edge": 28,
+        "edgeStrike/outer-middle-edge": 40,
+        "edgeStrike/inner-low-edge": 2,
+        "competitiveStrike/outer-high-strike": 2,
+        "edgeStrike/outer-low": 17,
+        "edgeStrike/inner-middle-edge": 16,
+        "competitiveStrike/outer-middle": 2,
+        "edgeStrike/outer-high-edge": 10,
+        "clearBall/middle-middle-ball": 1,
+        "edgeStrike/inner-high-edge": 2,
+        "chasePitch/middle-middle-chase": 4,
+        "competitiveStrike/middle-middle-strike": 2,
+        "chasePitch/inner-middle-chase": 1,
+        "competitiveStrike/inner-low-strike": 1,
+        "hitterPitch/middle-middle": 1,
+        "chasePitch/outer-middle-chase": 2,
+        "chasePitch/outer-below": 1
+      },
+      "slider/middle-middle/expand/chasePitch": {
+        "chasePitch/middle-middle-chase": 56,
+        "chasePitch/outer-middle-chase": 27,
+        "clearBall/middle-high-ball": 2,
+        "chasePitch/inner-middle-chase": 19,
+        "chasePitch/middle-high-chase": 17,
+        "clearBall/middle-low-ball": 1,
+        "edgeStrike/middle-low-edge": 1,
+        "competitiveStrike/middle-low-strike": 1,
+        "chasePitch/middle-low-chase": 10,
+        "edgeStrike/inner-middle-edge": 1,
+        "edgeStrike/middle-middle-edge": 3,
+        "clearBall/inner-middle-ball": 1,
+        "edgeStrike/middle-high-edge": 2
+      },
+      "slider/high-middle/expand/edgeStrike": {
+        "edgeStrike/middle-high-edge": 48,
+        "edgeStrike/middle-middle-edge": 44,
+        "competitiveStrike/middle-high-strike": 3,
+        "chasePitch/outer-high-chase": 1,
+        "competitiveStrike/inner-high-strike": 2,
+        "edgeStrike/outer-high-edge": 10,
+        "edgeStrike/inner-high-edge": 15,
+        "chasePitch/middle-high-chase": 4,
+        "competitiveStrike/middle-middle-strike": 3,
+        "competitiveStrike/outer-high-strike": 1,
+        "clearBall/outer-high-ball": 1,
+        "hitterPitch/middle-high-core": 1
+      },
+      "fastball/low-away/challenge/competitiveStrike": {
+        "competitiveStrike/outer-low-strike": 177,
+        "competitiveStrike/inner-low-strike": 77,
+        "competitiveStrike/middle-low-strike": 93,
+        "edgeStrike/outer-middle-edge": 3,
+        "competitiveStrike/outer-middle": 65,
+        "competitiveStrike/inner-middle-strike": 29,
+        "hitterPitch/middle-low-core": 7,
+        "edgeStrike/inner-low-edge": 7,
+        "edgeStrike/outer-low": 7,
+        "hitterPitch/outer-low-core": 4,
+        "hitterPitch/outer-middle-core": 2,
+        "chasePitch/outer-middle-chase": 2,
+        "edgeStrike/middle-low-edge": 1,
+        "chasePitch/outer-below": 1,
+        "hitterPitch/inner-low-core": 1,
+        "edgeStrike/inner-middle-edge": 1
+      },
+      "fastball/middle-away/expand/edgeStrike": {
+        "edgeStrike/outer-middle-edge": 43,
+        "competitiveStrike/inner-middle-strike": 2,
+        "edgeStrike/outer-low": 20,
+        "edgeStrike/outer-high-edge": 13,
+        "edgeStrike/inner-middle-edge": 21,
+        "edgeStrike/middle-middle-edge": 47,
+        "hitterPitch/middle-middle": 1,
+        "edgeStrike/inner-low-edge": 6,
+        "chasePitch/middle-middle-chase": 4,
+        "competitiveStrike/middle-middle-strike": 4,
+        "competitiveStrike/outer-middle": 2,
+        "competitiveStrike/outer-low-strike": 1,
+        "chasePitch/outer-middle-chase": 2,
+        "chasePitch/inner-middle-chase": 1,
+        "chasePitch/inner-low-chase": 1,
+        "edgeStrike/inner-high-edge": 1,
+        "clearBall/middle-middle-ball": 1,
+        "competitiveStrike/inner-low-strike": 1
+      },
+      "slider/high-inside/expand/edgeStrike": {
+        "edgeStrike/inner-high-edge": 52,
+        "edgeStrike/outer-middle-edge": 14,
+        "edgeStrike/middle-high-edge": 31,
+        "edgeStrike/outer-high-edge": 18,
+        "competitiveStrike/middle-high-strike": 7,
+        "competitiveStrike/outer-middle": 1,
+        "edgeStrike/inner-middle-edge": 14,
+        "competitiveStrike/outer-high-strike": 3,
+        "chasePitch/inner-high-chase": 2,
+        "chasePitch/middle-high-chase": 3,
+        "chasePitch/inner-middle-chase": 3,
+        "hitterPitch/inner-high-core": 1,
+        "competitiveStrike/inner-middle-strike": 3,
+        "competitiveStrike/inner-high-strike": 1,
+        "chasePitch/outer-high-chase": 1,
+        "hitterPitch/inner-middle-core": 1,
+        "clearBall/inner-middle-ball": 1,
+        "hitterPitch/outer-high-core": 1
+      },
+      "fastball/high-inside/challenge/competitiveStrike": {
+        "edgeStrike/inner-high-edge": 8,
+        "competitiveStrike/inner-middle-strike": 52,
+        "competitiveStrike/inner-high-strike": 151,
+        "competitiveStrike/outer-high-strike": 75,
+        "competitiveStrike/outer-middle": 28,
+        "competitiveStrike/middle-high-strike": 79,
+        "hitterPitch/inner-high-core": 4,
+        "hitterPitch/outer-high-core": 3,
+        "chasePitch/outer-middle-chase": 1,
+        "edgeStrike/inner-middle-edge": 4,
+        "edgeStrike/middle-high-edge": 3,
+        "hitterPitch/middle-high-core": 2,
+        "edgeStrike/outer-middle-edge": 2,
+        "edgeStrike/outer-high-edge": 2,
+        "hitterPitch/inner-middle-core": 1,
+        "chasePitch/inner-high-chase": 1
+      },
+      "fastball/low-away/expand/chasePitch": {
+        "chasePitch/outer-below": 133,
+        "chasePitch/inner-low-chase": 46,
+        "competitiveStrike/inner-middle-strike": 1,
+        "chasePitch/middle-low-chase": 102,
+        "chasePitch/outer-middle-chase": 55,
+        "edgeStrike/inner-middle-edge": 4,
+        "chasePitch/inner-middle-chase": 36,
+        "clearBall/outer-low-ball": 5,
+        "edgeStrike/middle-low-edge": 6,
+        "edgeStrike/outer-low": 6,
+        "clearBall/middle-low-ball": 2,
+        "clearBall/well-outside": 3,
+        "clearBall/inner-middle-ball": 2,
+        "edgeStrike/outer-middle-edge": 5,
+        "competitiveStrike/outer-low-strike": 1,
+        "clearBall/inner-low-ball": 2,
+        "competitiveStrike/inner-low-strike": 1
+      },
+      "slider/low-middle/expand/edgeStrike": {
+        "edgeStrike/middle-low-edge": 62,
+        "edgeStrike/inner-low-edge": 12,
+        "edgeStrike/middle-middle-edge": 39,
+        "edgeStrike/outer-low": 18,
+        "chasePitch/middle-low-chase": 6,
+        "competitiveStrike/outer-low-strike": 1,
+        "chasePitch/outer-below": 2,
+        "competitiveStrike/middle-low-strike": 4,
+        "hitterPitch/outer-low-core": 1,
+        "chasePitch/inner-low-chase": 2,
+        "competitiveStrike/middle-middle-strike": 3,
+        "clearBall/outer-low-ball": 1,
+        "chasePitch/middle-middle-chase": 1,
+        "competitiveStrike/inner-low-strike": 1
+      },
+      "fastball/low-middle/expand/edgeStrike": {
+        "edgeStrike/middle-low-edge": 66,
+        "edgeStrike/inner-low-edge": 13,
+        "edgeStrike/middle-middle-edge": 43,
+        "edgeStrike/outer-low": 9,
+        "competitiveStrike/middle-middle-strike": 5,
+        "competitiveStrike/middle-low-strike": 4,
+        "competitiveStrike/inner-low-strike": 3,
+        "chasePitch/middle-middle-chase": 2,
+        "clearBall/middle-low-ball": 1,
+        "competitiveStrike/outer-low-strike": 1,
+        "chasePitch/outer-below": 1,
+        "chasePitch/middle-low-chase": 1
+      },
+      "fastball/middle-middle/expand/chasePitch": {
+        "chasePitch/middle-low-chase": 13,
+        "chasePitch/inner-middle-chase": 17,
+        "chasePitch/middle-middle-chase": 59,
+        "chasePitch/outer-middle-chase": 20,
+        "edgeStrike/middle-low-edge": 2,
+        "chasePitch/middle-high-chase": 16,
+        "competitiveStrike/inner-middle-strike": 2,
+        "edgeStrike/middle-middle-edge": 3,
+        "clearBall/middle-middle-ball": 1,
+        "clearBall/inner-middle-ball": 2,
+        "clearBall/well-outside": 1,
+        "clearBall/middle-high-ball": 1
+      },
+      "slider/high-away/expand/edgeStrike": {
+        "edgeStrike/outer-middle-edge": 25,
+        "edgeStrike/middle-high-edge": 43,
+        "edgeStrike/outer-high-edge": 28,
+        "chasePitch/outer-high-chase": 1,
+        "edgeStrike/inner-high-edge": 17,
+        "edgeStrike/inner-middle-edge": 9,
+        "competitiveStrike/middle-high-strike": 3,
+        "competitiveStrike/inner-middle-strike": 1,
+        "competitiveStrike/outer-middle": 1,
+        "competitiveStrike/outer-high-strike": 4,
+        "chasePitch/inner-high-chase": 2,
+        "chasePitch/inner-middle-chase": 1
+      },
+      "fastball/low-away/expand/edgeStrike": {
+        "edgeStrike/inner-low-edge": 16,
+        "edgeStrike/middle-low-edge": 34,
+        "competitiveStrike/outer-low-strike": 5,
+        "edgeStrike/outer-middle-edge": 27,
+        "edgeStrike/outer-low": 34,
+        "edgeStrike/inner-middle-edge": 12,
+        "chasePitch/middle-low-chase": 4,
+        "chasePitch/outer-below": 3,
+        "competitiveStrike/inner-middle-strike": 3,
+        "competitiveStrike/middle-low-strike": 2,
+        "competitiveStrike/outer-middle": 2,
+        "chasePitch/inner-low-chase": 1,
+        "chasePitch/outer-middle-chase": 1,
+        "hitterPitch/middle-low-core": 1
+      }
+    },
+    "count": {
+      "0-0": {
+        "swing / ballInPlay": 1648,
+        "take / calledStrike": 2332,
+        "swing / swingingStrike": 926,
+        "take / ball": 1425,
+        "swing / foul": 551
+      },
+      "0-1": {
+        "take / calledStrike": 1246,
+        "swing / ballInPlay": 939,
+        "swing / foul": 343,
+        "take / ball": 718,
+        "swing / swingingStrike": 563
+      },
+      "0-2": {
+        "swing / swingingStrike": 514,
+        "take / ball": 815,
+        "swing / foul": 197,
+        "swing / ballInPlay": 609,
+        "take / calledStrike": 214
+      },
+      "1-2": {
+        "swing / swingingStrike": 388,
+        "take / ball": 568,
+        "swing / ballInPlay": 491,
+        "swing / foul": 157,
+        "take / calledStrike": 208
+      },
+      "1-0": {
+        "take / calledStrike": 498,
+        "swing / ballInPlay": 349,
+        "swing / foul": 111,
+        "swing / swingingStrike": 197,
+        "take / ball": 270
+      },
+      "1-1": {
+        "take / calledStrike": 527,
+        "swing / ballInPlay": 373,
+        "take / ball": 311,
+        "swing / swingingStrike": 193,
+        "swing / foul": 120
+      },
+      "2-2": {
+        "swing / ballInPlay": 248,
+        "take / ball": 296,
+        "swing / foul": 71,
+        "swing / swingingStrike": 211,
+        "take / calledStrike": 93
+      },
+      "3-2": {
+        "take / ball": 35,
+        "take / calledStrike": 49,
+        "swing / ballInPlay": 200,
+        "swing / foul": 67,
+        "swing / swingingStrike": 86
+      },
+      "2-1": {
+        "swing / ballInPlay": 99,
+        "take / ball": 89,
+        "take / calledStrike": 180,
+        "swing / swingingStrike": 70,
+        "swing / foul": 30
+      },
+      "3-1": {
+        "take / calledStrike": 51,
+        "swing / swingingStrike": 19,
+        "swing / ballInPlay": 35,
+        "swing / foul": 4,
+        "take / ball": 5
+      },
+      "2-0": {
+        "swing / ballInPlay": 70,
+        "take / ball": 43,
+        "take / calledStrike": 104,
+        "swing / swingingStrike": 28,
+        "swing / foul": 25
+      },
+      "3-0": {
+        "swing / swingingStrike": 5,
+        "take / calledStrike": 13,
+        "take / ball": 10,
+        "swing / foul": 7,
+        "swing / ballInPlay": 8
+      }
+    },
+    "actual": {
+      "competitiveStrike": {
+        "swing / ballInPlay": 3297,
+        "take / calledStrike": 3048,
+        "swing / foul": 1102,
+        "swing / swingingStrike": 1277
+      },
+      "edgeStrike": {
+        "take / calledStrike": 2434,
+        "swing / ballInPlay": 645,
+        "swing / swingingStrike": 460,
+        "swing / foul": 200
+      },
+      "chasePitch": {
+        "swing / swingingStrike": 1409,
+        "take / ball": 4214,
+        "swing / ballInPlay": 948,
+        "swing / foul": 310
+      },
+      "clearBall": {
+        "take / ball": 371,
+        "swing / ballInPlay": 5,
+        "swing / foul": 1,
+        "swing / swingingStrike": 6
+      },
+      "hitterPitch": {
+        "swing / ballInPlay": 174,
+        "swing / foul": 70,
+        "take / calledStrike": 33,
+        "swing / swingingStrike": 48
+      }
+    },
+    "stance": {
+      "R": {
+        "swing / ballInPlay": 3584,
+        "take / calledStrike": 3843,
+        "swing / swingingStrike": 2250,
+        "take / ball": 3197,
+        "swing / foul": 1166
+      },
+      "L": {
+        "swing / ballInPlay": 1485,
+        "take / ball": 1388,
+        "take / calledStrike": 1672,
+        "swing / foul": 517,
+        "swing / swingingStrike": 950
+      }
+    },
+    "mode": {
+      "auto": {
+        "swing / ballInPlay": 3522,
+        "take / calledStrike": 3661,
+        "swing / swingingStrike": 2194,
+        "take / ball": 3039,
+        "swing / foul": 1188
+      },
+      "manual": {
+        "take / calledStrike": 1854,
+        "take / ball": 1546,
+        "swing / foul": 495,
+        "swing / swingingStrike": 1006,
+        "swing / ballInPlay": 1547
+      }
+    },
+    "intent": {
+      "challenge": {
+        "swing / ballInPlay": 3402,
+        "take / calledStrike": 3192,
+        "swing / foul": 1149,
+        "swing / swingingStrike": 1332,
+        "take / ball": 26
+      },
+      "expand": {
+        "take / calledStrike": 2323,
+        "swing / swingingStrike": 1868,
+        "take / ball": 4559,
+        "swing / ballInPlay": 1667,
+        "swing / foul": 534
+      }
+    },
+    "hitter": {
+      "hawk-4": {
+        "swing / ballInPlay": 257,
+        "take / calledStrike": 268,
+        "swing / foul": 81,
+        "take / ball": 220,
+        "swing / swingingStrike": 135
+      },
+      "hawk-7": {
+        "swing / ballInPlay": 235,
+        "take / calledStrike": 261,
+        "take / ball": 191,
+        "swing / swingingStrike": 126,
+        "swing / foul": 72
+      },
+      "hawk-14": {
+        "swing / ballInPlay": 263,
+        "take / calledStrike": 312,
+        "swing / foul": 89,
+        "take / ball": 253,
+        "swing / swingingStrike": 177
+      },
+      "hawk-12": {
+        "take / calledStrike": 309,
+        "swing / swingingStrike": 186,
+        "swing / ballInPlay": 290,
+        "swing / foul": 88,
+        "take / ball": 264
+      },
+      "hawk-19": {
+        "swing / ballInPlay": 238,
+        "take / calledStrike": 254,
+        "take / ball": 200,
+        "swing / swingingStrike": 139,
+        "swing / foul": 83
+      },
+      "hawk-8": {
+        "swing / swingingStrike": 128,
+        "take / calledStrike": 293,
+        "take / ball": 216,
+        "swing / ballInPlay": 271,
+        "swing / foul": 93
+      },
+      "hawk-3": {
+        "take / ball": 249,
+        "take / calledStrike": 288,
+        "swing / ballInPlay": 252,
+        "swing / foul": 85,
+        "swing / swingingStrike": 194
+      },
+      "hawk-2": {
+        "swing / ballInPlay": 293,
+        "take / ball": 260,
+        "swing / foul": 110,
+        "swing / swingingStrike": 157,
+        "take / calledStrike": 291
+      },
+      "hawk-20": {
+        "take / ball": 223,
+        "take / calledStrike": 291,
+        "swing / ballInPlay": 243,
+        "swing / foul": 91,
+        "swing / swingingStrike": 177
+      },
+      "hawk-1": {
+        "take / calledStrike": 269,
+        "take / ball": 249,
+        "swing / swingingStrike": 172,
+        "swing / ballInPlay": 225,
+        "swing / foul": 62
+      },
+      "hawk-18": {
+        "take / calledStrike": 288,
+        "swing / foul": 83,
+        "swing / swingingStrike": 147,
+        "swing / ballInPlay": 274,
+        "take / ball": 200
+      },
+      "hawk-11": {
+        "take / calledStrike": 282,
+        "swing / ballInPlay": 249,
+        "take / ball": 222,
+        "swing / foul": 88,
+        "swing / swingingStrike": 161
+      },
+      "hawk-13": {
+        "swing / foul": 90,
+        "swing / ballInPlay": 239,
+        "take / calledStrike": 271,
+        "swing / swingingStrike": 173,
+        "take / ball": 227
+      },
+      "hawk-9": {
+        "swing / foul": 78,
+        "take / calledStrike": 285,
+        "take / ball": 217,
+        "swing / ballInPlay": 242,
+        "swing / swingingStrike": 194
+      },
+      "hawk-5": {
+        "take / ball": 253,
+        "take / calledStrike": 274,
+        "swing / foul": 90,
+        "swing / ballInPlay": 287,
+        "swing / swingingStrike": 160
+      },
+      "hawk-6": {
+        "swing / foul": 80,
+        "take / ball": 249,
+        "swing / ballInPlay": 253,
+        "swing / swingingStrike": 147,
+        "take / calledStrike": 248
+      },
+      "hawk-16": {
+        "take / ball": 195,
+        "swing / foul": 69,
+        "take / calledStrike": 263,
+        "swing / swingingStrike": 172,
+        "swing / ballInPlay": 247
+      },
+      "hawk-10": {
+        "take / ball": 185,
+        "swing / swingingStrike": 193,
+        "swing / ballInPlay": 209,
+        "take / calledStrike": 223,
+        "swing / foul": 65
+      },
+      "hawk-17": {
+        "take / calledStrike": 286,
+        "swing / ballInPlay": 258,
+        "swing / foul": 98,
+        "take / ball": 268,
+        "swing / swingingStrike": 141
+      },
+      "hawk-15": {
+        "take / ball": 244,
+        "swing / swingingStrike": 121,
+        "swing / ballInPlay": 244,
+        "swing / foul": 88,
+        "take / calledStrike": 259
+      }
+    },
+    "power": {
+      "3": {
+        "swing / foul": 155,
+        "swing / ballInPlay": 448,
+        "take / ball": 412,
+        "swing / swingingStrike": 366,
+        "take / calledStrike": 494
+      },
+      "4": {
+        "swing / ballInPlay": 1746,
+        "swing / swingingStrike": 983,
+        "take / calledStrike": 1877,
+        "take / ball": 1646,
+        "swing / foul": 585
+      },
+      "5": {
+        "take / calledStrike": 882,
+        "swing / swingingStrike": 504,
+        "swing / ballInPlay": 832,
+        "swing / foul": 286,
+        "take / ball": 746
+      },
+      "6": {
+        "take / calledStrike": 847,
+        "swing / foul": 251,
+        "swing / swingingStrike": 501,
+        "take / ball": 670,
+        "swing / ballInPlay": 803
+      },
+      "7": {
+        "swing / ballInPlay": 988,
+        "take / ball": 862,
+        "take / calledStrike": 1127,
+        "swing / foul": 321,
+        "swing / swingingStrike": 652
+      },
+      "8": {
+        "take / ball": 249,
+        "take / calledStrike": 288,
+        "swing / ballInPlay": 252,
+        "swing / foul": 85,
+        "swing / swingingStrike": 194
+      }
+    },
+    "discipline": {
+      "9": {
+        "swing / ballInPlay": 1509,
+        "take / ball": 1333,
+        "take / calledStrike": 1725,
+        "swing / foul": 498,
+        "swing / swingingStrike": 1015
+      },
+      "10": {
+        "swing / ballInPlay": 1021,
+        "take / calledStrike": 1073,
+        "take / ball": 870,
+        "swing / foul": 330,
+        "swing / swingingStrike": 632
+      },
+      "11": {
+        "take / calledStrike": 1116,
+        "swing / swingingStrike": 664,
+        "take / ball": 925,
+        "swing / ballInPlay": 1063,
+        "swing / foul": 356
+      },
+      "12": {
+        "swing / ballInPlay": 1476,
+        "take / calledStrike": 1601,
+        "take / ball": 1457,
+        "swing / foul": 499,
+        "swing / swingingStrike": 889
+      }
+    },
+    "inning": {
+      "7": {
+        "swing / ballInPlay": 1731,
+        "take / calledStrike": 1862,
+        "swing / swingingStrike": 1103,
+        "take / ball": 1569,
+        "swing / foul": 558
+      },
+      "8": {
+        "take / ball": 1521,
+        "take / calledStrike": 1866,
+        "swing / ballInPlay": 1643,
+        "swing / foul": 580,
+        "swing / swingingStrike": 1077
+      },
+      "9": {
+        "take / calledStrike": 1787,
+        "swing / foul": 545,
+        "take / ball": 1495,
+        "swing / ballInPlay": 1695,
+        "swing / swingingStrike": 1020
+      }
+    },
+    "fielding": {
+      "/groundBall//middle/safe": {
+        "single": 341,
+        "double": 23,
+        "triple": 1
+      },
+      "/groundBall//rightSide/safe": {
+        "single": 323,
+        "double": 21,
+        "triple": 1
+      },
+      "/flyBall/medium/rightSide/catch": {
+        "out": 266
+      },
+      "/flyBall/medium/middle/catch": {
+        "out": 313
+      },
+      "/lineDrive/medium/middle/safe": {
+        "single": 132,
+        "double": 32,
+        "triple": 10
+      },
+      "/lineDrive/shallow/rightSide/airOut": {
+        "out": 119
+      },
+      "/groundBall//rightSide/throwFirst": {
+        "out": 187
+      },
+      "/groundBall//leftSide/safe": {
+        "single": 396,
+        "double": 18
+      },
+      "/lineDrive/medium/leftSide/airOut": {
+        "out": 152
+      },
+      "/groundBall//middle/doublePlay": {
+        "out": 55
+      },
+      "/lineDrive/medium/middle/airOut": {
+        "out": 179
+      },
+      "/flyBall/shallow/leftSide/safe": {
+        "single": 102,
+        "double": 5
+      },
+      "/lineDrive/shallow/leftSide/safe": {
+        "single": 125,
+        "double": 9
+      },
+      "/lineDrive/medium/rightSide/safe": {
+        "single": 171,
+        "double": 37,
+        "triple": 6
+      },
+      "/flyBall/shallow/rightSide/safe": {
+        "single": 79,
+        "double": 5
+      },
+      "/flyBall/shallow/leftSide/airOut": {
+        "out": 94
+      },
+      "/groundBall//leftSide/throwFirst": {
+        "out": 172
+      },
+      "/lineDrive/shallow/middle/airOut": {
+        "out": 137
+      },
+      "/lineDrive/shallow/middle/safe": {
+        "single": 89,
+        "double": 2
+      },
+      "/flyBall/medium/leftSide/catch": {
+        "out": 310
+      },
+      "/lineDrive/medium/leftSide/safe": {
+        "single": 188,
+        "double": 41,
+        "triple": 11
+      },
+      "/lineDrive/shallow/leftSide/airOut": {
+        "out": 128
+      },
+      "/flyBall/shallow/middle/airOut": {
+        "out": 99
+      },
+      "/lineDrive/medium/rightSide/airOut": {
+        "out": 143
+      },
+      "/groundBall//middle/throwFirst": {
+        "out": 206
+      },
+      "/lineDrive/shallow/rightSide/safe": {
+        "single": 105,
+        "double": 3
+      },
+      "/groundBall//leftSide/doublePlay": {
+        "out": 35
+      },
+      "/flyBall/shallow/middle/safe": {
+        "single": 67,
+        "double": 6
+      },
+      "/flyBall/shallow/rightSide/airOut": {
+        "out": 83
+      },
+      "/groundBall//rightSide/doublePlay": {
+        "out": 38
+      },
+      "/lineDrive/deep/leftSide/airOut": {
+        "out": 1
+      },
+      "/lineDrive/medium/rightSide/overFence": {
+        "homeRun": 1
+      },
+      "/lineDrive/deep/middle/safe": {
+        "single": 1
+      },
+      "/flyBall/deep/rightSide/safe": {
+        "triple": 1
+      }
+    }
+  }
+}

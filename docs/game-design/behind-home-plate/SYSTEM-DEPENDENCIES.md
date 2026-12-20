@@ -88,3 +88,5 @@ World fact / Match committed fact / NPC action
 - 不把所有未來 Stage 的 schema 預先塞入 Stage 1。
 - 每一階段有趣味假設與砍線；優先 10 人左右 PC 小規模真人驗證，切片要可操作。
 - 保留既有 integration candidates 與所有 Git worktrees，禁止未授權 commit／push／merge。
+
+2026-12-20　[第二階段試玩與集中驗收](match-career-expansion-v1-0/README.md)

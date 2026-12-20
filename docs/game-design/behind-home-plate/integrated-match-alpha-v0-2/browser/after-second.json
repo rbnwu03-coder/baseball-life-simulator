@@ -1,0 +1,102 @@
+{
+  "mode": "after-second",
+  "node": "v24.19.0",
+  "seed": 2,
+  "timings": [
+    {
+      "feedback": 40.800000000046566,
+      "rpc": 961.0999999998603,
+      "reveal": 1325.6000000000931,
+      "control": 3022.100000000093,
+      "afterReply": 2023.4000000001397
+    },
+    {
+      "feedback": 4.199999999953434,
+      "rpc": 1100,
+      "reveal": 1314.2999999998137,
+      "control": 3116.1999999999534,
+      "afterReply": 2015.3999999999069
+    },
+    {
+      "feedback": 3.300000000046566,
+      "rpc": 1902.5,
+      "reveal": 1375.8000000000466,
+      "control": 4149.800000000047,
+      "afterReply": 2246.399999999907
+    }
+  ],
+  "screens": [],
+  "errors": [],
+  "commands": [
+    {
+      "method": "view"
+    },
+    {
+      "method": "submitCatcherIntent",
+      "id": "alpha:00000000-0000-4000-8000-000000000002",
+      "input": {
+        "requestId": "pitch:00000000-0000-4000-8000-000000000001",
+        "viewToken": "d7a2cac9548c1c6e3d2e0dd62b171279787a832fea74bec736b6163bd5c1d0bd",
+        "catcherIntent": "challenge",
+        "requestedPitchType": "fastball",
+        "requestedTargetZone": "middle-middle"
+      }
+    },
+    {
+      "method": "submitCatcherIntent",
+      "id": "alpha:00000000-0000-4000-8000-000000000004",
+      "input": {
+        "requestId": "pitch:00000000-0000-4000-8000-000000000003",
+        "viewToken": "71856b21ebe4994ac44e71b35ea1fdcac26c42d1fca9addc819a7936bcb18dda",
+        "catcherIntent": "challenge",
+        "requestedPitchType": "fastball",
+        "requestedTargetZone": "high-inside"
+      }
+    },
+    {
+      "method": "submitCatcherIntent",
+      "id": "alpha:00000000-0000-4000-8000-000000000006",
+      "input": {
+        "requestId": "pitch:00000000-0000-4000-8000-000000000005",
+        "viewToken": "4639a5bf5b0a3b55a61dfea278b568c0345a1f94a886973e298a1ff8d99a5fb1",
+        "catcherIntent": "challenge",
+        "requestedPitchType": "slider",
+        "requestedTargetZone": "low-away"
+      }
+    }
+  ],
+  "chrome": "159.0.8154.59",
+  "frame": {
+    "event": 22,
+    "events": [
+      "s3-test-S41-DETAILED-P:match:1|detailed|18",
+      "s3-test-S41-DETAILED-P:match:1|detailed|19",
+      "s3-test-S41-DETAILED-P:match:1|detailed|20",
+      "s3-test-S41-DETAILED-P:match:1|detailed|21",
+      "s3-test-S41-DETAILED-P:match:1|detailed|22"
+    ],
+    "count": {
+      "balls": 0,
+      "strikes": 3
+    },
+    "outs": 1,
+    "runners": [
+      false,
+      false,
+      false
+    ],
+    "score": {
+      "home": 0,
+      "away": 0
+    },
+    "record": "f53ec334b266b392fd15404a16a4eaeac17d9861370b060e759fdd523bdf0d79",
+    "receipts": {
+      "browser:rhythm:B:2": "b9fc2beedae3b0773ba48951ebb82ba08d41d42cc429227c1bf9289b711aae85",
+      "browser:rhythm:B:3": "7e44a7ac937ad75b1d9c8f52ce00db620d7f273f3f4b3b18be17693764710f4e",
+      "browser:pitch:00000000-0000-4000-8000-000000000001": "0d2fed2030e632a3b2eaf412b0c5e8ee7142cb0dc912c7c1836ac3644f4abe73",
+      "browser:pitch:00000000-0000-4000-8000-000000000003": "eec3703bd18921c678f1848a41610aef8ca6cc6210a75d1061e093d0292f337c",
+      "browser:pitch:00000000-0000-4000-8000-000000000005": "11e66a0e76c44cb183e3c82e6b0115d0cba3ba061b3e33ad51a01422b998e25b"
+    }
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,85 @@
+{
+  "mode": "after",
+  "node": "v24.19.0",
+  "seed": 2,
+  "timings": [
+    {
+      "feedback": 33.5,
+      "rpc": 1750.199999988079,
+      "reveal": 1010.4000000357628,
+      "control": 3213.900000035763,
+      "afterReply": 1432.9000000357628
+    },
+    {
+      "feedback": 4.899999976158142,
+      "rpc": 2816.5,
+      "reveal": 1233.300000011921,
+      "control": 4675.5,
+      "afterReply": 1858.4000000357628
+    }
+  ],
+  "screens": [],
+  "errors": [],
+  "commands": [
+    {
+      "method": "view"
+    },
+    {
+      "method": "start",
+      "id": "alpha:00000000-0000-4000-8000-000000000001",
+      "input": {}
+    },
+    {
+      "method": "submitCatcherIntent",
+      "id": "alpha:00000000-0000-4000-8000-000000000003",
+      "input": {
+        "requestId": "pitch:00000000-0000-4000-8000-000000000002",
+        "viewToken": "07436c9c14a72db577eb020a50cf9ad456e535c884467e26726a3132ef52ed17",
+        "catcherIntent": "expand",
+        "requestedPitchType": "slider",
+        "requestedTargetZone": "low-away"
+      }
+    },
+    {
+      "method": "submitCatcherIntent",
+      "id": "alpha:00000000-0000-4000-8000-000000000005",
+      "input": {
+        "requestId": "pitch:00000000-0000-4000-8000-000000000004",
+        "viewToken": "1923a53d653b295503db1944b72e79c1a475ae42d330b7651550479d143df140",
+        "catcherIntent": "challenge",
+        "requestedPitchType": "fastball",
+        "requestedTargetZone": "high-inside"
+      }
+    }
+  ],
+  "chrome": "158.0.8127.108",
+  "frame": {
+    "event": 3,
+    "events": [
+      "s3-test-S41-DETAILED-P:match:1|detailed|0",
+      "s3-test-S41-DETAILED-P:match:1|detailed|1",
+      "s3-test-S41-DETAILED-P:match:1|detailed|2",
+      "s3-test-S41-DETAILED-P:match:1|detailed|3"
+    ],
+    "count": {
+      "balls": 0,
+      "strikes": 1
+    },
+    "outs": 0,
+    "runners": [
+      true,
+      false,
+      false
+    ],
+    "score": {
+      "home": 0,
+      "away": 0
+    },
+    "record": "4dcb792a5dba589c1aaf479e51c90d698b4ffbed924c765fb012bf15be051366",
+    "receipts": {
+      "browser:pitch:00000000-0000-4000-8000-000000000002": "284bcccfb7f0fd39191eb3b69f75d6c537ab0312201b8b55cdc9af83528001d7",
+      "browser:pitch:00000000-0000-4000-8000-000000000004": "73142c2bb6262dfa865f521541c9f9b0b31a1c45031d53899a505425c86eb76e"
+    }
+  },
+  "status": "PASS"
+}

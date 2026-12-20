@@ -1,0 +1,2121 @@
+{
+  "route": "C",
+  "transport": "loopback HTTP",
+  "node": "v24.19.0",
+  "platform": "win32",
+  "cpu": "AMD Ryzen 7 7700 8-Core Processor              ",
+  "seed": 2,
+  "commands": [
+    {
+      "id": "rhythm:C:1",
+      "method": "start",
+      "input": {}
+    },
+    {
+      "id": "rhythm:C:2",
+      "method": "submitCatcherIntent",
+      "input": {
+        "requestId": "rhythm:C:2",
+        "viewToken": "07436c9c14a72db577eb020a50cf9ad456e535c884467e26726a3132ef52ed17",
+        "requestedPitchType": "fastball",
+        "requestedTargetZone": "middle-middle",
+        "catcherIntent": "challenge"
+      }
+    },
+    {
+      "id": "rhythm:C:3",
+      "method": "continueMatch",
+      "input": {
+        "requestId": "rhythm:C:3",
+        "flowToken": "b0a25dddda8750d1727ba12596614e3c36f30e96c6b047c72794e78152f5bb2d"
+      }
+    },
+    {
+      "id": "rhythm:C:4",
+      "method": "continueMatch",
+      "input": {
+        "requestId": "rhythm:C:4",
+        "flowToken": "5955fa09952d282b5dfa3960cbd0186d8d26029babb837cb9b7a725e07906e63"
+      }
+    },
+    {
+      "id": "rhythm:C:5",
+      "method": "continueMatch",
+      "input": {
+        "requestId": "rhythm:C:5",
+        "flowToken": "9f1c89faa0b8b7d3ccd5ac6607af7309b39d5dd52904d665cbc5166156af6ebb"
+      }
+    },
+    {
+      "id": "rhythm:C:6",
+      "method": "continueMatch",
+      "input": {
+        "requestId": "rhythm:C:6",
+        "flowToken": "a002450988133413d6191e6ad540c41b609553d9f546ebe1261114495fef4c92"
+      }
+    },
+    {
+      "id": "rhythm:C:7",
+      "method": "continueMatch",
+      "input": {
+        "requestId": "rhythm:C:7",
+        "flowToken": "3c5ac98da8b4d80bc55c31a622e0b6dccbba6bc9c2aae529ca85183dbbcabac8"
+      }
+    },
+    {
+      "id": "rhythm:C:8",
+      "method": "continueMatch",
+      "input": {
+        "requestId": "rhythm:C:8",
+        "flowToken": "61a0e7da3948d2591e4bcf343bb999d61bdda7bbee9239a0a323f7560435b563"
+      }
+    },
+    {
+      "id": "rhythm:C:9",
+      "method": "continueMatch",
+      "input": {
+        "requestId": "rhythm:C:9",
+        "flowToken": "91b0245a54a6f62637656d4eca4fa8fbf4a9464d1aed4406cfe7e0bab4f0458d"
+      }
+    },
+    {
+      "id": "rhythm:C:10",
+      "method": "continueMatch",
+      "input": {
+        "requestId": "rhythm:C:10",
+        "flowToken": "aa2050f7eae0404b68e8dd1e5a0fc850e50570d04e1a2f5fd2a21805a681db30"
+      }
+    },
+    {
+      "id": "rhythm:C:11",
+      "method": "continueMatch",
+      "input": {
+        "requestId": "rhythm:C:11",
+        "flowToken": "688a3b983d7d8b383579b746d29704e4ec9ab4cc20b262dc1c7b6ef199de5832"
+      }
+    },
+    {
+      "id": "rhythm:C:12",
+      "method": "continueMatch",
+      "input": {
+        "requestId": "rhythm:C:12",
+        "flowToken": "9476e18cc48c3e0cac85818702d08e72a91b55859cfa2dd54364b08ac91899eb"
+      }
+    },
+    {
+      "id": "rhythm:C:13",
+      "method": "continueMatch",
+      "input": {
+        "requestId": "rhythm:C:13",
+        "flowToken": "0ec27a71c992cef005e36237778a109273ec14b22950bcf80eba852e8a42a72c"
+      }
+    },
+    {
+      "id": "rhythm:C:14",
+      "method": "beginDetailedSegment",
+      "input": {
+        "requestId": "rhythm:C:14",
+        "windowToken": "1b8c7499c8596b72c71ba30f922998c7ac3c10c45b045d916e93a8cc91978d7c"
+      }
+    },
+    {
+      "id": "rhythm:C:15",
+      "method": "submitCatcherIntent",
+      "input": {
+        "requestId": "rhythm:C:15",
+        "viewToken": "fe57dbb1e08be1d4abf8a5e1526375ba8780fbc91b76f832abcb8fcb4a23b8d5",
+        "requestedPitchType": "slider",
+        "requestedTargetZone": "low-away",
+        "catcherIntent": "challenge"
+      }
+    },
+    {
+      "id": "rhythm:C:16",
+      "method": "save",
+      "input": {}
+    },
+    {
+      "id": "rhythm:C:17",
+      "method": "load",
+      "input": {}
+    },
+    {
+      "id": "rhythm:C:18",
+      "method": "returnDetailedSegment",
+      "input": {
+        "requestId": "rhythm:C:18",
+        "windowToken": "9cdb82bd5ba6eee07781c469cd00aa0e3ce5d081139fada2171eff63b47e4f71"
+      }
+    },
+    {
+      "id": "rhythm:C:19",
+      "method": "continueMatch",
+      "input": {
+        "requestId": "rhythm:C:19",
+        "flowToken": "b020789d9c4cbd708c27310d45e2e595bc7a4d836f1ab1db3e9620dc6923c1aa"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "method": "start",
+      "id": "rhythm:C:1",
+      "segment": 1,
+      "ms": 16.4,
+      "parts": {
+        "ownerGetView": 8.2,
+        "ownerInspectCopy": 0,
+        "ownerObservation": 0.1,
+        "copyResponse": 0.3,
+        "httpSerialize": 0.1
+      },
+      "before": {
+        "seq": 0,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|0",
+        "record": "0f87aee560c2013b8249c21958516735aafa33779b5b7e0760ef4e6c86aba530",
+        "count": {
+          "balls": 0,
+          "strikes": 0
+        },
+        "outs": 0,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "上",
+        "batter": "TEST away P",
+        "status": null
+      },
+      "after": {
+        "seq": 0,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|0",
+        "record": "0f87aee560c2013b8249c21958516735aafa33779b5b7e0760ef4e6c86aba530",
+        "count": {
+          "balls": 0,
+          "strikes": 0
+        },
+        "outs": 0,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "上",
+        "batter": "TEST away P",
+        "status": null
+      },
+      "error": null,
+      "confirmation": null
+    },
+    {
+      "method": "submitCatcherIntent",
+      "id": "rhythm:C:2",
+      "segment": 1,
+      "ms": 4896.3,
+      "parts": {
+        "ownerCommand": 4867.2,
+        "ownerInspectCopy": 0,
+        "ownerObservation": 0.1,
+        "copyResponse": 4.9,
+        "httpSerialize": 0.2
+      },
+      "before": {
+        "seq": 0,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|0",
+        "record": "0f87aee560c2013b8249c21958516735aafa33779b5b7e0760ef4e6c86aba530",
+        "count": {
+          "balls": 0,
+          "strikes": 0
+        },
+        "outs": 0,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "上",
+        "batter": "TEST away P",
+        "status": null
+      },
+      "after": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "56801439408de9f4f855f8ae09f54558ccf24f9b170abca53334ff33f4b03b7f",
+        "count": {
+          "balls": 0,
+          "strikes": 0
+        },
+        "outs": 1,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "上",
+        "batter": "TEST away C",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "error": null,
+      "confirmation": null,
+      "action": "swing",
+      "result": "ballInPlay",
+      "actual": "outer-middle",
+      "pa": "out",
+      "receipt": "6493f5c12d1c8b093a6e1d90ff8f877eb982c609b72ea35e35a7a45dc8726cd5"
+    },
+    {
+      "method": "continueMatch",
+      "id": "rhythm:C:3",
+      "segment": 1,
+      "ms": 2819.1,
+      "parts": {
+        "ownerCommand": 2800.4,
+        "ownerInspectCopy": 0,
+        "ownerObservation": 0.1,
+        "copyResponse": 0.4,
+        "httpSerialize": 0.2
+      },
+      "before": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "56801439408de9f4f855f8ae09f54558ccf24f9b170abca53334ff33f4b03b7f",
+        "count": {
+          "balls": 0,
+          "strikes": 0
+        },
+        "outs": 1,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "上",
+        "batter": "TEST away C",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "after": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "4092a23c794bef37464870816bfa5372c72f6ebd5c80e69ab299bcc12df0d6b7",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 1,
+        "runners": [
+          true,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "上",
+        "batter": "TEST away 1B",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "error": null,
+      "confirmation": null
+    },
+    {
+      "method": "continueMatch",
+      "id": "rhythm:C:4",
+      "segment": 1,
+      "ms": 1113.1,
+      "parts": {
+        "ownerCommand": 1088.7,
+        "ownerInspectCopy": 0,
+        "ownerObservation": 0,
+        "copyResponse": 0.6,
+        "httpSerialize": 0.2
+      },
+      "before": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "4092a23c794bef37464870816bfa5372c72f6ebd5c80e69ab299bcc12df0d6b7",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 1,
+        "runners": [
+          true,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "上",
+        "batter": "TEST away 1B",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "after": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "0f33cd34eb8f4cccff8f1098eb103cd09899f47256a7e3c8e2fc0690d5774ad0",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 2,
+        "runners": [
+          false,
+          true,
+          false
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "上",
+        "batter": "TEST away 2B",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "error": null,
+      "confirmation": null
+    },
+    {
+      "method": "continueMatch",
+      "id": "rhythm:C:5",
+      "segment": 1,
+      "ms": 949.8,
+      "parts": {
+        "ownerCommand": 931,
+        "ownerInspectCopy": 0,
+        "ownerObservation": 0,
+        "copyResponse": 0.4,
+        "httpSerialize": 0.1
+      },
+      "before": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "0f33cd34eb8f4cccff8f1098eb103cd09899f47256a7e3c8e2fc0690d5774ad0",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 2,
+        "runners": [
+          false,
+          true,
+          false
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "上",
+        "batter": "TEST away 2B",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "after": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "e14abc1eef364c2c3a4719832f4fa85e96185a77f01ca19eb216725381814ede",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 3,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "上",
+        "batter": "TEST away 3B",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "error": null,
+      "confirmation": null
+    },
+    {
+      "method": "continueMatch",
+      "id": "rhythm:C:6",
+      "segment": 1,
+      "ms": 1321.7,
+      "parts": {
+        "ownerCommand": 1287.9,
+        "ownerInspectCopy": 0,
+        "ownerObservation": 0.1,
+        "copyResponse": 0.5,
+        "httpSerialize": 11.7
+      },
+      "before": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "e14abc1eef364c2c3a4719832f4fa85e96185a77f01ca19eb216725381814ede",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 3,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "上",
+        "batter": "TEST away 3B",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "after": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "1c5091bb53fd9dded939cbdb6427808a1a8c8ce30c6e6e02b84b95d94fe0e6d2",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 0,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "下",
+        "batter": "江越",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "error": null,
+      "confirmation": null
+    },
+    {
+      "method": "continueMatch",
+      "id": "rhythm:C:7",
+      "segment": 1,
+      "ms": 907.9,
+      "parts": {
+        "ownerCommand": 886.5,
+        "ownerInspectCopy": 0,
+        "ownerObservation": 0,
+        "copyResponse": 0.6,
+        "httpSerialize": 0.2
+      },
+      "before": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "1c5091bb53fd9dded939cbdb6427808a1a8c8ce30c6e6e02b84b95d94fe0e6d2",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 0,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "下",
+        "batter": "江越",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "after": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "aa984c99f586b650bd360028e70fdb96f8fedd9bf4f80ec19eee95a32988f34d",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 0,
+        "runners": [
+          false,
+          true,
+          false
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "下",
+        "batter": "林衡",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "error": null,
+      "confirmation": null
+    },
+    {
+      "method": "continueMatch",
+      "id": "rhythm:C:8",
+      "segment": 1,
+      "ms": 927.5,
+      "parts": {
+        "ownerCommand": 898.4,
+        "ownerInspectCopy": 0,
+        "ownerObservation": 0,
+        "copyResponse": 6,
+        "httpSerialize": 0.2
+      },
+      "before": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "aa984c99f586b650bd360028e70fdb96f8fedd9bf4f80ec19eee95a32988f34d",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 0,
+        "runners": [
+          false,
+          true,
+          false
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "下",
+        "batter": "林衡",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "after": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "e2f2a5a72bde2e4329ac7a58401b6e49800064ba0cd38959aa084d0284e55d80",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 0,
+        "runners": [
+          true,
+          false,
+          true
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "下",
+        "batter": "TEST home 1B",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "error": null,
+      "confirmation": null
+    },
+    {
+      "method": "continueMatch",
+      "id": "rhythm:C:9",
+      "segment": 1,
+      "ms": 1024.3,
+      "parts": {
+        "ownerCommand": 1005.7,
+        "ownerInspectCopy": 0,
+        "ownerObservation": 0,
+        "copyResponse": 0.4,
+        "httpSerialize": 0.2
+      },
+      "before": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "e2f2a5a72bde2e4329ac7a58401b6e49800064ba0cd38959aa084d0284e55d80",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 0,
+        "runners": [
+          true,
+          false,
+          true
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "下",
+        "batter": "TEST home 1B",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "after": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "9c0b3c1030974a1c66a9a90e1ebc811c9fb3bfa5157aa47d82e29876f70924bd",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 1,
+        "runners": [
+          true,
+          false,
+          true
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "下",
+        "batter": "TEST home 2B",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "error": null,
+      "confirmation": null
+    },
+    {
+      "method": "continueMatch",
+      "id": "rhythm:C:10",
+      "segment": 1,
+      "ms": 1000.3,
+      "parts": {
+        "ownerCommand": 979.2,
+        "ownerInspectCopy": 0,
+        "ownerObservation": 0,
+        "copyResponse": 0.4,
+        "httpSerialize": 0.1
+      },
+      "before": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "9c0b3c1030974a1c66a9a90e1ebc811c9fb3bfa5157aa47d82e29876f70924bd",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 1,
+        "runners": [
+          true,
+          false,
+          true
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "下",
+        "batter": "TEST home 2B",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "after": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "2c473af1c4fe76e9e8e0e8be6e42c5d17e54a400118a6cbfe7691d32362b3cdf",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 2,
+        "runners": [
+          true,
+          false,
+          true
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "下",
+        "batter": "TEST home 3B",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "error": null,
+      "confirmation": null
+    },
+    {
+      "method": "continueMatch",
+      "id": "rhythm:C:11",
+      "segment": 1,
+      "ms": 1442.3,
+      "parts": {
+        "ownerCommand": 1421.7,
+        "ownerInspectCopy": 0,
+        "ownerObservation": 0,
+        "copyResponse": 0.5,
+        "httpSerialize": 0.1
+      },
+      "before": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "2c473af1c4fe76e9e8e0e8be6e42c5d17e54a400118a6cbfe7691d32362b3cdf",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 2,
+        "runners": [
+          true,
+          false,
+          true
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "下",
+        "batter": "TEST home 3B",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "after": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "07542012d1f278613ce25206c7f9540308e86014479eb49b06e499a136d5b9b6",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 2,
+        "runners": [
+          true,
+          true,
+          false
+        ],
+        "scores": {
+          "home": 1,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "下",
+        "batter": "TEST home SS",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "error": null,
+      "confirmation": null
+    },
+    {
+      "method": "continueMatch",
+      "id": "rhythm:C:12",
+      "segment": 1,
+      "ms": 1065.1,
+      "parts": {
+        "ownerCommand": 1036.7,
+        "ownerInspectCopy": 0,
+        "ownerObservation": 0,
+        "copyResponse": 0.6,
+        "httpSerialize": 0.1
+      },
+      "before": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "07542012d1f278613ce25206c7f9540308e86014479eb49b06e499a136d5b9b6",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 2,
+        "runners": [
+          true,
+          true,
+          false
+        ],
+        "scores": {
+          "home": 1,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "下",
+        "batter": "TEST home SS",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "after": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "b3bbcb5421d8133a25f447f3e26ce83cd588e46d6a9eb2e88654c1e4cb21bd34",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 3,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 1,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "下",
+        "batter": "TEST home LF",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "error": null,
+      "confirmation": null
+    },
+    {
+      "method": "continueMatch",
+      "id": "rhythm:C:13",
+      "segment": 1,
+      "ms": 1554.2,
+      "parts": {
+        "ownerCommand": 1526.2,
+        "ownerInspectCopy": 0,
+        "ownerObservation": 0,
+        "copyResponse": 5.9,
+        "httpSerialize": 0.3
+      },
+      "before": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "b3bbcb5421d8133a25f447f3e26ce83cd588e46d6a9eb2e88654c1e4cb21bd34",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 3,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 1,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "下",
+        "batter": "TEST home LF",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "after": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "151824dca09863a3bd9382f35c7813af6f754f42736a72e80a27f5c8b6f58599",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 0,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 1,
+          "away": 0
+        },
+        "inning": 2,
+        "half": "上",
+        "batter": "TEST away 3B",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "error": null,
+      "confirmation": null
+    },
+    {
+      "method": "beginDetailedSegment",
+      "id": "rhythm:C:14",
+      "segment": 2,
+      "ms": 29851.2,
+      "parts": {
+        "ownerCommand": 29828.8,
+        "ownerInspectCopy": 0,
+        "ownerObservation": 0,
+        "copyResponse": 0.9,
+        "httpSerialize": 0.2
+      },
+      "before": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "151824dca09863a3bd9382f35c7813af6f754f42736a72e80a27f5c8b6f58599",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 0,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 1,
+          "away": 0
+        },
+        "inning": 2,
+        "half": "上",
+        "batter": "TEST away 3B",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "after": {
+        "seq": 18,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|18",
+        "record": "17241b2e163791bb663558b1df5fa5626a50c9d4067e7f83eabd3d0854475977",
+        "count": {
+          "balls": 0,
+          "strikes": 0
+        },
+        "outs": 0,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 1,
+          "away": 0
+        },
+        "inning": 2,
+        "half": "上",
+        "batter": "TEST away 3B",
+        "status": "DETAILED_ACTIVE"
+      },
+      "error": null,
+      "confirmation": null
+    },
+    {
+      "method": "submitCatcherIntent",
+      "id": "rhythm:C:15",
+      "segment": 2,
+      "ms": 2399.1,
+      "parts": {
+        "ownerCommand": 2355.3,
+        "ownerInspectCopy": 0,
+        "ownerObservation": 0,
+        "copyResponse": 0.6,
+        "httpSerialize": 0.1
+      },
+      "before": {
+        "seq": 18,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|18",
+        "record": "17241b2e163791bb663558b1df5fa5626a50c9d4067e7f83eabd3d0854475977",
+        "count": {
+          "balls": 0,
+          "strikes": 0
+        },
+        "outs": 0,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 1,
+          "away": 0
+        },
+        "inning": 2,
+        "half": "上",
+        "batter": "TEST away 3B",
+        "status": "DETAILED_ACTIVE"
+      },
+      "after": {
+        "seq": 21,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|21",
+        "record": "fddec955812734f2c01e1bb4faa2f230d9256efef292b4dae97930fcbbed2e6d",
+        "count": {
+          "balls": 0,
+          "strikes": 0
+        },
+        "outs": 1,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 1,
+          "away": 0
+        },
+        "inning": 2,
+        "half": "上",
+        "batter": "TEST away 3B",
+        "status": "DETAILED_PA_SETTLED"
+      },
+      "error": null,
+      "confirmation": null,
+      "action": "swing",
+      "result": "ballInPlay",
+      "actual": "outer-low-strike",
+      "pa": "out",
+      "receipt": "c8883247fa94e00ec85cb8dc11089ea36a478b07b4aa2abe7585220fd1d84e33",
+      "audit": {
+        "actors": {
+          "batter": {
+            "actorId": "s3-test-S41-DETAILED-P:runtime-actor-reservation:16",
+            "personId": "s3-test-S41-DETAILED-P:person:17",
+            "membershipId": "s3-test-S41-DETAILED-P:membership:17",
+            "registrationId": "s3-test-S41-DETAILED-P:registration:17",
+            "registrationRevision": 1,
+            "capabilityRevisionId": "s3-test-S41-DETAILED-P:capability-revision:16",
+            "clubId": "s3-test-S41-DETAILED-P:club:2",
+            "eligiblePositions": [
+              "3B"
+            ],
+            "availability": "available",
+            "qualificationSourceRef": "TEST_ONLY:existing-S3-eligibility-declaration",
+            "bindingStatus": "RUNTIME_BOUND"
+          },
+          "pitcher": {
+            "actorId": "s3-test-S41-DETAILED-P:runtime-actor-reservation:2",
+            "personId": "s3-test-S41-DETAILED-P:person:2",
+            "membershipId": "s3-test-S41-DETAILED-P:membership:2",
+            "registrationId": "s3-test-S41-DETAILED-P:registration:2",
+            "registrationRevision": 1,
+            "capabilityRevisionId": "s3-test-S41-DETAILED-P:capability-revision:2",
+            "clubId": "s3-test-S41-DETAILED-P:club:1",
+            "eligiblePositions": [
+              "P"
+            ],
+            "availability": "available",
+            "qualificationSourceRef": "TEST_ONLY:existing-S3-eligibility-declaration",
+            "bindingStatus": "RUNTIME_BOUND"
+          },
+          "catcher": {
+            "actorId": "s3-test-S41-DETAILED-P:runtime-actor-reservation:1",
+            "personId": "s3-test-S41-DETAILED-P:person:1",
+            "membershipId": "s3-test-S41-DETAILED-P:membership:1",
+            "registrationId": "s3-test-S41-DETAILED-P:registration:1",
+            "registrationRevision": 1,
+            "capabilityRevisionId": "s3-test-S41-DETAILED-P:capability-revision:1",
+            "clubId": "s3-test-S41-DETAILED-P:club:1",
+            "eligiblePositions": [
+              "C"
+            ],
+            "availability": "available",
+            "qualificationSourceRef": "TEST_ONLY:existing-S3-eligibility-declaration",
+            "bindingStatus": "RUNTIME_BOUND"
+          }
+        },
+        "source": "8789529b3d76381fadc90f30f17e96a5917df658dab49e391ad7d46fe849c4af",
+        "before": {
+          "seed": 2,
+          "cursor": 27
+        },
+        "after": {
+          "seed": 2,
+          "cursor": 43
+        },
+        "draws": [
+          {
+            "cursor": 27,
+            "owner": "pitcher-catcher-tactical-integration.js",
+            "input": "pitcher-catcher-tactical-v1|s3-test-S41-DETAILED-P:match:1|segment:4fcb5e63f47061be513e027c7e06d03fe4c6f3d8e77511c62e1960c04471fbf8|pitch-1|tactical|intent",
+            "sample": 0.11540309595875442
+          },
+          {
+            "cursor": 28,
+            "owner": "pitch-sequencing.js",
+            "input": "pitcher-sequencing-core-a-v1|s3-test-S41-DETAILED-P:match:1|segment:4fcb5e63f47061be513e027c7e06d03fe4c6f3d8e77511c62e1960c04471fbf8|pitch-1|control-realization",
+            "sample": 0.286562894936651
+          },
+          {
+            "cursor": 29,
+            "owner": "offensive-plate-approach.js",
+            "input": "player-meaningful-pa-pitch-v1|s3-test-S41-DETAILED-P:match:1|segment:4fcb5e63f47061be513e027c7e06d03fe4c6f3d8e77511c62e1960c04471fbf8|pitch-type|1",
+            "sample": 0.35394481918774545
+          },
+          {
+            "cursor": 30,
+            "owner": "offensive-plate-approach.js",
+            "input": "player-meaningful-pa-pitch-v1|s3-test-S41-DETAILED-P:match:1|segment:4fcb5e63f47061be513e027c7e06d03fe4c6f3d8e77511c62e1960c04471fbf8|velocity|1",
+            "sample": 0.23337703314609826
+          },
+          {
+            "cursor": 31,
+            "owner": "offensive-plate-approach.js",
+            "input": "player-meaningful-pa-pitch-v1|s3-test-S41-DETAILED-P:match:1|segment:4fcb5e63f47061be513e027c7e06d03fe4c6f3d8e77511c62e1960c04471fbf8|recognition|1",
+            "sample": 0.7105506982188672
+          },
+          {
+            "cursor": 32,
+            "owner": "offensive-plate-approach.js",
+            "input": "player-meaningful-pa-pitch-v1|s3-test-S41-DETAILED-P:match:1|segment:4fcb5e63f47061be513e027c7e06d03fe4c6f3d8e77511c62e1960c04471fbf8|swing-decision|1",
+            "sample": 0.1512237184215337
+          },
+          {
+            "cursor": 33,
+            "owner": "offensive-plate-approach.js",
+            "input": "player-meaningful-pa-pitch-v1|s3-test-S41-DETAILED-P:match:1|segment:4fcb5e63f47061be513e027c7e06d03fe4c6f3d8e77511c62e1960c04471fbf8|contact|1",
+            "sample": 0.4230083767324686
+          },
+          {
+            "cursor": 34,
+            "owner": "offensive-plate-approach.js",
+            "input": "player-meaningful-pa-pitch-v1|s3-test-S41-DETAILED-P:match:1|segment:4fcb5e63f47061be513e027c7e06d03fe4c6f3d8e77511c62e1960c04471fbf8|foul|1",
+            "sample": 0.3313578497618437
+          },
+          {
+            "cursor": 35,
+            "owner": "batted-ball-physical.js",
+            "input": "batted-ball-contact-quality-v1|s3-test-S41-DETAILED-P:match:1|segment:4fcb5e63f47061be513e027c7e06d03fe4c6f3d8e77511c62e1960c04471fbf8|pitch-1|contactQuality",
+            "sample": 0.30902724619954824
+          },
+          {
+            "cursor": 36,
+            "owner": "batted-ball-physical.js",
+            "input": "batted-ball-type-v1|s3-test-S41-DETAILED-P:match:1|segment:4fcb5e63f47061be513e027c7e06d03fe4c6f3d8e77511c62e1960c04471fbf8|pitch-1|ballType",
+            "sample": 0.9318698961287737
+          },
+          {
+            "cursor": 37,
+            "owner": "batted-ball-physical.js",
+            "input": "batted-ball-pace-v1|s3-test-S41-DETAILED-P:match:1|segment:4fcb5e63f47061be513e027c7e06d03fe4c6f3d8e77511c62e1960c04471fbf8|pitch-1|pace",
+            "sample": 0.14432196342386305
+          },
+          {
+            "cursor": 38,
+            "owner": "batted-ball-physical.js",
+            "input": "batted-ball-direction-v1|s3-test-S41-DETAILED-P:match:1|segment:4fcb5e63f47061be513e027c7e06d03fe4c6f3d8e77511c62e1960c04471fbf8|pitch-1|direction",
+            "sample": 0.14594449033029377
+          },
+          {
+            "cursor": 39,
+            "owner": "batted-ball-physical.js",
+            "input": "batted-ball-depth-v1|s3-test-S41-DETAILED-P:match:1|segment:4fcb5e63f47061be513e027c7e06d03fe4c6f3d8e77511c62e1960c04471fbf8|pitch-1|depth",
+            "sample": 0.8047409050632268
+          },
+          {
+            "cursor": 40,
+            "owner": "batted-ball-physical.js",
+            "input": "batted-ball-type-v1|s3-test-S41-DETAILED-P:match:1|segment:4fcb5e63f47061be513e027c7e06d03fe4c6f3d8e77511c62e1960c04471fbf8|pitch-1|ballType",
+            "sample": 0.9318698961287737
+          },
+          {
+            "cursor": 41,
+            "owner": "offensive-plate-approach.js",
+            "input": "player-meaningful-pa-pitch-v1|s3-test-S41-DETAILED-P:match:1|segment:4fcb5e63f47061be513e027c7e06d03fe4c6f3d8e77511c62e1960c04471fbf8|contact|1",
+            "sample": 0.4230083767324686
+          },
+          {
+            "cursor": 42,
+            "owner": "offensive-plate-approach.js",
+            "input": "player-meaningful-pa-pitch-v1|s3-test-S41-DETAILED-P:match:1|segment:4fcb5e63f47061be513e027c7e06d03fe4c6f3d8e77511c62e1960c04471fbf8|contact|1",
+            "sample": 0.4230083767324686
+          }
+        ],
+        "physical": {
+          "version": "batted-ball-physical-v1",
+          "identity": "s3-test-S41-DETAILED-P:match:1|segment:4fcb5e63f47061be513e027c7e06d03fe4c6f3d8e77511c62e1960c04471fbf8|pitch-1",
+          "contactQuality": "usable",
+          "ballType": "flyBall",
+          "pace": "weak",
+          "direction": "leftSide",
+          "depth": "medium",
+          "executionEvidence": {
+            "actualPitch": {
+              "pitchId": "s3-test-S41-DETAILED-P:match:1|segment:4fcb5e63f47061be513e027c7e06d03fe4c6f3d8e77511c62e1960c04471fbf8|pitch-1",
+              "pitchLocationClass": "competitiveStrike",
+              "pitchQuality": "high",
+              "recognitionDifficulty": 0.34,
+              "attackability": 0.76,
+              "strike": true,
+              "impression": "球進入可攻擊區，但沒有停在正中央",
+              "generatorAuthority": "pitchSequencingCoreSprintA",
+              "intendedPitchClass": "competitiveStrike",
+              "controlRealization": {
+                "intendedPitchClass": "competitiveStrike",
+                "actualPitchClass": "competitiveStrike",
+                "control": 12,
+                "targetDifficulty": 0.34333,
+                "realizationStability": 0.54648,
+                "realizationDistance": 0,
+                "realizationQuality": "heldTarget",
+                "realizationCause": "targetRealized",
+                "realizationRoll": 0.286563,
+                "actualDistribution": {
+                  "hitterPitch": 0.034536381,
+                  "competitiveStrike": 0.926192001,
+                  "edgeStrike": 0.034536381,
+                  "chasePitch": 0.004219675,
+                  "clearBall": 0.000515562
+                }
+              },
+              "pitcherSequencingTrace": {
+                "mentalStateBefore": {
+                  "version": "pitcher-mental-state-v1",
+                  "arousal": 52,
+                  "confidence": 48,
+                  "cognitiveLoad": 51,
+                  "resultAttachment": 32
+                },
+                "mentalStimulus": "",
+                "responseProfile": {
+                  "id": "world-response-profile:8d20a27ec62a1f2ece0c696925531e98a2496901e9fa97230271d6a0ee82daa3",
+                  "pressureProcessing": "elaborate",
+                  "failureResponse": "reset",
+                  "responsibilityStyle": "distribute"
+                },
+                "mentalStateAfter": {
+                  "version": "pitcher-mental-state-v1",
+                  "arousal": 52,
+                  "confidence": 48,
+                  "cognitiveLoad": 51,
+                  "resultAttachment": 32
+                },
+                "processState": {
+                  "version": "pitcher-process-state-v1",
+                  "rhythm": 55.26,
+                  "aggression": 46.72,
+                  "tempo": 47.88,
+                  "precisionIntent": 62.38,
+                  "processLabel": "stableFlow"
+                },
+                "basePitchDistribution": {
+                  "hitterPitch": 0.18,
+                  "competitiveStrike": 0.27,
+                  "edgeStrike": 0.2,
+                  "chasePitch": 0.2,
+                  "clearBall": 0.15
+                },
+                "strategicModifiers": {
+                  "context": {
+                    "count": {
+                      "hitterPitch": 0,
+                      "competitiveStrike": 0,
+                      "edgeStrike": 0,
+                      "chasePitch": 0,
+                      "clearBall": 0
+                    },
+                    "sequence": {
+                      "hitterPitch": 0,
+                      "competitiveStrike": 0,
+                      "edgeStrike": 0,
+                      "chasePitch": 0,
+                      "clearBall": 0
+                    }
+                  },
+                  "process": {
+                    "hitterPitch": -0.013780800000000003,
+                    "competitiveStrike": -0.005332800000000001,
+                    "edgeStrike": 0.0138656,
+                    "chasePitch": 0.008304000000000002,
+                    "clearBall": -0.0030559999999999993
+                  }
+                },
+                "frozenPitchDistribution": {
+                  "hitterPitch": 0.121280603,
+                  "competitiveStrike": 0.463469891,
+                  "edgeStrike": 0.156045445,
+                  "chasePitch": 0.151987465,
+                  "clearBall": 0.107216596
+                },
+                "intendedPitchClass": "competitiveStrike",
+                "intendedPitchSource": "acceptedTacticalCall",
+                "control": 12,
+                "targetDifficulty": 0.34333,
+                "realizationStability": 0.54648,
+                "actualPitchClass": "competitiveStrike",
+                "realizationCause": "targetRealized"
+              },
+              "pitchTacticalState": {
+                "version": "pitcher-catcher-tactical-integration-v1",
+                "tacticalIdentity": "s3-test-S41-DETAILED-P:match:1|segment:4fcb5e63f47061be513e027c7e06d03fe4c6f3d8e77511c62e1960c04471fbf8|pitch-1|tactical",
+                "context": {
+                  "version": "pitcher-catcher-tactical-integration-v1",
+                  "tacticalIdentity": "s3-test-S41-DETAILED-P:match:1|segment:4fcb5e63f47061be513e027c7e06d03fe4c6f3d8e77511c62e1960c04471fbf8|pitch-1|tactical",
+                  "gameIdentity": "s3-test-S41-DETAILED-P:match:1",
+                  "paIdentity": "s3-test-S41-DETAILED-P:match:1|segment:4fcb5e63f47061be513e027c7e06d03fe4c6f3d8e77511c62e1960c04471fbf8",
+                  "pitchIndex": 1,
+                  "pitchIdentity": "s3-test-S41-DETAILED-P:match:1|segment:4fcb5e63f47061be513e027c7e06d03fe4c6f3d8e77511c62e1960c04471fbf8|pitch-1",
+                  "count": {
+                    "balls": 0,
+                    "strikes": 0
+                  },
+                  "outs": 0,
+                  "bases": [
+                    null,
+                    null,
+                    null
+                  ],
+                  "score": {
+                    "home": 1,
+                    "away": 0
+                  },
+                  "highLeverage": false,
+                  "scoringPosition": false,
+                  "pitcherState": {
+                    "control": 12,
+                    "mentalState": {
+                      "version": "pitcher-mental-state-v1",
+                      "arousal": 52,
+                      "confidence": 48,
+                      "cognitiveLoad": 51,
+                      "resultAttachment": 32
+                    },
+                    "processState": {
+                      "version": "pitcher-process-state-v1",
+                      "rhythm": 55.26,
+                      "aggression": 46.72,
+                      "tempo": 47.88,
+                      "precisionIntent": 62.38,
+                      "processLabel": "stableFlow"
+                    }
+                  },
+                  "recentPitchClasses": [],
+                  "previousPitchResult": "",
+                  "previousBatterDecision": "",
+                  "previousRecognitionQuality": "notObservable",
+                  "previousSwingContactResponse": "none",
+                  "previousCommandResult": "",
+                  "previousFeedback": null,
+                  "sequenceHistory": []
+                },
+                "intentDecision": {
+                  "version": "pitcher-catcher-tactical-integration-v1",
+                  "selectedIntent": "challenge",
+                  "intentRoll": 0.115403,
+                  "candidateScores": {
+                    "challenge": 0.5,
+                    "expand": 0.24,
+                    "repeatSuccess": 0,
+                    "changeLook": 0.22
+                  },
+                  "eligibility": {
+                    "repeatSuccess": false,
+                    "changeLook": false
+                  },
+                  "safeguards": {
+                    "repeatFailureObserved": false,
+                    "noStickySuccess": false
+                  }
+                },
+                "catcherRecommendation": {
+                  "version": "pitcher-catcher-tactical-integration-v1",
+                  "recommendationIdentity": "s3-test-S41-DETAILED-P:match:1|segment:4fcb5e63f47061be513e027c7e06d03fe4c6f3d8e77511c62e1960c04471fbf8|pitch-1|tactical|catcher-recommendation",
+                  "tacticalIntent": "challenge",
+                  "recommendedPitchClass": "competitiveStrike",
+                  "targetLocation": "outer",
+                  "reasonCodes": [
+                    "contextualPlan"
+                  ],
+                  "compatibility": {
+                    "availablePitchClasses": [
+                      "hitterPitch",
+                      "competitiveStrike",
+                      "edgeStrike",
+                      "chasePitch",
+                      "clearBall"
+                    ],
+                    "originalPreferredPitchClass": "competitiveStrike",
+                    "adjusted": false
+                  }
+                },
+                "pitcherResponse": {
+                  "version": "pitcher-catcher-tactical-integration-v1",
+                  "recommended": true,
+                  "accepted": true,
+                  "source": "automaticCompatibility",
+                  "acceptedPitchClass": "competitiveStrike",
+                  "targetLocation": "outer",
+                  "compatibilityAdjusted": false,
+                  "typeAcceptance": {
+                    "version": "test-only-approved-repertoire-acceptance/0.1",
+                    "accepted": true,
+                    "reason": "APPROVED_AVAILABLE_TEST_ONLY_TYPE",
+                    "requestedPitchType": "slider",
+                    "acceptedPitchType": "slider",
+                    "repertoireSourceId": "segment-repertoire:4fcb5e63f47061be513e027c7e06d03fe4c6f3d8e77511c62e1960c04471fbf8",
+                    "repertoireDigest": "6dda2b21aa569a6a7e2cae90996250ab4d3cce111d9ee4d1bd7dead8df7ec9bb",
+                    "repertoireRevision": 1,
+                    "pitcherActorId": "s3-test-S41-DETAILED-P:runtime-actor-reservation:2",
+                    "paId": "s3-test-S41-DETAILED-P:match:1|segment:4fcb5e63f47061be513e027c7e06d03fe4c6f3d8e77511c62e1960c04471fbf8",
+                    "pitchWindowId": "s3-test-S41-DETAILED-P:match:1|segment:4fcb5e63f47061be513e027c7e06d03fe4c6f3d8e77511c62e1960c04471fbf8|pitch-1",
+                    "commandId": "browser:rhythm:C:15",
+                    "payloadDigest": "5f83dde463ff4c7cb869f749a78bff5eabf5d8451ac055b8e2957fb8c880bed2"
+                  },
+                  "targetAcceptance": {
+                    "version": "test-only-categorical-target-acceptance/0.1",
+                    "accepted": true,
+                    "requestedTargetZone": "low-away",
+                    "acceptedPitchClass": "competitiveStrike",
+                    "targetIntent": {
+                      "version": "pitch-target-intent-v1",
+                      "horizontal": "away",
+                      "vertical": "low",
+                      "zoneIntent": "strike",
+                      "frame": "batterRelative",
+                      "source": "tacticalTarget"
+                    },
+                    "stance": "R",
+                    "precision": "NATIVE_CATEGORICAL_HV_CLASS_BAND_ONLY",
+                    "contractDigest": "ff04bd156ad4077353d935cb006a7c2eadfb18dec17ce4058f9df340182a5ef5",
+                    "contractRevision": 1,
+                    "commandId": "browser:rhythm:C:15",
+                    "payloadDigest": "5f83dde463ff4c7cb869f749a78bff5eabf5d8451ac055b8e2957fb8c880bed2"
+                  }
+                },
+                "baseFrozenDistribution": {
+                  "version": "pitch-sequencing-core-sprint-a",
+                  "baseDistribution": {
+                    "hitterPitch": 0.18,
+                    "competitiveStrike": 0.27,
+                    "edgeStrike": 0.2,
+                    "chasePitch": 0.2,
+                    "clearBall": 0.15
+                  },
+                  "contextModifiers": {
+                    "count": {
+                      "hitterPitch": 0,
+                      "competitiveStrike": 0,
+                      "edgeStrike": 0,
+                      "chasePitch": 0,
+                      "clearBall": 0
+                    },
+                    "sequence": {
+                      "hitterPitch": 0,
+                      "competitiveStrike": 0,
+                      "edgeStrike": 0,
+                      "chasePitch": 0,
+                      "clearBall": 0
+                    }
+                  },
+                  "processModifiers": {
+                    "hitterPitch": -0.013780800000000003,
+                    "competitiveStrike": -0.005332800000000001,
+                    "edgeStrike": 0.0138656,
+                    "chasePitch": 0.008304000000000002,
+                    "clearBall": -0.0030559999999999993
+                  },
+                  "finalFrozenDistribution": {
+                    "hitterPitch": 0.1662192,
+                    "competitiveStrike": 0.2646672,
+                    "edgeStrike": 0.2138656,
+                    "chasePitch": 0.208304,
+                    "clearBall": 0.146944
+                  },
+                  "frozenContext": {
+                    "balls": 0,
+                    "strikes": 0,
+                    "previousPitch": "",
+                    "previousPAResult": "",
+                    "scoringPosition": false,
+                    "highLeverage": false
+                  }
+                },
+                "acceptedDistribution": {
+                  "version": "pitch-sequencing-core-sprint-a",
+                  "baseDistribution": {
+                    "hitterPitch": 0.18,
+                    "competitiveStrike": 0.27,
+                    "edgeStrike": 0.2,
+                    "chasePitch": 0.2,
+                    "clearBall": 0.15
+                  },
+                  "contextModifiers": {
+                    "count": {
+                      "hitterPitch": 0,
+                      "competitiveStrike": 0,
+                      "edgeStrike": 0,
+                      "chasePitch": 0,
+                      "clearBall": 0
+                    },
+                    "sequence": {
+                      "hitterPitch": 0,
+                      "competitiveStrike": 0,
+                      "edgeStrike": 0,
+                      "chasePitch": 0,
+                      "clearBall": 0
+                    }
+                  },
+                  "processModifiers": {
+                    "hitterPitch": -0.013780800000000003,
+                    "competitiveStrike": -0.005332800000000001,
+                    "edgeStrike": 0.0138656,
+                    "chasePitch": 0.008304000000000002,
+                    "clearBall": -0.0030559999999999993
+                  },
+                  "finalFrozenDistribution": {
+                    "hitterPitch": 0.121280603,
+                    "competitiveStrike": 0.463469891,
+                    "edgeStrike": 0.156045445,
+                    "chasePitch": 0.151987465,
+                    "clearBall": 0.107216596
+                  },
+                  "frozenContext": {
+                    "balls": 0,
+                    "strikes": 0,
+                    "previousPitch": "",
+                    "previousPAResult": "",
+                    "scoringPosition": false,
+                    "highLeverage": false
+                  }
+                },
+                "pitchDecision": {
+                  "version": "pitch-sequencing-core-sprint-a",
+                  "identity": "s3-test-S41-DETAILED-P:match:1|segment:4fcb5e63f47061be513e027c7e06d03fe4c6f3d8e77511c62e1960c04471fbf8|pitch-1",
+                  "frozenDistribution": {
+                    "version": "pitch-sequencing-core-sprint-a",
+                    "baseDistribution": {
+                      "hitterPitch": 0.18,
+                      "competitiveStrike": 0.27,
+                      "edgeStrike": 0.2,
+                      "chasePitch": 0.2,
+                      "clearBall": 0.15
+                    },
+                    "contextModifiers": {
+                      "count": {
+                        "hitterPitch": 0,
+                        "competitiveStrike": 0,
+                        "edgeStrike": 0,
+                        "chasePitch": 0,
+                        "clearBall": 0
+                      },
+                      "sequence": {
+                        "hitterPitch": 0,
+                        "competitiveStrike": 0,
+                        "edgeStrike": 0,
+                        "chasePitch": 0,
+                        "clearBall": 0
+                      }
+                    },
+                    "processModifiers": {
+                      "hitterPitch": -0.013780800000000003,
+                      "competitiveStrike": -0.005332800000000001,
+                      "edgeStrike": 0.0138656,
+                      "chasePitch": 0.008304000000000002,
+                      "clearBall": -0.0030559999999999993
+                    },
+                    "finalFrozenDistribution": {
+                      "hitterPitch": 0.121280603,
+                      "competitiveStrike": 0.463469891,
+                      "edgeStrike": 0.156045445,
+                      "chasePitch": 0.151987465,
+                      "clearBall": 0.107216596
+                    },
+                    "frozenContext": {}
+                  },
+                  "intendedPitchClass": "competitiveStrike",
+                  "controlRealization": {
+                    "intendedPitchClass": "competitiveStrike",
+                    "actualPitchClass": "competitiveStrike",
+                    "control": 12,
+                    "targetDifficulty": 0.34333,
+                    "realizationStability": 0.54648,
+                    "realizationDistance": 0,
+                    "realizationQuality": "heldTarget",
+                    "realizationCause": "targetRealized",
+                    "realizationRoll": 0.286563,
+                    "actualDistribution": {
+                      "hitterPitch": 0.034536381,
+                      "competitiveStrike": 0.926192001,
+                      "edgeStrike": 0.034536381,
+                      "chasePitch": 0.004219675,
+                      "clearBall": 0.000515562
+                    }
+                  },
+                  "actualPitchClass": "competitiveStrike",
+                  "debugTrace": {
+                    "mentalStateBefore": {
+                      "version": "pitcher-mental-state-v1",
+                      "arousal": 52,
+                      "confidence": 48,
+                      "cognitiveLoad": 51,
+                      "resultAttachment": 32
+                    },
+                    "mentalStimulus": "",
+                    "responseProfile": {
+                      "id": "world-response-profile:8d20a27ec62a1f2ece0c696925531e98a2496901e9fa97230271d6a0ee82daa3",
+                      "pressureProcessing": "elaborate",
+                      "failureResponse": "reset",
+                      "responsibilityStyle": "distribute"
+                    },
+                    "mentalStateAfter": {
+                      "version": "pitcher-mental-state-v1",
+                      "arousal": 52,
+                      "confidence": 48,
+                      "cognitiveLoad": 51,
+                      "resultAttachment": 32
+                    },
+                    "processState": {
+                      "version": "pitcher-process-state-v1",
+                      "rhythm": 55.26,
+                      "aggression": 46.72,
+                      "tempo": 47.88,
+                      "precisionIntent": 62.38,
+                      "processLabel": "stableFlow"
+                    },
+                    "basePitchDistribution": {
+                      "hitterPitch": 0.18,
+                      "competitiveStrike": 0.27,
+                      "edgeStrike": 0.2,
+                      "chasePitch": 0.2,
+                      "clearBall": 0.15
+                    },
+                    "strategicModifiers": {
+                      "context": {
+                        "count": {
+                          "hitterPitch": 0,
+                          "competitiveStrike": 0,
+                          "edgeStrike": 0,
+                          "chasePitch": 0,
+                          "clearBall": 0
+                        },
+                        "sequence": {
+                          "hitterPitch": 0,
+                          "competitiveStrike": 0,
+                          "edgeStrike": 0,
+                          "chasePitch": 0,
+                          "clearBall": 0
+                        }
+                      },
+                      "process": {
+                        "hitterPitch": -0.013780800000000003,
+                        "competitiveStrike": -0.005332800000000001,
+                        "edgeStrike": 0.0138656,
+                        "chasePitch": 0.008304000000000002,
+                        "clearBall": -0.0030559999999999993
+                      }
+                    },
+                    "frozenPitchDistribution": {
+                      "hitterPitch": 0.121280603,
+                      "competitiveStrike": 0.463469891,
+                      "edgeStrike": 0.156045445,
+                      "chasePitch": 0.151987465,
+                      "clearBall": 0.107216596
+                    },
+                    "intendedPitchClass": "competitiveStrike",
+                    "intendedPitchSource": "acceptedTacticalCall",
+                    "control": 12,
+                    "targetDifficulty": 0.34333,
+                    "realizationStability": 0.54648,
+                    "actualPitchClass": "competitiveStrike",
+                    "realizationCause": "targetRealized"
+                  }
+                },
+                "developerTrace": {
+                  "context": {
+                    "count": {
+                      "balls": 0,
+                      "strikes": 0
+                    },
+                    "previousSwingContactResponse": "none",
+                    "previousCommandResult": ""
+                  },
+                  "intent": "challenge",
+                  "reasonCodes": [
+                    "contextualPlan"
+                  ],
+                  "catcherRecommendation": {
+                    "pitchClass": "competitiveStrike",
+                    "target": "outer"
+                  },
+                  "pitcherResponse": {
+                    "version": "pitcher-catcher-tactical-integration-v1",
+                    "recommended": true,
+                    "accepted": true,
+                    "source": "automaticCompatibility",
+                    "acceptedPitchClass": "competitiveStrike",
+                    "targetLocation": "outer",
+                    "compatibilityAdjusted": false,
+                    "typeAcceptance": {
+                      "version": "test-only-approved-repertoire-acceptance/0.1",
+                      "accepted": true,
+                      "reason": "APPROVED_AVAILABLE_TEST_ONLY_TYPE",
+                      "requestedPitchType": "slider",
+                      "acceptedPitchType": "slider",
+                      "repertoireSourceId": "segment-repertoire:4fcb5e63f47061be513e027c7e06d03fe4c6f3d8e77511c62e1960c04471fbf8",
+                      "repertoireDigest": "6dda2b21aa569a6a7e2cae90996250ab4d3cce111d9ee4d1bd7dead8df7ec9bb",
+                      "repertoireRevision": 1,
+                      "pitcherActorId": "s3-test-S41-DETAILED-P:runtime-actor-reservation:2",
+                      "paId": "s3-test-S41-DETAILED-P:match:1|segment:4fcb5e63f47061be513e027c7e06d03fe4c6f3d8e77511c62e1960c04471fbf8",
+                      "pitchWindowId": "s3-test-S41-DETAILED-P:match:1|segment:4fcb5e63f47061be513e027c7e06d03fe4c6f3d8e77511c62e1960c04471fbf8|pitch-1",
+                      "commandId": "browser:rhythm:C:15",
+                      "payloadDigest": "5f83dde463ff4c7cb869f749a78bff5eabf5d8451ac055b8e2957fb8c880bed2"
+                    },
+                    "targetAcceptance": {
+                      "version": "test-only-categorical-target-acceptance/0.1",
+                      "accepted": true,
+                      "requestedTargetZone": "low-away",
+                      "acceptedPitchClass": "competitiveStrike",
+                      "targetIntent": {
+                        "version": "pitch-target-intent-v1",
+                        "horizontal": "away",
+                        "vertical": "low",
+                        "zoneIntent": "strike",
+                        "frame": "batterRelative",
+                        "source": "tacticalTarget"
+                      },
+                      "stance": "R",
+                      "precision": "NATIVE_CATEGORICAL_HV_CLASS_BAND_ONLY",
+                      "contractDigest": "ff04bd156ad4077353d935cb006a7c2eadfb18dec17ce4058f9df340182a5ef5",
+                      "contractRevision": 1,
+                      "commandId": "browser:rhythm:C:15",
+                      "payloadDigest": "5f83dde463ff4c7cb869f749a78bff5eabf5d8451ac055b8e2957fb8c880bed2"
+                    }
+                  },
+                  "execution": {
+                    "intendedPitchClass": "competitiveStrike",
+                    "actualPitchClass": "competitiveStrike",
+                    "realizationQuality": "heldTarget"
+                  }
+                }
+              },
+              "pitchType": "slider",
+              "velocity": 80.4,
+              "movement": "breaking",
+              "location": "outer-low-strike",
+              "pitchIntent": {
+                "pitchType": "slider",
+                "intendedPitchClass": "competitiveStrike"
+              },
+              "targetIntent": {
+                "version": "pitch-target-intent-v1",
+                "horizontal": "away",
+                "vertical": "low",
+                "zoneIntent": "strike",
+                "frame": "batterRelative",
+                "source": "tacticalTarget"
+              },
+              "locationRealization": {
+                "targetSource": "tacticalTarget",
+                "targetError": 0,
+                "executionClassification": "hitTarget",
+                "command": 12,
+                "handedness": "R",
+                "frame": "fixedRHBReference",
+                "warning": "TARGET_GEOMETRY_LIMITED",
+                "rng": "conditionalResidualOfExistingControlRoll"
+              },
+              "zone": "inZone",
+              "pitcherId": "s3-test-S41-DETAILED-P:runtime-actor-reservation:2",
+              "paIdentity": "s3-test-S41-DETAILED-P:match:1|segment:4fcb5e63f47061be513e027c7e06d03fe4c6f3d8e77511c62e1960c04471fbf8",
+              "count": {
+                "balls": 0,
+                "strikes": 0
+              }
+            },
+            "recognition": {
+              "score": 10.2,
+              "quality": "medium",
+              "accuracy": 0.6516,
+              "recognitionChallenge": {
+                "velocity": 0,
+                "movement": 0.025,
+                "pitchQuality": 0.02,
+                "count": 0
+              },
+              "correct": false,
+              "recognitionState": "partial",
+              "perceivedPitchClass": "edgeStrike",
+              "perceivedPitch": {
+                "locationCue": "球壓向邊角",
+                "region": null,
+                "velocityCue": "速度中等",
+                "movementCue": "軌跡帶有變化",
+                "zoneCue": "可能擦過邊角"
+              }
+            },
+            "swing": {
+              "action": "swing",
+              "contact": true,
+              "swingIntent": "normal"
+            },
+            "continuousContactScore": 0.4316,
+            "paceScore": 0.2491,
+            "depthScore": 0.4682,
+            "rolls": {
+              "contactQuality": 0.30902724619954824,
+              "ballType": 0.9318698961287737,
+              "pace": 0.14432196342386305,
+              "direction": 0.14594449033029377,
+              "depth": 0.8047409050632268
+            },
+            "depthRollConsumed": true
+          }
+        }
+      },
+      "fly": {
+        "position": "左外野手",
+        "id": "s3-test-S41-DETAILED-P:runtime-actor-reservation:7",
+        "truth": "leftSide"
+      }
+    },
+    {
+      "method": "save",
+      "id": "rhythm:C:16",
+      "segment": 2,
+      "ms": 13550.3,
+      "parts": {
+        "ownerCommand": 13221.1,
+        "ownerInspectCopy": 0,
+        "ownerObservation": 0,
+        "copyResponse": 0.9,
+        "httpSerialize": 0.3
+      },
+      "before": {
+        "seq": 21,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|21",
+        "record": "fddec955812734f2c01e1bb4faa2f230d9256efef292b4dae97930fcbbed2e6d",
+        "count": {
+          "balls": 0,
+          "strikes": 0
+        },
+        "outs": 1,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 1,
+          "away": 0
+        },
+        "inning": 2,
+        "half": "上",
+        "batter": "TEST away 3B",
+        "status": "DETAILED_PA_SETTLED"
+      },
+      "after": {
+        "seq": 21,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|21",
+        "record": "fddec955812734f2c01e1bb4faa2f230d9256efef292b4dae97930fcbbed2e6d",
+        "count": {
+          "balls": 0,
+          "strikes": 0
+        },
+        "outs": 1,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 1,
+          "away": 0
+        },
+        "inning": 2,
+        "half": "上",
+        "batter": "TEST away 3B",
+        "status": "DETAILED_PA_SETTLED"
+      },
+      "error": null,
+      "confirmation": null
+    },
+    {
+      "method": "load",
+      "id": "rhythm:C:17",
+      "segment": 2,
+      "ms": 38266.1,
+      "parts": {
+        "ownerCommand": 25274.5,
+        "ownerInspectCopy": 0,
+        "ownerObservation": 0,
+        "copyResponse": 0.8,
+        "httpSerialize": 0.1
+      },
+      "before": {
+        "seq": 21,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|21",
+        "record": "fddec955812734f2c01e1bb4faa2f230d9256efef292b4dae97930fcbbed2e6d",
+        "count": {
+          "balls": 0,
+          "strikes": 0
+        },
+        "outs": 1,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 1,
+          "away": 0
+        },
+        "inning": 2,
+        "half": "上",
+        "batter": "TEST away 3B",
+        "status": "DETAILED_PA_SETTLED"
+      },
+      "after": {
+        "seq": 21,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|21",
+        "record": "fddec955812734f2c01e1bb4faa2f230d9256efef292b4dae97930fcbbed2e6d",
+        "count": {
+          "balls": 0,
+          "strikes": 0
+        },
+        "outs": 1,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 1,
+          "away": 0
+        },
+        "inning": 2,
+        "half": "上",
+        "batter": "TEST away 3B",
+        "status": "DETAILED_PA_SETTLED"
+      },
+      "error": null,
+      "confirmation": null
+    },
+    {
+      "method": "returnDetailedSegment",
+      "id": "rhythm:C:18",
+      "segment": 2,
+      "ms": 165.1,
+      "parts": {
+        "ownerCommand": 144,
+        "ownerInspectCopy": 0,
+        "ownerObservation": 0,
+        "copyResponse": 0.5,
+        "httpSerialize": 0.1
+      },
+      "before": {
+        "seq": 21,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|21",
+        "record": "fddec955812734f2c01e1bb4faa2f230d9256efef292b4dae97930fcbbed2e6d",
+        "count": {
+          "balls": 0,
+          "strikes": 0
+        },
+        "outs": 1,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 1,
+          "away": 0
+        },
+        "inning": 2,
+        "half": "上",
+        "batter": "TEST away 3B",
+        "status": "DETAILED_PA_SETTLED"
+      },
+      "after": {
+        "seq": 21,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|21",
+        "record": "fddec955812734f2c01e1bb4faa2f230d9256efef292b4dae97930fcbbed2e6d",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 1,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 1,
+          "away": 0
+        },
+        "inning": 2,
+        "half": "上",
+        "batter": "TEST away SS",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "error": null,
+      "confirmation": null
+    },
+    {
+      "method": "continueMatch",
+      "id": "rhythm:C:19",
+      "segment": 2,
+      "ms": 1003.5,
+      "parts": {
+        "ownerCommand": 985.3,
+        "ownerInspectCopy": 0,
+        "ownerObservation": 0,
+        "copyResponse": 0.4,
+        "httpSerialize": 0.1
+      },
+      "before": {
+        "seq": 21,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|21",
+        "record": "fddec955812734f2c01e1bb4faa2f230d9256efef292b4dae97930fcbbed2e6d",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 1,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 1,
+          "away": 0
+        },
+        "inning": 2,
+        "half": "上",
+        "batter": "TEST away SS",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "after": {
+        "seq": 21,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|21",
+        "record": "559979b6d24e37936994089d981a1c7656afe6e04ae36443ac3cba228e8f6cbe",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 2,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 1,
+          "away": 0
+        },
+        "inning": 2,
+        "half": "上",
+        "batter": "TEST away LF",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "error": null,
+      "confirmation": null
+    }
+  ]
+}

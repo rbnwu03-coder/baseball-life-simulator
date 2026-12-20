@@ -1,0 +1,70 @@
+{
+  "status": "PASS",
+  "originalRegressionCases": [
+    {
+      "name": "strikeout",
+      "seed": 1,
+      "intent": "expand",
+      "count": 5,
+      "result": "strikeout",
+      "recordSha": "6ef1245114c0586aa5b116cb53ae19395f50e2b57cb5a31e062b6e0567f30553",
+      "nativeCursor": 33
+    },
+    {
+      "name": "walk",
+      "seed": 3,
+      "intent": "expand",
+      "count": 6,
+      "result": "walk",
+      "recordSha": "222da0fe9c3c521a78cbbb92de3bcf18b0adb960f6ee7bfa8960dd1a678e8d6f",
+      "nativeCursor": 36
+    },
+    {
+      "name": "cf-flyout",
+      "seed": 7,
+      "intent": "challenge",
+      "count": 3,
+      "result": "out",
+      "recordSha": "e9640236c09634246f5555e02a00d6073fc5af87e043af7ef215675f60784fa4",
+      "nativeCursor": 28
+    },
+    {
+      "name": "ss-groundout",
+      "seed": 2,
+      "intent": "challenge",
+      "count": 1,
+      "result": "out",
+      "recordSha": "c65d3089a2fc051ac81fa5e3c2d606bd28fb31bebbf7680e9f8f2fb0060c26e6",
+      "nativeCursor": 18
+    }
+  ],
+  "naturalSingle": {
+    "inputs": [
+      {
+        "intent": "expand",
+        "type": "slider",
+        "target": "low-away"
+      },
+      {
+        "intent": "challenge",
+        "type": "fastball",
+        "target": "high-inside"
+      }
+    ],
+    "result": "single",
+    "draws": 18,
+    "statistics": {
+      "PA": 1,
+      "AB": 1,
+      "H": 1
+    },
+    "coldStateAndBytesExact": true
+  },
+  "invalidTypeAndZoneRejectedWithoutMutation": true,
+  "legacyChallengeExpandConsumersExercised": true,
+  "observationOldSnapshotStable": true,
+  "publicHiddenFieldsAbsent": true,
+  "admittedAutomaticPitcherCapabilityDifference": true,
+  "manualMultiplePitcherRepertoire": "BLOCKED_NO_SOURCE",
+  "runtimeDigest": "1f9ca323b2cd0349c3d3d0c67d7e87391c5db3bcfcf39a2506c4f72337b614d8"
+}

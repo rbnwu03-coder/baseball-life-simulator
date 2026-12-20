@@ -1,0 +1,1051 @@
+{
+  "route": "C",
+  "transport": "loopback HTTP",
+  "node": "v24.19.0",
+  "platform": "win32",
+  "cpu": "AMD Ryzen 7 7700 8-Core Processor              ",
+  "seed": 2,
+  "commands": [
+    {
+      "id": "rhythm:C:1",
+      "method": "start",
+      "input": {}
+    },
+    {
+      "id": "rhythm:C:2",
+      "method": "submitCatcherIntent",
+      "input": {
+        "requestId": "rhythm:C:2",
+        "viewToken": "07436c9c14a72db577eb020a50cf9ad456e535c884467e26726a3132ef52ed17",
+        "requestedPitchType": "fastball",
+        "requestedTargetZone": "middle-middle",
+        "catcherIntent": "challenge"
+      }
+    },
+    {
+      "id": "rhythm:C:3",
+      "method": "continueMatch",
+      "input": {
+        "requestId": "rhythm:C:3",
+        "flowToken": "b0a25dddda8750d1727ba12596614e3c36f30e96c6b047c72794e78152f5bb2d"
+      }
+    },
+    {
+      "id": "rhythm:C:4",
+      "method": "continueMatch",
+      "input": {
+        "requestId": "rhythm:C:4",
+        "flowToken": "5955fa09952d282b5dfa3960cbd0186d8d26029babb837cb9b7a725e07906e63"
+      }
+    },
+    {
+      "id": "rhythm:C:5",
+      "method": "continueMatch",
+      "input": {
+        "requestId": "rhythm:C:5",
+        "flowToken": "9f1c89faa0b8b7d3ccd5ac6607af7309b39d5dd52904d665cbc5166156af6ebb"
+      }
+    },
+    {
+      "id": "rhythm:C:6",
+      "method": "continueMatch",
+      "input": {
+        "requestId": "rhythm:C:6",
+        "flowToken": "a002450988133413d6191e6ad540c41b609553d9f546ebe1261114495fef4c92"
+      }
+    },
+    {
+      "id": "rhythm:C:7",
+      "method": "continueMatch",
+      "input": {
+        "requestId": "rhythm:C:7",
+        "flowToken": "3c5ac98da8b4d80bc55c31a622e0b6dccbba6bc9c2aae529ca85183dbbcabac8"
+      }
+    },
+    {
+      "id": "rhythm:C:8",
+      "method": "continueMatch",
+      "input": {
+        "requestId": "rhythm:C:8",
+        "flowToken": "61a0e7da3948d2591e4bcf343bb999d61bdda7bbee9239a0a323f7560435b563"
+      }
+    },
+    {
+      "id": "rhythm:C:9",
+      "method": "continueMatch",
+      "input": {
+        "requestId": "rhythm:C:9",
+        "flowToken": "91b0245a54a6f62637656d4eca4fa8fbf4a9464d1aed4406cfe7e0bab4f0458d"
+      }
+    },
+    {
+      "id": "rhythm:C:10",
+      "method": "continueMatch",
+      "input": {
+        "requestId": "rhythm:C:10",
+        "flowToken": "aa2050f7eae0404b68e8dd1e5a0fc850e50570d04e1a2f5fd2a21805a681db30"
+      }
+    },
+    {
+      "id": "rhythm:C:11",
+      "method": "continueMatch",
+      "input": {
+        "requestId": "rhythm:C:11",
+        "flowToken": "688a3b983d7d8b383579b746d29704e4ec9ab4cc20b262dc1c7b6ef199de5832"
+      }
+    },
+    {
+      "id": "rhythm:C:12",
+      "method": "continueMatch",
+      "input": {
+        "requestId": "rhythm:C:12",
+        "flowToken": "9476e18cc48c3e0cac85818702d08e72a91b55859cfa2dd54364b08ac91899eb"
+      }
+    },
+    {
+      "id": "rhythm:C:13",
+      "method": "continueMatch",
+      "input": {
+        "requestId": "rhythm:C:13",
+        "flowToken": "0ec27a71c992cef005e36237778a109273ec14b22950bcf80eba852e8a42a72c"
+      }
+    },
+    {
+      "id": "rhythm:C:14",
+      "method": "beginDetailedSegment",
+      "input": {
+        "requestId": "rhythm:C:14",
+        "windowToken": "1b8c7499c8596b72c71ba30f922998c7ac3c10c45b045d916e93a8cc91978d7c"
+      }
+    },
+    {
+      "id": "rhythm:C:15",
+      "method": "submitCatcherIntent",
+      "input": {
+        "requestId": "rhythm:C:15",
+        "viewToken": "fe57dbb1e08be1d4abf8a5e1526375ba8780fbc91b76f832abcb8fcb4a23b8d5",
+        "requestedPitchType": "slider",
+        "requestedTargetZone": "low-away",
+        "catcherIntent": "challenge"
+      }
+    }
+  ],
+  "rows": [
+    {
+      "method": "start",
+      "id": "rhythm:C:1",
+      "segment": 1,
+      "ms": 57.9,
+      "parts": {
+        "ownerGetView": 29,
+        "ownerInspectCopy": 15.8,
+        "ownerObservation": 0,
+        "copyResponse": 0.3,
+        "httpSerialize": 0.1
+      },
+      "before": {
+        "seq": 0,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|0",
+        "record": "0f87aee560c2013b8249c21958516735aafa33779b5b7e0760ef4e6c86aba530",
+        "count": {
+          "balls": 0,
+          "strikes": 0
+        },
+        "outs": 0,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "上",
+        "batter": "TEST away P",
+        "status": null
+      },
+      "after": {
+        "seq": 0,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|0",
+        "record": "0f87aee560c2013b8249c21958516735aafa33779b5b7e0760ef4e6c86aba530",
+        "count": {
+          "balls": 0,
+          "strikes": 0
+        },
+        "outs": 0,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "上",
+        "batter": "TEST away P",
+        "status": null
+      },
+      "error": null
+    },
+    {
+      "method": "submitCatcherIntent",
+      "id": "rhythm:C:2",
+      "segment": 1,
+      "ms": 3217.9,
+      "parts": {
+        "ownerCommand": 2554.8,
+        "ownerGetView": 465.3,
+        "ownerInspectCopy": 170.4,
+        "ownerObservation": 0,
+        "copyResponse": 0.4,
+        "httpSerialize": 0.1
+      },
+      "before": {
+        "seq": 0,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|0",
+        "record": "0f87aee560c2013b8249c21958516735aafa33779b5b7e0760ef4e6c86aba530",
+        "count": {
+          "balls": 0,
+          "strikes": 0
+        },
+        "outs": 0,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "上",
+        "batter": "TEST away P",
+        "status": null
+      },
+      "after": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "56801439408de9f4f855f8ae09f54558ccf24f9b170abca53334ff33f4b03b7f",
+        "count": {
+          "balls": 0,
+          "strikes": 0
+        },
+        "outs": 1,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "上",
+        "batter": "TEST away C",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "error": null,
+      "action": "swing",
+      "result": "ballInPlay",
+      "actual": "outer-middle",
+      "pa": "out",
+      "receipt": "6493f5c12d1c8b093a6e1d90ff8f877eb982c609b72ea35e35a7a45dc8726cd5"
+    },
+    {
+      "method": "continueMatch",
+      "id": "rhythm:C:3",
+      "segment": 1,
+      "ms": 3143.1,
+      "parts": {
+        "ownerCommand": 2388.4,
+        "ownerGetView": 488.9,
+        "ownerInspectCopy": 253.6,
+        "ownerObservation": 0,
+        "copyResponse": 0.3,
+        "httpSerialize": 0.1
+      },
+      "before": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "56801439408de9f4f855f8ae09f54558ccf24f9b170abca53334ff33f4b03b7f",
+        "count": {
+          "balls": 0,
+          "strikes": 0
+        },
+        "outs": 1,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "上",
+        "batter": "TEST away C",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "after": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "4092a23c794bef37464870816bfa5372c72f6ebd5c80e69ab299bcc12df0d6b7",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 1,
+        "runners": [
+          true,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "上",
+        "batter": "TEST away 1B",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "error": null
+    },
+    {
+      "method": "continueMatch",
+      "id": "rhythm:C:4",
+      "segment": 1,
+      "ms": 1984.6,
+      "parts": {
+        "ownerCommand": 1223.5,
+        "ownerGetView": 498.2,
+        "ownerInspectCopy": 251.7,
+        "ownerObservation": 0,
+        "copyResponse": 0.4,
+        "httpSerialize": 0.1
+      },
+      "before": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "4092a23c794bef37464870816bfa5372c72f6ebd5c80e69ab299bcc12df0d6b7",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 1,
+        "runners": [
+          true,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "上",
+        "batter": "TEST away 1B",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "after": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "0f33cd34eb8f4cccff8f1098eb103cd09899f47256a7e3c8e2fc0690d5774ad0",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 2,
+        "runners": [
+          false,
+          true,
+          false
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "上",
+        "batter": "TEST away 2B",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "error": null
+    },
+    {
+      "method": "continueMatch",
+      "id": "rhythm:C:5",
+      "segment": 1,
+      "ms": 1977.7,
+      "parts": {
+        "ownerCommand": 1226.8,
+        "ownerGetView": 487,
+        "ownerInspectCopy": 253.2,
+        "ownerObservation": 0,
+        "copyResponse": 0.3,
+        "httpSerialize": 0.1
+      },
+      "before": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "0f33cd34eb8f4cccff8f1098eb103cd09899f47256a7e3c8e2fc0690d5774ad0",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 2,
+        "runners": [
+          false,
+          true,
+          false
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "上",
+        "batter": "TEST away 2B",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "after": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "e14abc1eef364c2c3a4719832f4fa85e96185a77f01ca19eb216725381814ede",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 3,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "上",
+        "batter": "TEST away 3B",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "error": null
+    },
+    {
+      "method": "continueMatch",
+      "id": "rhythm:C:6",
+      "segment": 1,
+      "ms": 2263,
+      "parts": {
+        "ownerCommand": 1500.7,
+        "ownerGetView": 491.4,
+        "ownerInspectCopy": 253.6,
+        "ownerObservation": 0,
+        "copyResponse": 0.4,
+        "httpSerialize": 0.1
+      },
+      "before": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "e14abc1eef364c2c3a4719832f4fa85e96185a77f01ca19eb216725381814ede",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 3,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "上",
+        "batter": "TEST away 3B",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "after": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "1c5091bb53fd9dded939cbdb6427808a1a8c8ce30c6e6e02b84b95d94fe0e6d2",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 0,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "下",
+        "batter": "江越",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "error": null
+    },
+    {
+      "method": "continueMatch",
+      "id": "rhythm:C:7",
+      "segment": 1,
+      "ms": 2028.7,
+      "parts": {
+        "ownerCommand": 1239.8,
+        "ownerGetView": 504.1,
+        "ownerInspectCopy": 268.7,
+        "ownerObservation": 0,
+        "copyResponse": 0.5,
+        "httpSerialize": 0.1
+      },
+      "before": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "1c5091bb53fd9dded939cbdb6427808a1a8c8ce30c6e6e02b84b95d94fe0e6d2",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 0,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "下",
+        "batter": "江越",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "after": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "aa984c99f586b650bd360028e70fdb96f8fedd9bf4f80ec19eee95a32988f34d",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 0,
+        "runners": [
+          false,
+          true,
+          false
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "下",
+        "batter": "林衡",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "error": null
+    },
+    {
+      "method": "continueMatch",
+      "id": "rhythm:C:8",
+      "segment": 1,
+      "ms": 2026.7,
+      "parts": {
+        "ownerCommand": 1260.6,
+        "ownerGetView": 490.3,
+        "ownerInspectCopy": 258.3,
+        "ownerObservation": 0,
+        "copyResponse": 0.4,
+        "httpSerialize": 0.1
+      },
+      "before": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "aa984c99f586b650bd360028e70fdb96f8fedd9bf4f80ec19eee95a32988f34d",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 0,
+        "runners": [
+          false,
+          true,
+          false
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "下",
+        "batter": "林衡",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "after": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "e2f2a5a72bde2e4329ac7a58401b6e49800064ba0cd38959aa084d0284e55d80",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 0,
+        "runners": [
+          true,
+          false,
+          true
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "下",
+        "batter": "TEST home 1B",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "error": null
+    },
+    {
+      "method": "continueMatch",
+      "id": "rhythm:C:9",
+      "segment": 1,
+      "ms": 2296.7,
+      "parts": {
+        "ownerCommand": 1374.7,
+        "ownerGetView": 569.6,
+        "ownerInspectCopy": 326,
+        "ownerObservation": 0,
+        "copyResponse": 0.5,
+        "httpSerialize": 0.1
+      },
+      "before": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "e2f2a5a72bde2e4329ac7a58401b6e49800064ba0cd38959aa084d0284e55d80",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 0,
+        "runners": [
+          true,
+          false,
+          true
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "下",
+        "batter": "TEST home 1B",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "after": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "9c0b3c1030974a1c66a9a90e1ebc811c9fb3bfa5157aa47d82e29876f70924bd",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 1,
+        "runners": [
+          true,
+          false,
+          true
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "下",
+        "batter": "TEST home 2B",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "error": null
+    },
+    {
+      "method": "continueMatch",
+      "id": "rhythm:C:10",
+      "segment": 1,
+      "ms": 2193.7,
+      "parts": {
+        "ownerCommand": 1361.2,
+        "ownerGetView": 537.7,
+        "ownerInspectCopy": 276.8,
+        "ownerObservation": 0,
+        "copyResponse": 0.4,
+        "httpSerialize": 0.1
+      },
+      "before": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "9c0b3c1030974a1c66a9a90e1ebc811c9fb3bfa5157aa47d82e29876f70924bd",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 1,
+        "runners": [
+          true,
+          false,
+          true
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "下",
+        "batter": "TEST home 2B",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "after": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "2c473af1c4fe76e9e8e0e8be6e42c5d17e54a400118a6cbfe7691d32362b3cdf",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 2,
+        "runners": [
+          true,
+          false,
+          true
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "下",
+        "batter": "TEST home 3B",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "error": null
+    },
+    {
+      "method": "continueMatch",
+      "id": "rhythm:C:11",
+      "segment": 1,
+      "ms": 2465.4,
+      "parts": {
+        "ownerCommand": 1642.5,
+        "ownerGetView": 532.6,
+        "ownerInspectCopy": 271.8,
+        "ownerObservation": 0,
+        "copyResponse": 0.3,
+        "httpSerialize": 0.1
+      },
+      "before": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "2c473af1c4fe76e9e8e0e8be6e42c5d17e54a400118a6cbfe7691d32362b3cdf",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 2,
+        "runners": [
+          true,
+          false,
+          true
+        ],
+        "scores": {
+          "home": 0,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "下",
+        "batter": "TEST home 3B",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "after": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "07542012d1f278613ce25206c7f9540308e86014479eb49b06e499a136d5b9b6",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 2,
+        "runners": [
+          true,
+          true,
+          false
+        ],
+        "scores": {
+          "home": 1,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "下",
+        "batter": "TEST home SS",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "error": null
+    },
+    {
+      "method": "continueMatch",
+      "id": "rhythm:C:12",
+      "segment": 1,
+      "ms": 2166.8,
+      "parts": {
+        "ownerCommand": 1379.3,
+        "ownerGetView": 517.6,
+        "ownerInspectCopy": 258.5,
+        "ownerObservation": 0,
+        "copyResponse": 0.5,
+        "httpSerialize": 0.1
+      },
+      "before": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "07542012d1f278613ce25206c7f9540308e86014479eb49b06e499a136d5b9b6",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 2,
+        "runners": [
+          true,
+          true,
+          false
+        ],
+        "scores": {
+          "home": 1,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "下",
+        "batter": "TEST home SS",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "after": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "b3bbcb5421d8133a25f447f3e26ce83cd588e46d6a9eb2e88654c1e4cb21bd34",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 3,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 1,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "下",
+        "batter": "TEST home LF",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "error": null
+    },
+    {
+      "method": "continueMatch",
+      "id": "rhythm:C:13",
+      "segment": 1,
+      "ms": 2383.1,
+      "parts": {
+        "ownerCommand": 1590.7,
+        "ownerGetView": 514.5,
+        "ownerInspectCopy": 262.9,
+        "ownerObservation": 0,
+        "copyResponse": 0.4,
+        "httpSerialize": 0.1
+      },
+      "before": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "b3bbcb5421d8133a25f447f3e26ce83cd588e46d6a9eb2e88654c1e4cb21bd34",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 3,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 1,
+          "away": 0
+        },
+        "inning": 1,
+        "half": "下",
+        "batter": "TEST home LF",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "after": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "151824dca09863a3bd9382f35c7813af6f754f42736a72e80a27f5c8b6f58599",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 0,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 1,
+          "away": 0
+        },
+        "inning": 2,
+        "half": "上",
+        "batter": "TEST away 3B",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "error": null
+    },
+    {
+      "method": "beginDetailedSegment",
+      "id": "rhythm:C:14",
+      "segment": 2,
+      "ms": 22708.5,
+      "parts": {
+        "ownerCommand": 21739.6,
+        "ownerGetView": 520.4,
+        "ownerInspectCopy": 398.4,
+        "ownerObservation": 0,
+        "copyResponse": 13,
+        "httpSerialize": 0.1
+      },
+      "before": {
+        "seq": 3,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|3",
+        "record": "151824dca09863a3bd9382f35c7813af6f754f42736a72e80a27f5c8b6f58599",
+        "count": {
+          "balls": null,
+          "strikes": null
+        },
+        "outs": 0,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 1,
+          "away": 0
+        },
+        "inning": 2,
+        "half": "上",
+        "batter": "TEST away 3B",
+        "status": "READY_FOR_AUTOMATIC_CONTINUATION"
+      },
+      "after": {
+        "seq": 18,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|18",
+        "record": "17241b2e163791bb663558b1df5fa5626a50c9d4067e7f83eabd3d0854475977",
+        "count": {
+          "balls": 0,
+          "strikes": 0
+        },
+        "outs": 0,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 1,
+          "away": 0
+        },
+        "inning": 2,
+        "half": "上",
+        "batter": "TEST away 3B",
+        "status": "DETAILED_ACTIVE"
+      },
+      "error": null
+    },
+    {
+      "method": "submitCatcherIntent",
+      "id": "rhythm:C:15",
+      "segment": 2,
+      "ms": 683.5,
+      "parts": {
+        "ownerCommand": 678.1,
+        "failureRead": 890.8
+      },
+      "before": {
+        "seq": 18,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|18",
+        "record": "17241b2e163791bb663558b1df5fa5626a50c9d4067e7f83eabd3d0854475977",
+        "count": {
+          "balls": 0,
+          "strikes": 0
+        },
+        "outs": 0,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 1,
+          "away": 0
+        },
+        "inning": 2,
+        "half": "上",
+        "batter": "TEST away 3B",
+        "status": "DETAILED_ACTIVE"
+      },
+      "after": {
+        "seq": 18,
+        "last": "s3-test-S41-DETAILED-P:match:1|detailed|18",
+        "record": "17241b2e163791bb663558b1df5fa5626a50c9d4067e7f83eabd3d0854475977",
+        "count": {
+          "balls": 0,
+          "strikes": 0
+        },
+        "outs": 0,
+        "runners": [
+          false,
+          false,
+          false
+        ],
+        "scores": {
+          "home": 1,
+          "away": 0
+        },
+        "inning": 2,
+        "half": "上",
+        "batter": "TEST away 3B",
+        "status": "SOURCE_BLOCKED"
+      },
+      "error": "DETAILED_TERMINAL_SETTLEMENT_NOT_ADMITTED",
+      "receipt": null
+    }
+  ]
+}

@@ -6,3 +6,93 @@
 /* During spectator play the old calling grid does not obscure match news. */
 .target-plane.spectating{top:auto;bottom:48px;left:65%;width:210px;transform:translateX(-50%)}
 .target-plane.spectating #zone-grid,.target-plane.spectating #zone-caption{display:none}
+
+.pitch-notice,.pitch-caption{position:absolute;z-index:6;display:flex;align-items:center;gap:.75rem;padding:9px 14px;border-radius:5px;background:#0a2027f5;border:1px solid var(--line);box-shadow:0 3px 12px #05171855}
+.pitch-notice{top:40px;left:50%;transform:translateX(-50%);border-left:3px solid var(--teal);max-width:75%;width:max-content}
+.pitch-notice strong,.pitch-caption strong{font-size:14px}.pitch-notice button,.pitch-caption button{padding:4px 9px;font-size:12px}
+#wait-time{color:var(--teal);font-variant-numeric:tabular-nums}#wait-time:empty,#zone-location:empty{display:none}
+[data-phase=stopped] .pitch-notice,[data-phase=unknown] .pitch-notice{border-left-color:var(--gold)}
+.pitch-caption{right:16px;bottom:44px;max-width:72%;border-left:3px solid var(--gold)}
+#zone-location{color:var(--gold);font-size:12px}#last-result{line-height:1.5}
+#incoming-ball,#result-zone{opacity:0;pointer-events:none}
+.back-frame{fill:#80c3bf15;stroke:#b2e3d4;stroke-width:2}
+#zone-cells rect{fill:#82c0b724;stroke:#cbeaddab;stroke-width:1}
+#zone-cells .actual{fill:#ecc86ccc}#zone-cells .requested{stroke:#edfff6;stroke-width:4}
+[data-beat=plate] #result-zone,[data-beat=call] #result-zone,[data-beat=single] #result-zone,[data-beat=groundout] #result-zone,[data-beat=flyout] #result-zone{opacity:1;transition:opacity .1s}
+[data-beat] .field-art{filter:none!important}
+.sign-hand,.mitt,.lead-leg,.throw-arm,.glove-arm,.pitch-head,.bat-arms{transition:transform .12s ease-out}
+.sign-hand{transform-origin:376px 501px}.mitt{transform-origin:554px 495px}.lead-leg{transform-origin:596px 274px}
+.glove-arm{transform-origin:587px 226px}.throw-arm{transform-origin:618px 230px}.pitch-head{transform-origin:603px 216px}
+.bat-arms{transform-origin:853px 322px}
+[data-phase=waiting] .sign-hand{transform:translate(17px,7px) rotate(-28deg)}
+[data-phase=waiting] .mitt,[data-beat=accept] .mitt{transform:translate(10px,-13px) rotate(-13deg)}
+[data-beat=accept] .pitch-head{transform:rotate(9deg)}
+[data-beat=lift] .lead-leg{transform:rotate(69deg)}[data-beat=lift] .throw-arm{transform:rotate(-33deg)}
+[data-beat=stride] .lead-leg{transform:translate(-7px,2px) rotate(28deg)}
+[data-beat=stride] .throw-arm{transform:rotate(35deg)}[data-beat=stride] .glove-arm{transform:rotate(-24deg)}
+[data-beat=release] .throw-arm{transform:rotate(-94deg)}[data-beat=release] .glove-arm{transform:rotate(-65deg)}
+[data-beat=release] #incoming-ball,[data-beat=take] #incoming-ball,[data-beat=swing] #incoming-ball{opacity:.95;transform-origin:600px 260px;animation:approach .28s ease-in both}
+@keyframes approach{from{transform:translate(var(--release-side,0px),-120px) scale(.35)}to{transform:translateY(54px) scale(1.35)}}
+[data-beat=take] .bat-arms{transform:rotate(-5deg)}[data-beat=swing] .bat-arms{transform:rotate(-72deg)}
+[data-beat=plate][data-pitch-action=碰棒] .bat-arms{transform:rotate(-98deg)}
+[data-beat=plate][data-pitch-action=揮空] .bat-arms{transform:rotate(-124deg)}
+[data-beat=plate] .mitt{transform:translate(-9px,5px) rotate(11deg)}
+[data-reduced=true] .field-art *{animation:none!important;transition:none!important}
+@media(prefers-reduced-motion:reduce){.field-art *{animation:none!important;transition:none!important}}
+
+/* Broadcast overlay lives in plate coordinates, separate from decision inputs. */
+#actor-pitcher>g,#actor-batter>g,#actor-catcher>g{transition:transform .15s ease-out}
+#actor-pitcher>g{transform-origin:614px 326px}
+#actor-batter>g{transform-origin:885px 597px}
+:is([data-beat=set],[data-beat=accept]) .glove-arm{transform:rotate(70deg)}
+:is([data-beat=set],[data-beat=accept]) .throw-arm{transform:rotate(-74deg)}
+[data-beat=lift] #actor-pitcher>g{transform:translateX(5px) rotate(5deg)}
+[data-beat=lift] .lead-leg{transform:rotate(6deg)}
+.lead-leg path{transition:d .17s ease-out}
+[data-beat=lift] .lead-leg path:first-child{d:path("M589 270L560 247 556 283 568 286 572 265 601 284Z")}
+[data-beat=lift] .lead-leg path:last-child{d:path("M557 282L544 290 566 294 569 284")}
+body:not([data-beat]) .throw-arm,:is([data-beat=call],[data-beat=single],[data-beat=groundout],[data-beat=flyout],[data-beat=reset]) .throw-arm{transform:rotate(147deg)}
+body:not([data-beat]) .glove-arm,:is([data-beat=call],[data-beat=single],[data-beat=groundout],[data-beat=flyout],[data-beat=reset]) .glove-arm{transform:rotate(-103deg)}
+[data-beat=lift] .glove-arm{transform:rotate(81deg)}
+[data-beat=lift] .throw-arm{transform:rotate(-91deg)}
+[data-beat=release] .throw-arm{transform:rotate(-19deg)}
+[data-beat=release] .glove-arm{transform:rotate(-96deg)}
+[data-beat=accelerate] .throw-arm{transform:rotate(26deg)}
+[data-beat=lift] #actor-batter>g{transform:rotate(5deg)}
+[data-beat=lift] .bat-arms{transform:rotate(14deg)}
+:is([data-beat=stride],[data-beat=accelerate],[data-beat=release]) .lead-leg{transform:translate(-6px,4px) rotate(35deg)}
+[data-beat=accelerate] .throw-arm{transform:rotate(-22deg)}
+[data-beat=accelerate] .glove-arm{transform:rotate(-78deg)}
+:is([data-beat=stride],[data-beat=accelerate]) #actor-pitcher>g{transform:translate(-6px,3px) rotate(-4deg)}
+[data-beat=release] #actor-pitcher>g{transform:translate(-10px,6px) rotate(-9deg)}
+:is([data-beat=swing],[data-beat=take],[data-beat=plate],[data-beat=follow]) #actor-pitcher>g{transform:translate(-13px,9px) rotate(-16deg)}
+:is([data-beat=swing],[data-beat=take],[data-beat=plate],[data-beat=follow]) .throw-arm{transform:rotate(-171deg)}
+:is([data-beat=swing],[data-beat=take],[data-beat=plate],[data-beat=follow]) .glove-arm{transform:rotate(-102deg)}
+:is([data-beat=release],[data-beat=swing],[data-beat=plate]) #actor-batter>g{transform:translate(-9px,3px) rotate(-4deg)}
+[data-beat=follow]:is([data-pitch-action=碰棒],[data-pitch-action=揮空]) .bat-arms{transform:rotate(-147deg)}
+body:is([data-phase=waiting],[data-beat]) .mitt{transform:translate(var(--aim-x),var(--aim-y)) rotate(-9deg)}
+body:is([data-beat=swing],[data-beat=take],[data-beat=plate],[data-beat=follow]):not([data-pitch-action=碰棒]) .mitt{transform:translate(var(--receive-x),var(--receive-y)) rotate(9deg)}
+[data-beat=plate] #actor-catcher>g{transform:translateY(5px)}
+body[data-beat] #result-zone{opacity:0}
+body:is([data-beat=follow],[data-beat=call]) #result-zone{opacity:1;transform-origin:600px 403px;transform:scale(1.85);filter:drop-shadow(0 3px 5px #051721)}
+body[data-beat=call][data-pitch-action=碰棒] #result-zone{transform:scale(1.35)}
+body:is([data-beat=follow],[data-beat=call]) #stage-actors{opacity:.36}
+.back-frame{fill:#0b2b39aa;stroke:#9bd9d8}
+#zone-cells rect{fill:#09263585}
+#zone-cells .requested{stroke-dasharray:7 3}
+body[data-beat] .pitch-caption{bottom:43px;right:3%;max-width:52%;flex-wrap:wrap}
+body[data-beat=call] #pitch-line{font-size:25px;color:#ffe196;font-style:italic}
+body[data-beat=call][data-level="3"] .pitch-caption{border:3px solid #ffd990;box-shadow:5px 5px #071a24}
+body:is([data-level="2"],[data-level="3"])[data-beat=plate] #field{transform:scale(1.09);transform-origin:50% 70%}
+[data-beat] .batter-label,[data-beat] .pitcher-label,[data-beat] .catcher-label{visibility:hidden}
+
+.barrel{transform-origin:815px 272px;transition:transform .105s ease-in-out}
+[data-beat=swing] .barrel{transform:rotate(-32deg) scale(.50)}
+[data-beat=plate] .barrel{transform:rotate(-55deg) scale(.43)}
+[data-beat=follow] .barrel{transform:rotate(-62deg) scale(.65)}
+[data-pitch-action=放過] .barrel{transform:none}
+body[data-in-play=true][data-beat=follow] #result-zone{opacity:0}
+body[data-in-play=true][data-beat=follow] #stage-actors{opacity:1}
+body[data-phase=decision] .mitt{opacity:.35}
+body[data-beat=reset] .mitt{transform:none}
+body[data-beat=reset] .pitch-caption{visibility:hidden}

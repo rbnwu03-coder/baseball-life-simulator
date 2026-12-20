@@ -1,8 +1,10 @@
 'use strict';
 const assert = require('node:assert/strict'), fs = require('node:fs/promises'), path = require('node:path'), crypto = require('node:crypto');
+// Historical byte-for-byte comparison. The 0.2 sealed envelope has its own tests.
+process.env.BHP_HISTORICAL_TEST='1';
 const { createExperience, sha } = require('../../alpha/session.cjs');
 const { createPCSession } = require('../../integration/catcher-fast-match-v0-5a-2026-12-04/candidate/bip-host.cjs');
-const evidence = path.resolve(__dirname, '../../docs/game-design/behind-home-plate/integrated-match-alpha-v0-1/evidence');
+const evidence = path.resolve(process.argv[2] || path.join(__dirname, '../../docs/game-design/behind-home-plate/integrated-match-alpha-v0-1/evidence'));
 async function main() {
   const run = crypto.randomUUID(), dir = path.resolve('.alpha/test-' + run), x = await createExperience({ directory: dir, seed: 2 });
   const baseline = await createPCSession({ dataDir: dir + '-baseline', seed: 2 });

@@ -1,0 +1,277 @@
+{
+  "mode": "recovery",
+  "node": "v24.19.0",
+  "seed": 2,
+  "timings": [],
+  "screens": [
+    {
+      "filename": "recovery-decision-1080.png",
+      "ms": 933,
+      "beat": null,
+      "phase": "decision",
+      "after": {
+        "beat": null,
+        "phase": "decision"
+      }
+    },
+    {
+      "filename": "recovery-decision-720.png",
+      "ms": 1022,
+      "beat": null,
+      "phase": "decision",
+      "after": {
+        "beat": null,
+        "phase": "decision"
+      }
+    },
+    {
+      "filename": "recovery-unknown.png",
+      "ms": 3105,
+      "beat": null,
+      "phase": "unknown",
+      "after": {
+        "beat": null,
+        "phase": "unknown"
+      }
+    },
+    {
+      "filename": "recovery-normal-lift.png",
+      "ms": 5565,
+      "beat": "lift",
+      "phase": "execution",
+      "after": {
+        "beat": "lift",
+        "phase": "execution"
+      }
+    },
+    {
+      "filename": "recovery-normal-plate.png",
+      "ms": 6363,
+      "beat": "plate",
+      "phase": "execution",
+      "after": {
+        "beat": "plate",
+        "phase": "execution"
+      }
+    },
+    {
+      "filename": "recovery-normal-call.png",
+      "ms": 6744,
+      "beat": "call",
+      "phase": "execution",
+      "after": {
+        "beat": "call",
+        "phase": "execution"
+      }
+    },
+    {
+      "filename": "recovery-waiting.png",
+      "ms": 8596,
+      "beat": null,
+      "phase": "waiting",
+      "after": {
+        "beat": null,
+        "phase": "waiting"
+      }
+    },
+    {
+      "filename": "recovery-last-lift.png",
+      "ms": 14762,
+      "beat": "lift",
+      "phase": "execution",
+      "after": {
+        "beat": "lift",
+        "phase": "execution"
+      }
+    },
+    {
+      "filename": "recovery-last-plate.png",
+      "ms": 15559,
+      "beat": "plate",
+      "phase": "execution",
+      "after": {
+        "beat": "plate",
+        "phase": "execution"
+      }
+    },
+    {
+      "filename": "recovery-last-call.png",
+      "ms": 16170,
+      "beat": "call",
+      "phase": "execution",
+      "after": {
+        "beat": "call",
+        "phase": "execution"
+      }
+    }
+  ],
+  "errors": [],
+  "commands": [
+    {
+      "method": "view"
+    },
+    {
+      "method": "start",
+      "id": "alpha:00000000-0000-4000-8000-000000000001",
+      "input": {}
+    },
+    {
+      "method": "submitCatcherIntent",
+      "id": "alpha:00000000-0000-4000-8000-000000000003",
+      "input": {
+        "requestId": "pitch:00000000-0000-4000-8000-000000000002",
+        "viewToken": "07436c9c14a72db577eb020a50cf9ad456e535c884467e26726a3132ef52ed17",
+        "catcherIntent": "expand",
+        "requestedPitchType": "slider",
+        "requestedTargetZone": "low-away"
+      }
+    },
+    {
+      "method": "commandStatus"
+    },
+    {
+      "method": "commandStatus"
+    },
+    {
+      "method": "submitCatcherIntent",
+      "id": "alpha:00000000-0000-4000-8000-000000000005",
+      "input": {
+        "requestId": "pitch:00000000-0000-4000-8000-000000000004",
+        "viewToken": "1923a53d653b295503db1944b72e79c1a475ae42d330b7651550479d143df140",
+        "catcherIntent": "challenge",
+        "requestedPitchType": "fastball",
+        "requestedTargetZone": "high-inside"
+      }
+    },
+    {
+      "method": "commandStatus"
+    },
+    {
+      "method": "commandStatus"
+    },
+    {
+      "method": "submitCatcherIntent",
+      "id": "alpha:00000000-0000-4000-8000-000000000005",
+      "input": {
+        "requestId": "pitch:00000000-0000-4000-8000-000000000004",
+        "viewToken": "1923a53d653b295503db1944b72e79c1a475ae42d330b7651550479d143df140",
+        "catcherIntent": "challenge",
+        "requestedPitchType": "fastball",
+        "requestedTargetZone": "high-inside"
+      }
+    },
+    {
+      "method": "save",
+      "id": "alpha:00000000-0000-4000-8000-000000000006",
+      "input": {}
+    },
+    {
+      "method": "load",
+      "id": "alpha:00000000-0000-4000-8000-000000000007",
+      "input": {}
+    },
+    {
+      "method": "newMatch",
+      "id": "alpha:00000000-0000-4000-8000-000000000008",
+      "input": {
+        "seed": 2
+      }
+    }
+  ],
+  "chrome": "159.0.8154.59",
+  "zoneGeometry": [
+    {
+      "batterRight": 480.02764892578125,
+      "zoneLeft": 598.4012451171875,
+      "clears": true
+    },
+    {
+      "batterRight": 795.2402954101562,
+      "zoneLeft": 878.5726318359375,
+      "clears": true
+    }
+  ],
+  "postCommitDrop": {
+    "before": {
+      "event": 0,
+      "events": [
+        "s3-test-S41-DETAILED-P:match:1|detailed|0"
+      ],
+      "count": {
+        "balls": 0,
+        "strikes": 0
+      },
+      "outs": 0,
+      "runners": [
+        false,
+        false,
+        false
+      ],
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "record": "0f87aee560c2013b8249c21958516735aafa33779b5b7e0760ef4e6c86aba530",
+      "receipts": {}
+    },
+    "after": {
+      "event": 1,
+      "events": [
+        "s3-test-S41-DETAILED-P:match:1|detailed|0",
+        "s3-test-S41-DETAILED-P:match:1|detailed|1"
+      ],
+      "count": {
+        "balls": 0,
+        "strikes": 1
+      },
+      "outs": 0,
+      "runners": [
+        false,
+        false,
+        false
+      ],
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "record": "934571abbc72df4fc5ed80779f024638a1ff86aa9b9c7375b9a5ed2ca1396ffa",
+      "receipts": {
+        "browser:pitch:00000000-0000-4000-8000-000000000002": "284bcccfb7f0fd39191eb3b69f75d6c537ab0312201b8b55cdc9af83528001d7"
+      }
+    },
+    "mutationRequests": 1
+  },
+  "beforeOwnerDrop": {
+    "retriedIdentical": true,
+    "after": {
+      "event": 3,
+      "events": [
+        "s3-test-S41-DETAILED-P:match:1|detailed|0",
+        "s3-test-S41-DETAILED-P:match:1|detailed|1",
+        "s3-test-S41-DETAILED-P:match:1|detailed|2",
+        "s3-test-S41-DETAILED-P:match:1|detailed|3"
+      ],
+      "count": {
+        "balls": 0,
+        "strikes": 1
+      },
+      "outs": 0,
+      "runners": [
+        true,
+        false,
+        false
+      ],
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "record": "4dcb792a5dba589c1aaf479e51c90d698b4ffbed924c765fb012bf15be051366",
+      "receipts": {
+        "browser:pitch:00000000-0000-4000-8000-000000000002": "284bcccfb7f0fd39191eb3b69f75d6c537ab0312201b8b55cdc9af83528001d7",
+        "browser:pitch:00000000-0000-4000-8000-000000000004": "73142c2bb6262dfa865f521541c9f9b0b31a1c45031d53899a505425c86eb76e"
+      }
+    }
+  },
+  "nativeSaveExact": true,
+  "status": "PASS"
+}

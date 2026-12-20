@@ -28,7 +28,8 @@ async function main(){
  const json=await host.exportJSON();assert.equal(json,slot.record.json);
  const state=host.inspect(),match=state.continuedMatch;
  assert.equal(match.gameRecord.professionalEvents.filter(e=>e.type==='gameEnd').length,1);
- const evidence=path.resolve('docs/game-design/behind-home-plate/integrated-match-alpha-v0-1/evidence');
+ const evidence=path.resolve(process.argv[3]||'docs/game-design/behind-home-plate/integrated-match-alpha-v0-1/evidence');
+ await fs.mkdir(evidence,{recursive:true});
  await fs.writeFile(path.join(evidence,'ui-final-save.json.gz'),z.gzipSync(Buffer.from(JSON.stringify(alpha)),{level:9}));
  const report={status:'PASS',input:'Actual browser Alpha Save, original command IDs unchanged',initialization:'Unmodified fixture.initialize(seed), no checkpoint/state/outcome injection',formalCommands:count,everyFormalRequestAndReceiptExact:true,finalNativeSaveBytesExact:true,finalSaveSha256:sha(json),recordSha256:sha(match.gameRecord),scores:match.scores,completed:match.completed,uniqueGameEnd:true,simulationCursor:match.simulationCursor,animation:'UI used 1x/8x/reduced/skip/pause/Save-Load; bare original Owner replay used the identical formal commands without presentation',saveArtifact:'ui-final-save.json.gz'};
  await fs.writeFile(path.join(evidence,'ui-command-replay.json'),JSON.stringify(report,null,2));console.log('PASS_ACTUAL_BROWSER_NATIVE_REPLAY_EXACT');

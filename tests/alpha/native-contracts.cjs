@@ -2,11 +2,12 @@
 // Reuses the original 0.5-A regression cases and expected contracts. New Alpha
 // code does not redefine terminal results or simulate baseball for these tests.
 const assert=require('node:assert/strict'),fs=require('node:fs/promises'),path=require('node:path');
-const product=path.resolve(__dirname,'../../integration/catcher-fast-match-v0-5a-2026-12-04/candidate');
+const product=require('../../alpha/candidate.cjs');
 const fixture=require(product+'/fixture/prepare-bip.cjs'),{projectObservation}=require(product+'/bip-observation.cjs');
 const {sha,roster}=require('../../alpha/session.cjs');
-const evidence=path.resolve(__dirname,'../../docs/game-design/behind-home-plate/integrated-match-alpha-v0-1/evidence');
+const evidence=path.resolve(process.argv[2]||path.resolve(__dirname,'../../docs/game-design/behind-home-plate/integrated-match-alpha-v0-2/evidence'));
 async function main(){
+  await fs.mkdir(evidence,{recursive:true});
   const cases=[];
   for(const [name,seed,intent,count,result]of [['strikeout',1,'expand',5,'strikeout'],['walk',3,'expand',6,'walk'],['cf-flyout',7,'challenge',3,'out'],['ss-groundout',2,'challenge',1,'out']]){
     const h=await fixture.initialize({seed});

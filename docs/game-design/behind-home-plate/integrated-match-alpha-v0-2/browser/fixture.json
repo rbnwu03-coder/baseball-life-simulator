@@ -1,0 +1,56 @@
+{
+  "mode": "fixture",
+  "node": "v24.19.0",
+  "seed": 2,
+  "timings": [],
+  "screens": [
+    {
+      "filename": "fixture-simulated-two-strikes.png",
+      "ms": 941,
+      "beat": null,
+      "phase": "stopped",
+      "after": {
+        "beat": null,
+        "phase": "stopped"
+      }
+    },
+    {
+      "filename": "fixture-simulated-two-strikes-1080.png",
+      "ms": 1057,
+      "beat": null,
+      "phase": "stopped",
+      "after": {
+        "beat": null,
+        "phase": "stopped"
+      }
+    }
+  ],
+  "errors": [],
+  "commands": [
+    {
+      "method": "view"
+    },
+    {
+      "method": "start",
+      "id": "alpha:00000000-0000-4000-8000-000000000001",
+      "input": {}
+    },
+    {
+      "method": "submitCatcherIntent",
+      "id": "alpha:00000000-0000-4000-8000-000000000003",
+      "input": {
+        "requestId": "pitch:00000000-0000-4000-8000-000000000002",
+        "viewToken": "07436c9c14a72db577eb020a50cf9ad456e535c884467e26726a3132ef52ed17",
+        "catcherIntent": "challenge",
+        "requestedPitchType": "fastball",
+        "requestedTargetZone": "middle-middle"
+      }
+    },
+    {
+      "method": "commandStatus"
+    }
+  ],
+  "chrome": "159.0.8154.59",
+  "classification": "UI fixture only",
+  "status": "PASS"
+}

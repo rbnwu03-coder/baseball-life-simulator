@@ -31,3 +31,5 @@
 - [原始工作樹與保護清單](import-evidence/protection-before.json)／[導入後保護結果](import-evidence/protection-after.json)／[文檔驗證](import-evidence/verification.json)／[實際新增文檔 diff](import-evidence/documentation.patch)。
 
 本輪只檢查文檔、連結、pin 中繼資料、差異與保護清單。沒有執行既有驗證腳本、遊戲、Runtime session 或比賽；沒有修改 Runtime、Native owner、UI、Save、GameRecord、World、測試或正式遊戲數值。未 git add、commit、push、merge、checkout、stash、reset、建立或清理工作樹，也未改 Git refs。導入結束即停止。
+
+2026-12-20　[第二階段試玩與集中驗收](match-career-expansion-v1-0/README.md)

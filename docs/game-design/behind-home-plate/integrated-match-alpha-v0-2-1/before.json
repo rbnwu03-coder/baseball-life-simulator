@@ -1,0 +1,1086 @@
+{
+  "seed": 2,
+  "mode": "before",
+  "chrome": "159.0.8154.59",
+  "rows": [
+    {
+      "start": 770.8000000007451,
+      "speed": "1",
+      "reduced": false,
+      "beats": [
+        {
+          "name": "waiting",
+          "ms": 55,
+          "count": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "name": "accept",
+          "ms": 1729,
+          "count": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "name": "lift",
+          "ms": 1940,
+          "count": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "name": "stride",
+          "ms": 2206,
+          "count": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "name": "accelerate",
+          "ms": 2387,
+          "count": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "name": "release",
+          "ms": 2485,
+          "count": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "name": "take",
+          "ms": 2582,
+          "count": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "name": "plate",
+          "ms": 2743,
+          "count": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "name": "follow",
+          "ms": 2929,
+          "count": [
+            "0",
+            "0"
+          ]
+        },
+        {
+          "name": "call",
+          "ms": 3131,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "reset",
+          "ms": 3672,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "execution",
+          "ms": 3832,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "decision",
+          "ms": 3834,
+          "count": [
+            "0",
+            "1"
+          ]
+        }
+      ],
+      "send": 825.6000000014901,
+      "rpc": 1673,
+      "reply": 1728,
+      "pitch": {
+        "targetCalling": {
+          "version": "professional-target-causality/0.1",
+          "requested": {
+            "targetZone": "low-away",
+            "target": {
+              "horizontal": "away",
+              "vertical": "low",
+              "frame": "batterRelative"
+            },
+            "stance": "R",
+            "commandId": "browser:pitch:00000000-0000-4000-8000-000000000002",
+            "pitchWindowId": "s3-test-S41-DETAILED-P:match:1|detailed-pa-1|seed-2|s3-test-S41-DETAILED-P:runtime-actor-reservation:12|1|上|pitch-1"
+          },
+          "accepted": {
+            "targetIntent": {
+              "version": "pitch-target-intent-v1",
+              "horizontal": "away",
+              "vertical": "low",
+              "zoneIntent": "edge",
+              "frame": "batterRelative",
+              "source": "tacticalTarget"
+            },
+            "acceptedPitchClass": "edgeStrike",
+            "policyVersion": "test-only-categorical-target-acceptance/0.1",
+            "contractDigest": "ff04bd156ad4077353d935cb006a7c2eadfb18dec17ce4058f9df340182a5ef5"
+          },
+          "executed": {
+            "location": "middle-low-edge",
+            "referenceFrame": "fixedRHBReference",
+            "locationClass": "edgeStrike"
+          },
+          "outcome": {
+            "action": "take",
+            "pitchResult": "calledStrike",
+            "countBefore": {
+              "balls": 0,
+              "strikes": 0
+            },
+            "countAfter": {
+              "balls": 0,
+              "strikes": 1
+            }
+          }
+        },
+        "pitchNumber": 1,
+        "eventId": "s3-test-S41-DETAILED-P:match:1|detailed|1",
+        "eventSequence": 1,
+        "matchId": "s3-test-S41-DETAILED-P:match:1",
+        "paId": "s3-test-S41-DETAILED-P:match:1|detailed-pa-1|seed-2|s3-test-S41-DETAILED-P:runtime-actor-reservation:12|1|上",
+        "pitchWindowId": "s3-test-S41-DETAILED-P:match:1|detailed-pa-1|seed-2|s3-test-S41-DETAILED-P:runtime-actor-reservation:12|1|上|pitch-1",
+        "participants": {
+          "pitcher": {
+            "actorId": "s3-test-S41-DETAILED-P:runtime-actor-reservation:2",
+            "personId": "s3-test-S41-DETAILED-P:person:2",
+            "name": "江越"
+          },
+          "catcher": {
+            "actorId": "s3-test-S41-DETAILED-P:runtime-actor-reservation:1",
+            "personId": "s3-test-S41-DETAILED-P:person:1",
+            "name": "林衡"
+          },
+          "batter": {
+            "actorId": "s3-test-S41-DETAILED-P:runtime-actor-reservation:12",
+            "personId": "s3-test-S41-DETAILED-P:person:13",
+            "name": "TEST away P"
+          }
+        },
+        "countBefore": {
+          "balls": 0,
+          "strikes": 0
+        },
+        "countAfter": {
+          "balls": 0,
+          "strikes": 1
+        },
+        "actualPitch": {
+          "pitchType": "slider",
+          "velocity": 83.5,
+          "location": "middle-low-edge",
+          "pitchClass": "edgeStrike"
+        },
+        "typeCalling": {
+          "requestedPitchType": "slider",
+          "acceptedPitchType": "slider",
+          "executedPitchType": "slider",
+          "acceptancePolicyVersion": "test-only-approved-repertoire-acceptance/0.1",
+          "repertoireSourceId": "repertoire:1cadec98fb9b8937eb212fdd4b541b0a0216b165d06535db1aba2291e9d3d580",
+          "repertoireRevision": 1
+        },
+        "batterAction": "take",
+        "pitchResult": "calledStrike",
+        "source": {
+          "kind": "NATIVE_COMMITTED_EVENT",
+          "eventId": "s3-test-S41-DETAILED-P:match:1|detailed|1",
+          "sequence": 1,
+          "record": "GameRecord.professionalEvents"
+        },
+        "visibility": {
+          "audience": "DEFENSIVE_CATCHER",
+          "availableAfterSequence": 1
+        }
+      },
+      "record": "934571abbc72df4fc5ed80779f024638a1ff86aa9b9c7375b9a5ed2ca1396ffa",
+      "control": 3834,
+      "retained": "上一球 · TEST away P　要求 滑球・低外角　實投 滑球・低中央分類　打者 放過　判決 見逃好球",
+      "presentation": 2106,
+      "hold": 541
+    },
+    {
+      "start": 4972.900000002235,
+      "speed": "1",
+      "reduced": false,
+      "beats": [
+        {
+          "name": "waiting",
+          "ms": 1,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "accept",
+          "ms": 2711,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "lift",
+          "ms": 2922,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "stride",
+          "ms": 3186,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "accelerate",
+          "ms": 3368,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "release",
+          "ms": 3464,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "swing",
+          "ms": 3561,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "plate",
+          "ms": 3722,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "follow",
+          "ms": 3904,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "single",
+          "ms": 4105,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "call",
+          "ms": 4339,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "reset",
+          "ms": 5051,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "execution",
+          "ms": 5207,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "observation",
+          "ms": 5208,
+          "count": [
+            "0",
+            "1"
+          ]
+        }
+      ],
+      "send": 4973.400000002235,
+      "rpc": 2709,
+      "reply": 2710,
+      "pitch": {
+        "targetCalling": {
+          "version": "professional-target-causality/0.1",
+          "requested": {
+            "targetZone": "low-away",
+            "target": {
+              "horizontal": "away",
+              "vertical": "low",
+              "frame": "batterRelative"
+            },
+            "stance": "R",
+            "commandId": "browser:pitch:00000000-0000-4000-8000-000000000004",
+            "pitchWindowId": "s3-test-S41-DETAILED-P:match:1|detailed-pa-1|seed-2|s3-test-S41-DETAILED-P:runtime-actor-reservation:12|1|上|pitch-2"
+          },
+          "accepted": {
+            "targetIntent": {
+              "version": "pitch-target-intent-v1",
+              "horizontal": "away",
+              "vertical": "low",
+              "zoneIntent": "chase",
+              "frame": "batterRelative",
+              "source": "tacticalTarget"
+            },
+            "acceptedPitchClass": "chasePitch",
+            "policyVersion": "test-only-categorical-target-acceptance/0.1",
+            "contractDigest": "ff04bd156ad4077353d935cb006a7c2eadfb18dec17ce4058f9df340182a5ef5"
+          },
+          "executed": {
+            "location": "outer-middle-chase",
+            "referenceFrame": "fixedRHBReference",
+            "locationClass": "chasePitch"
+          },
+          "outcome": {
+            "action": "swing",
+            "pitchResult": "ballInPlay",
+            "countBefore": {
+              "balls": 0,
+              "strikes": 1
+            },
+            "countAfter": {
+              "balls": 0,
+              "strikes": 1
+            }
+          }
+        },
+        "pitchNumber": 2,
+        "eventId": "s3-test-S41-DETAILED-P:match:1|detailed|2",
+        "eventSequence": 2,
+        "matchId": "s3-test-S41-DETAILED-P:match:1",
+        "paId": "s3-test-S41-DETAILED-P:match:1|detailed-pa-1|seed-2|s3-test-S41-DETAILED-P:runtime-actor-reservation:12|1|上",
+        "pitchWindowId": "s3-test-S41-DETAILED-P:match:1|detailed-pa-1|seed-2|s3-test-S41-DETAILED-P:runtime-actor-reservation:12|1|上|pitch-2",
+        "participants": {
+          "pitcher": {
+            "actorId": "s3-test-S41-DETAILED-P:runtime-actor-reservation:2",
+            "personId": "s3-test-S41-DETAILED-P:person:2",
+            "name": "江越"
+          },
+          "catcher": {
+            "actorId": "s3-test-S41-DETAILED-P:runtime-actor-reservation:1",
+            "personId": "s3-test-S41-DETAILED-P:person:1",
+            "name": "林衡"
+          },
+          "batter": {
+            "actorId": "s3-test-S41-DETAILED-P:runtime-actor-reservation:12",
+            "personId": "s3-test-S41-DETAILED-P:person:13",
+            "name": "TEST away P"
+          }
+        },
+        "countBefore": {
+          "balls": 0,
+          "strikes": 1
+        },
+        "countAfter": {
+          "balls": 0,
+          "strikes": 1
+        },
+        "actualPitch": {
+          "pitchType": "slider",
+          "velocity": 83.4,
+          "location": "outer-middle-chase",
+          "pitchClass": "chasePitch"
+        },
+        "typeCalling": {
+          "requestedPitchType": "slider",
+          "acceptedPitchType": "slider",
+          "executedPitchType": "slider",
+          "acceptancePolicyVersion": "test-only-approved-repertoire-acceptance/0.1",
+          "repertoireSourceId": "repertoire:1cadec98fb9b8937eb212fdd4b541b0a0216b165d06535db1aba2291e9d3d580",
+          "repertoireRevision": 1
+        },
+        "batterAction": "swing",
+        "pitchResult": "ballInPlay",
+        "source": {
+          "kind": "NATIVE_COMMITTED_EVENT",
+          "eventId": "s3-test-S41-DETAILED-P:match:1|detailed|2",
+          "sequence": 2,
+          "record": "GameRecord.professionalEvents"
+        },
+        "visibility": {
+          "audience": "DEFENSIVE_CATCHER",
+          "availableAfterSequence": 2
+        }
+      },
+      "record": "0c44558ba339e49967ab671550958279df3cb5f2a4c9b5a8d3d4beec599814d0",
+      "control": 5211,
+      "retained": "1局上 · TEST away P · 一壘安打",
+      "presentation": 2501,
+      "hold": 712
+    },
+    {
+      "start": 10516,
+      "speed": "1",
+      "reduced": false,
+      "beats": [
+        {
+          "name": "accept",
+          "ms": 2,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "lift",
+          "ms": 213,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "stride",
+          "ms": 476,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "accelerate",
+          "ms": 657,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "release",
+          "ms": 755,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "swing",
+          "ms": 852,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "plate",
+          "ms": 1008,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "follow",
+          "ms": 1192,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "single",
+          "ms": 1394,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "call",
+          "ms": 1630,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "reset",
+          "ms": 2345,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "execution",
+          "ms": 2505,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "observation",
+          "ms": 2506,
+          "count": [
+            "0",
+            "1"
+          ]
+        }
+      ],
+      "control": 2506,
+      "retained": "1局上 · TEST away P · 一壘安打",
+      "presentation": 2506,
+      "hold": 715
+    },
+    {
+      "start": 13356,
+      "speed": "3",
+      "reduced": false,
+      "beats": [
+        {
+          "name": "accept",
+          "ms": 1,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "lift",
+          "ms": 72,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "stride",
+          "ms": 159,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "accelerate",
+          "ms": 221,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "release",
+          "ms": 253,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "swing",
+          "ms": 284,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "plate",
+          "ms": 339,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "follow",
+          "ms": 400,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "single",
+          "ms": 471,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "call",
+          "ms": 548,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "reset",
+          "ms": 785,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "execution",
+          "ms": 839,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "observation",
+          "ms": 840,
+          "count": [
+            "0",
+            "1"
+          ]
+        }
+      ],
+      "control": 841,
+      "retained": "1局上 · TEST away P · 一壘安打",
+      "presentation": 841,
+      "hold": 237
+    },
+    {
+      "start": 14522.800000000745,
+      "speed": "8",
+      "reduced": false,
+      "beats": [
+        {
+          "name": "accept",
+          "ms": 1,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "lift",
+          "ms": 28,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "stride",
+          "ms": 61,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "accelerate",
+          "ms": 85,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "release",
+          "ms": 96,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "swing",
+          "ms": 108,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "plate",
+          "ms": 127,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "follow",
+          "ms": 150,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "single",
+          "ms": 177,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "call",
+          "ms": 206,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "reset",
+          "ms": 295,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "execution",
+          "ms": 315,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "observation",
+          "ms": 315,
+          "count": [
+            "0",
+            "1"
+          ]
+        }
+      ],
+      "control": 316,
+      "retained": "1局上 · TEST away P · 一壘安打",
+      "presentation": 316,
+      "hold": 89
+    },
+    {
+      "start": 15161.900000002235,
+      "speed": "1",
+      "reduced": false,
+      "beats": [
+        {
+          "name": "accept",
+          "ms": 1,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "lift",
+          "ms": 218,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "call",
+          "ms": 329,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "execution",
+          "ms": 330,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "observation",
+          "ms": 331,
+          "count": [
+            "0",
+            "1"
+          ]
+        }
+      ],
+      "control": 332,
+      "retained": "1局上 · TEST away P · 一壘安打",
+      "presentation": 332,
+      "hold": 1
+    },
+    {
+      "start": 15823.10000000149,
+      "speed": "1",
+      "reduced": false,
+      "beats": [
+        {
+          "name": "accept",
+          "ms": 1,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "lift",
+          "ms": 213,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "stride",
+          "ms": 476,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "accelerate",
+          "ms": 657,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "release",
+          "ms": 755,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "swing",
+          "ms": 852,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "plate",
+          "ms": 1008,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "follow",
+          "ms": 1192,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "single",
+          "ms": 1392,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "call",
+          "ms": 1630,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "reset",
+          "ms": 2345,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "execution",
+          "ms": 2504,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "observation",
+          "ms": 2505,
+          "count": [
+            "0",
+            "1"
+          ]
+        }
+      ],
+      "control": 2506,
+      "retained": "1局上 · TEST away P · 一壘安打",
+      "presentation": 2506,
+      "hold": 715
+    },
+    {
+      "start": 18670.60000000149,
+      "speed": "1",
+      "reduced": true,
+      "beats": [
+        {
+          "name": "accept",
+          "ms": 1,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "lift",
+          "ms": 2,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "stride",
+          "ms": 3,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "accelerate",
+          "ms": 3,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "release",
+          "ms": 3,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "swing",
+          "ms": 4,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "plate",
+          "ms": 4,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "follow",
+          "ms": 5,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "single",
+          "ms": 5,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "call",
+          "ms": 6,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "reset",
+          "ms": 6,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "execution",
+          "ms": 7,
+          "count": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "name": "observation",
+          "ms": 7,
+          "count": [
+            "0",
+            "1"
+          ]
+        }
+      ],
+      "control": 8,
+      "retained": "1局上 · TEST away P · 一壘安打",
+      "presentation": 8,
+      "hold": 0
+    }
+  ],
+  "errors": []
+}

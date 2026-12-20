@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="session-token" content="__SESSION_TOKEN__"><title>在本壘板的後方 · 後三局</title><link rel="stylesheet" href="/series.css"><script type="module" src="/series.mjs"></script></head>
+<body><main>
+<header><div><span class="eyebrow">BEHIND HOME PLATE</span><h1>在本壘板的後方</h1></div><nav><button id="archive">職涯紀錄</button><button id="save">建立存檔點</button><button id="load">讀取存檔點</button><a href="/classic">舊版試玩</a></nav></header>
+<section class="score-strip" aria-label="即時記分板"><div><small id="game-number"></small><strong id="inning">準備中</strong></div><div class="clubs"><span>山城隼</span><b id="score">―</b><span>海嶼潮汐</span></div><div><small>壞球 ／ 好球 ／ 出局</small><strong id="counts">―</strong></div><div><small>壘上跑者</small><strong id="runners">―</strong></div></section>
+<section id="pre" class="panel"><span class="eyebrow">賽前簡報</span><h2>從第七局接手</h2><p>你是海嶼潮汐捕手林衡，搭配先發江越。前六局已由打席模擬結算。這場試賽打滿九局仍同分即和局，主隊領先可提前結束。</p><p class="muted">虛構測試名單 · 山城隼從二十人抽九人出賽</p><div id="pregame-info"></div><div id="lineup"></div><button class="primary" id="start">進入第七局</button></section>
+<section id="live" hidden><div class="field-layout"><div class="stadium">
+<div class="field-heading"><span id="battery"></span><span id="opponent"></span></div>
+<div id="offense-board" hidden></div>
+<svg id="field" viewBox="0 0 900 390" role="img" aria-label="從捕手後方看投手、打者、捕手與示意球路">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#142b38"/><stop offset="1" stop-color="#365a60"/></linearGradient><linearGradient id="grass" x2="0" y2="1"><stop stop-color="#336858"/><stop offset="1" stop-color="#173c3c"/></linearGradient></defs>
+<rect x="-900" width="2700" height="390" fill="url(#sky)"/><path d="M-900 50Q450 92 1800 50V390H-900Z" fill="#25404a"/><path d="M-900 73Q450 110 1800 73v11Q450 124-900 84Z" fill="#698780"/><path d="M-900 85Q450 122 1800 85V390H-900Z" fill="url(#grass)"/>
+<path d="M450 131Q522 134 567 173L450 322 333 173Q379 136 450 131Z" fill="#a0835e"/><path d="M450 141L547 175 450 283 353 175Z" fill="#477463"/><ellipse cx="450" cy="175" rx="28" ry="6" fill="#b99e70"/><path d="M310 390L450 312 590 390" fill="#9a795d"/><path d="M270 95L450 317 630 95" fill="none" stroke="#d4ccb0" stroke-width="2"/><g fill="#eee7c8"><path d="m333 172 8-3 6 3-8 4ZM553 172l7-3 7 4-7 3ZM444 140l6-2 6 2-6 2Z"/><path d="M432 308h36v12l-18 12-18-12z"/></g>
+<g id="strike-box" fill="none" stroke="#f0ebbf" opacity=".3"><path d="M413 206l7 -6h74v87l-7 6m0-87 7-6m-81 93 7-6h74" opacity=".55"/><rect x="413" y="206" width="74" height="87"/><path d="M438 206v87m24-87v87m-49-58h74m-74 29h74"/></g>
+<rect id="aim-box" width="23" height="27" fill="#f3ec8b" fill-opacity=".14" stroke="#e4ed8c" stroke-dasharray="3 2"/>
+<use id="actor-pitcher" href="/stage.svg#pitcher"/><use id="actor-batter" href="/stage.svg#batter"/><use id="actor-catcher" href="/stage.svg#catcher"/><circle id="ball" r="5" fill="#fff5cb" stroke="#744e30" stroke-width="1" visibility="hidden"/>
+</svg><div class="scene-footer"><span id="beat">準備配球</span><small>球路為位置分類示意</small><button id="field-wrist">翻開護腕</button><button id="skip" hidden>略過演出</button><button id="replay" hidden>重看上一球</button></div></div>
+<aside><span class="eyebrow">捕手護腕</span><h2 id="read-title">本場對手</h2><p id="six"></p><p id="latest-pa"></p><p id="prior"></p><p id="hypothesis"></p><button id="dugout">休息區會談紀錄</button><button id="wrist">查看打席與逐球紀錄</button></aside></div>
+<section class="call-panel"><fieldset id="call-fields"><legend>給江越的暗號</legend><div class="controls"><label>球種<select id="type"><option value="fastball">速球</option><option value="slider">滑球</option></select></label><label>意圖<select id="intent"><option value="challenge">正面挑戰</option><option value="expand">拉開邊界</option></select></label><div class="zones" id="zones" role="group" aria-label="捕手視角九宮格"></div><button class="primary" id="pitch">送出配球</button></div></fieldset>
+<div class="play-controls"><button id="auto">自動守備</button><button id="auto-pa">自動完成此打席</button><label><input type="checkbox" id="reduce">減少動畫</label><label><input type="checkbox" id="sound">音效</label><label><input type="checkbox" id="voice">繁中判決語音</label></div></section>
+<p class="receipt" id="receipt" aria-live="polite"></p><p class="muted" id="last-pa"></p></section>
+<section id="post" class="panel" hidden><span class="eyebrow">賽後</span><h2 id="final-title"></h2><div id="box"></div><div id="decision"><h3>離開球場前，留一段時間給誰？</h3><p id="source"></p><div class="choices"><button id="film"><b>和杜教練看影片</b><span>下場護腕可翻閱這九位打者的逐球反應。</span></button><button id="meeting"><b>和江越核對暗號</b><span>下場配球時可比較兩種球路的要求與實投符合次數。</span></button></div></div><p id="aftermath"></p><button id="next" class="primary" hidden>前往下一場</button></section>
+<p id="notice" role="status" aria-live="polite">正在讀取職涯…</p>
+<dialog id="drawer"><button id="close" autofocus>關閉</button><h2 id="drawer-title"></h2><div id="drawer-content"></div></dialog>
+</main></body></html>
