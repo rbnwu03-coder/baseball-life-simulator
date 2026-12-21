@@ -28,12 +28,26 @@ const defenseSide = m => m.half === '上' ? 'home' : 'away';
 const batter = m => m.rosters[side(m)].lineup[m.order[side(m)]];
 const fielders = m => m.rosters[defenseSide(m)].lineup;
 const pitcher = m => fielders(m).find(p => p.position === 'P');
-const stance = (b,p) => b.handedness.bats === 'S' ? (p.handedness.throws === 'R' ? 'L' : 'R') : b.handedness.bats;
+const stance = (b,p) => b.handedness.bats === 'S'
+  ? ((p.handedness?.throws || p.throws || 'R') === 'R' ? 'L' : 'R')
+  : b.handedness.bats;
 const paId = m => m.id+'|pa-'+m.paCount+'|'+batter(m).id+'|'+pitcher(m).id;
+function repertoireForPitcher(p) {
+  if(Array.isArray(p?.repertoire) && p.repertoire.length) return Object.freeze([...new Set(p.repertoire)].filter(v=>types.includes(v)));
+  if(p?.id==='pitcher') return types;
+  return Object.freeze([]);
+}
 
 function append(m, event) {
   const sequence = m.simulationLog.length;
   const row = {...event, sequence, inning:m.inning, half:m.half, eventId:[m.id,m.inning,m.half,sequence].join('|')};
+  if (row.type === 'run') {
+    const chargedPitcher = pitcher(m);
+    if (!chargedPitcher || (row.pitcherId && row.pitcherId !== chargedPitcher.id)) {
+      throw Error('SERIES_RUN_PITCHER_CONTEXT_MISMATCH');
+    }
+    row.pitcherId = chargedPitcher.id;
+  }
   m.simulationLog.push(row);
   const applied = Record.recordEvent(m.gameRecord, row, {rosters:m.rosters});
   if (applied.status !== 'applied') throw Error('SERIES_EVENT_NOT_APPLIED');
@@ -48,13 +62,16 @@ vm.recordHighSchoolMatchSimulationEvent = append;
 vm.ProfessionalNativeBridge = {...vm.ProfessionalNativeBridge,
   syncRunner(m) { m.protagonistRunnerLocation = m.runners.indexOf('catcher'); }};
 
-function createMatch(id, seed, rosters) {
+function createMatch(id, seed, rosters, identity={}) {
+  const starter=rosters[identity.homeTeamId==='tides'?'home':identity.awayTeamId==='tides'?'away':Object.keys(rosters).find(s=>rosters[s].lineup.some(p=>p.teamId==='tides'))]?.lineup.find(p=>p.position==='P');
   return {id, simulationSeed:seed, simulationCursor:0, matchContext:{matchOrigin:'professionalSeason'},
     ruleSetId:'bhp-regulation-nine', rules:Rules.DEFINITION, regulationInnings:9, rosters,
     inning:1,half:'上',outs:0,runners:[null,null,null],scores:{home:0,away:0},lineScore:{home:[],away:[]},
     order:{home:0,away:0},paCount:0,pa:null, sequenceHistory:[], lastPitch:null,simulationLog:[],
-    gameRecord:Record.createGameRecord({gameId:id,homeTeamId:'tides',awayTeamId:'hawks',inningsScheduled:9,rosters}),
-    exhibition:{regulationTie:'draw',repertoire},completed:false};
+    gameRecord:Record.createGameRecord({gameId:id,homeTeamId:identity.homeTeamId||'tides',awayTeamId:identity.awayTeamId||'hawks',inningsScheduled:9,rosters}),
+    exhibition:{regulationTie:'draw',repertoire:repertoireForPitcher(pitcher({rosters,inning:1,half:'上',outs:0,runners:[null,null,null],scores:{home:0,away:0},lineScore:{home:[],away:[]},order:{home:0,away:0},paCount:0,pa:null,sequenceHistory:[],lastPitch:null,simulationLog:[],gameRecord:null,exhibition:{}}))},
+    completed:false,playerTeamId:identity.playerTeamId||'tides',scheduleContext:identity.scheduleContext||null,
+    pitchingParticipants:starter?[{id:starter.id,name:starter.name,teamId:starter.teamId,role:starter.role||'starter',appearance:'starter'}]:[]};
 }
 function compressed(m) {
   const b=batter(m), p=pitcher(m), identity=paId(m);
@@ -103,15 +120,19 @@ function settle(m, result, detail) {
 }
 function autoCall(m) {
   const pa=m.pa, label=paId(m)+'|'+(pa?.pitchNumber||0);
-  return {type:types[Math.floor(sample(label,'auto-type')*types.length)],
+  const allowed=repertoireForPitcher(pitcher(m));
+  return {type:allowed[Math.floor(sample(label,'auto-type')*allowed.length)],
     zone:zones[Math.floor(sample(label,'auto-zone')*zones.length)],
     intent:sample(label,'auto-intent')<((pa?.balls||0)===3?.23:pa?.strikes===2?.78:.44)?'expand':'challenge'};
 }
 function pitch(m, call, mode) {
-  if(m.completed || side(m)!=='away' || !types.includes(call?.type) || !zones.includes(call.zone) ||
+  const active=pitcher(m);
+  const allowed=repertoireForPitcher(active);
+  const playerOffenseSide=m.playerTeamId===m.rosters.away.lineup[0]?.teamId?'away':'home';
+  if(m.completed || side(m)===playerOffenseSide || !allowed.includes(call?.type) || !zones.includes(call.zone) ||
     !['challenge','expand'].includes(call.intent)) throw Error('SERIES_ILLEGAL_CALL');
-  const b=batter(m), p=pitcher(m), bats=stance(b,p);
-  if(p.id!==repertoire.pitcherId || p.profile!==repertoire.profile)throw Error('SERIES_PITCHER_REPERTOIRE_MISMATCH');
+  const b=batter(m), p=active, bats=stance(b,p);
+  if(!p.repertoire && p.id==='pitcher' && p.profile!==repertoire.profile)throw Error('SERIES_PITCHER_REPERTOIRE_MISMATCH');
   const context={bats,pitcherId:p.id,outs:m.outs,hasRunner:m.runners.some(Boolean),scoringPosition:m.runners.slice(1).some(Boolean),
     highLeverage:m.inning>=7 && Math.abs(m.scores.away-m.scores.home)<=2};
   let pa=m.pa || OPA.createPlateAppearanceState({paIdentity:paId(m),batterId:b.id,context,approach:'balancedAttack'});
@@ -169,4 +190,51 @@ function pitch(m, call, mode) {
   }
   return row;
 }
-module.exports={types,zones,createMatch,compressed,pitch,autoCall,batter,pitcher,stance,side,Record,Scoring};
+function substitutePitcher(m, spec) {
+  if(m.completed) throw Error('SERIES_SUBSTITUTION_AFTER_COMPLETION');
+  if(m.pa) throw Error('SERIES_SUBSTITUTION_MID_PA');
+  if(m.runners.some(Boolean)) throw Error('SERIES_RUNNER_INHERITANCE_BLOCKED');
+  if(!spec || spec.teamId!=='tides') throw Error('SERIES_ILLEGAL_PITCHER');
+  const retired=new Set((m.pitchingChanges||[]).map(change=>change.previousPitcherId));
+  if(retired.has(spec.id)) throw Error('SERIES_PITCHER_REENTRY_FORBIDDEN');
+  const defense=defenseSide(m);
+  const tidesSide=Object.keys(m.rosters).find(s=>m.rosters[s].lineup.some(p=>p.teamId==='tides'&&p.position==='P'));
+  if(defense!==tidesSide) throw Error('SERIES_PITCHER_CHANGE_NOT_DEFENSIVE_WINDOW');
+  const lineup=m.rosters[defense].lineup;
+  const current=lineup.find(p=>p.position==='P');
+  if(!current) throw Error('SERIES_PITCHER_PARTICIPANT_MISSING');
+  if(current.id===spec.id) throw Error('SERIES_PITCHER_ALREADY_ACTIVE');
+  const previousPitcherId=current.id;
+  const inherited=[...m.runners];
+  const before=frame(m);
+  const replacement={...current,
+    id:spec.id,name:spec.name,role:spec.role,throws:spec.throws,
+    handedness:{bats:current.handedness?.bats||'R',throws:spec.throws},
+    repertoire:[...spec.types],profile:spec.profile,
+    skills:{...current.skills,control:spec.id==='tides_young'?10:(spec.id==='tides_reliever'?14:12),
+      baseballIQ:spec.id==='tides_reliever'?15:13},
+    pitchingProfile:{...current.pitchingProfile,
+      control:spec.id==='tides_young'?10:(spec.id==='tides_reliever'?14:12),
+      stuff:spec.id==='tides_reliever'?16:(spec.id==='tides_young'?14:12)}};
+  m.pitchingParticipants=m.pitchingParticipants||[{...current,appearance:'starter'}];
+  m.pitchingParticipants.push({...replacement,appearance:'relief'});
+  const index=lineup.indexOf(current);
+  lineup[index]=replacement;
+  m.sequenceHistory=[];
+  m.pitchingChanges=m.pitchingChanges||[];
+  const change={type:'positionChange',inning:m.inning,half:m.half,
+    team:'tides',role:'substitute',playerId:spec.id,playerPosition:'P',
+    previousPitcherId,newPitcherId:spec.id,
+    inheritedRunners:inherited.map((id,i)=>id?{runnerId:id,base:i+1}:null).filter(Boolean),
+    responsibility:'unknown',before,after:frame(m)};
+  const row=append(m,{...change,sequence:m.simulationLog.length});
+  change.eventId=row.eventId;
+  change.sequence=row.sequence;
+  m.pitchingChanges.push(change);
+  return change;
+}
+function beforePitcherId(m,newId){
+  const old=m.simulationLog.findLast(e=>e.type==='positionChange'&&e.newPitcherId!==newId);
+  return old?.newPitcherId||m.pitchingChanges?.at(-1)?.previousPitcherId||'pitcher';
+}
+module.exports={types,zones,createMatch,compressed,pitch,autoCall,batter,pitcher,stance,side,repertoireForPitcher,substitutePitcher,Record,Scoring};

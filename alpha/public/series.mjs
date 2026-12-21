@@ -39,20 +39,29 @@ function table(parent,headers,rows){
   const body=tbl.createTBody();for(const values of rows){const tr=body.insertRow();for(const v of values)tr.insertCell().textContent=v??'—';}
   wrap.append(tbl);parent.append(wrap);
 }
-function lineScore(parent,lines,totals){
+function lineScore(parent,lines,totals,teamIds){
+  const awayTeamId=teamIds?.awayTeamId||s?.scheduleContext?.awayTeamId;
+  const homeTeamId=teamIds?.homeTeamId||s?.scheduleContext?.homeTeamId;
+  const awayName=s?.teams?.[awayTeamId]?.name||'客隊';
+  const homeName=s?.teams?.[homeTeamId]?.name||'主隊';
   table(parent,['球隊',...lines.map(l=>l.inning),'R','H'],[
-    ['山城隼',...lines.map(l=>l.awayRuns),totals.away.runs,totals.away.hits],
-    ['海嶼潮汐',...lines.map(l=>l.homeNotPlayed?'×':l.homeRuns),totals.home.runs,totals.home.hits]]);
+    [awayName,...lines.map(l=>l.awayRuns),totals.away.runs,totals.away.hits],
+    [homeName,...lines.map(l=>l.homeNotPlayed?'×':l.homeRuns),totals.home.runs,totals.home.hits]]);
 }
 function priorText(id){
   const d=s.career.dossier;if(!d)return '';
-  if(d.choice==='battery')return '江越賽後核對 · 第 '+d.number+' 場：'+d.rows.map(r=>typeText(r.type)+' '+r.onClass+'/'+r.count+' 球符合要求的球路區帶').join('；');
+  if(d.choice==='battery'){
+    const pitcher=s.career.pitcherNames?.[d.pitcherId]?.name||d.pitcherId||'投手';
+    return pitcher+'賽後核對 · 第 '+d.number+' 場：'+d.rows.map(r=>typeText(r.type)+' '+r.onClass+'/'+r.count+' 球符合要求的球路區帶').join('；');
+  }
+  if(d.choice==='backup-catcher-talk')return '葉進賽前會談 · 林衡仍為正式捕手；本次無正式換捕手或換投事件。';
   const rows=d.rows.find(r=>r.id===id)?.observations||[];
   return '杜教練影片 · 第 '+d.number+' 場：'+(rows.length?rows.length+' 球可查，最近一次'+typeText(rows.at(-1).type)+'為'+result(rows.at(-1).result)+'。':'這名打者沒有可查的逐球樣本。');
 }
 function renderLineup(){
   const ul=node('ol');ul.className='lineup-list';
-  s.lineups.away.forEach((p,i)=>{const li=node('li',(i+1)+'　'+p.name+' · '+p.position+' · '+sideText(p));
+  const opponentSide=s.scheduleContext?.awayTeamId===s.playerTeamId?'home':'away';
+  s.lineups[opponentSide].forEach((p,i)=>{const li=node('li',(i+1)+'　'+p.name+' · '+p.position+' · '+sideText(p));
     li.append(node('small',s.pa.filter(a=>a.batterId===p.id&&a.inning<=6).map(a=>a.inning+'局 '+result(a.result)).join(' ／ ')));ul.append(li);});
   $('lineup').replaceChildren(ul);
 }
@@ -68,14 +77,22 @@ function locks(){
   const inMatch=s?.stage==='match',manual=inMatch&&!s.attack&&!auto;
   $('call-fields').disabled=busy||!manual;$('auto-pa').disabled=busy||!manual;
   $('auto').disabled=!inMatch||s.attack;
-  for(const id of ['start','film','meeting','next','save','wrist','dugout','field-wrist','archive','replay'])$(id).disabled=busy;
+  $('change-pitcher').disabled=busy||!s.substitutionAllowed||!(s.eligiblePitchers||[]).length;
+  const select=$('midgame-pitcher');
+  select.disabled=busy||!s.substitutionAllowed||!(s.eligiblePitchers||[]).length;
+  select.replaceChildren(new Option(s.substitutionBlockedReason||'選擇接替投手',''));
+  for(const pitcher of s.eligiblePitchers||[])select.append(new Option(pitcher.name,pitcher.id));
+  for(const id of ['start','film','meeting','next','save','wrist','dugout','field-wrist','archive','replay','backup-catcher-action'])$(id).disabled=busy;
   $('load').disabled=busy||!s?.checkpoint;
 }
 function render(){
   const pre=s.stage==='pregame',live=s.stage==='match',post=!pre&&!live;
+  text('away-team-name',s.teams[s.scheduleContext?.awayTeamId]?.name||'客隊');
+  text('home-team-name',s.teams[s.scheduleContext?.homeTeamId]?.name||'主隊');
   $('pre').hidden=!pre;$('live').hidden=!live;$('post').hidden=!post;
   document.body.dataset.stage=s.stage;
-  text('game-number','試賽 · 第 '+s.number+' 場');
+  const scheduleName=s.series?.name||'職業試賽';
+  text('game-number',scheduleName+' · 第 '+s.number+' 場');
   text('inning',post?'終場':s.inning+' 局'+s.half);
   text('score',s.scores.away+' – '+s.scores.home);
   text('counts',s.count.balls+' ／ '+s.count.strikes+' ／ '+s.outs);
@@ -85,7 +102,8 @@ function render(){
   if(live){
     if([...$('type').options].map(o=>o.value).join()!==s.types.join())
       $('type').replaceChildren(...s.types.map(t=>new Option(typeText(t),t)));
-    text('battery',s.attack?'我方打擊 · 自動模擬':'投捕搭檔　江越 × 林衡');
+    text('battery',s.attack?'我方打擊 · 自動模擬':'投捕搭檔　'+s.pitcher.name+' × 林衡');
+    text('call-caption','給'+s.pitcher.name+'的暗號');
     text('opponent',(s.attack?'我方 ':'對手 ')+(s.order[s.attack?'home':'away']+1)+' 棒　'+s.batter.name+' · '+sideText(s.batter));
     text('read-title',s.batter.name+'的打席');
     const abs=s.pa.filter(a=>a.batterId===s.batter.id);
@@ -100,7 +118,8 @@ function render(){
       lineScore(board,s.lines,s.totals);text('beat','我方打席自動結算');
     }else{field.ready(s.stance);text('beat',auto?'守備自動配球':'捕手就位');}
     const e=lastVisible||s.lastPitch;
-    text('receipt',e?['上一球　'+byId.get(e.batterId)+'　第 '+e.number+' 球','江越接納 '+typeText(e.accepted.type)+'・'+zoneNames[e.accepted.zone]+' → 實投 '+describe(e),e.actual.velocity+' mph',playText(e),e.afterCount.balls+' 壞 '+e.afterCount.strikes+' 好'].filter(Boolean).join('　'):'尚未投出第七局第一球。');
+    const actualPitcher=s.career.pitcherNames?.[e?.pitcherId]?.name||byId.get(e?.pitcherId)||e?.pitcherId||'投手';
+    text('receipt',e?['上一球　'+byId.get(e.batterId)+'　第 '+e.number+' 球',actualPitcher+'接納 '+typeText(e.accepted.type)+'・'+zoneNames[e.accepted.zone]+' → 實投 '+describe(e),e.actual.velocity+' mph',playText(e),e.afterCount.balls+' 壞 '+e.afterCount.strikes+' 好'].filter(Boolean).join('　'):'尚未投出第七局第一球。');
     $('replay').hidden=!e||s.attack;
     const a=s.pa.at(-1);text('last-pa',a?'最近完成打席　'+a.inning+' 局'+a.half+'　'+byId.get(a.batterId)+'　'+result(a.result):'');
   }
@@ -109,8 +128,16 @@ function render(){
     $('box').replaceChildren();lineScore($('box'),s.lines,s.totals);
     const final=s.pa.at(-1);$('box').append(node('p','最後打席　'+final.inning+'局'+final.half+'　'+byId.get(final.batterId)+'　'+result(final.result)));
     $('decision').hidden=s.stage!=='postgame';$('next').hidden=s.stage!=='between';
-    text('source','本場留下 '+s.pitches.length+' 筆江越的後三局逐球紀錄。兩種整理方式會提供不同的下場資料。');
-    text('aftermath',s.stage==='between'?(s.career.choice==='film'?'杜教練已剪輯本場打者反應，下場護腕可查。':'江越已整理配球與執行紀錄，下場可對照球路。'):'');
+    const pitchParticipants=[...new Set(s.pitches.map(e=>e.pitcherId))].map(id=>s.career.pitcherNames?.[id]?.name||id).join('、');
+    text('source','本場留下 '+s.pitches.length+' 筆逐球紀錄，實際投手：'+(pitchParticipants||'尚無逐球資料')+'。兩種整理方式會提供不同的下場資料。');
+    const batteryPitcherId=s.pitches.at(-1)?.pitcherId;
+    const batteryName=s.career.pitcherNames?.[batteryPitcherId]?.name||batteryPitcherId;
+    $('meeting').disabled=busy||!batteryPitcherId;
+    text('meeting-title',batteryName?'和'+batteryName+'核對暗號':'無可用投手會談');
+    text('meeting-caption',batteryPitcherId?'下場只比較本場該投手的要求與實投紀錄。':'本場沒有可支援的正式逐球來源。');
+    text('aftermath',s.stage==='between'?(s.career.choice==='film'?'杜教練已剪輯本場打者反應，下場護腕可查。':
+      s.career.choice==='battery'?((s.career.discussions?.at(-1)?.pitcherId&&s.career.pitcherNames?.[s.career.discussions.at(-1).pitcherId]?.name)||'投手')+'已整理本場配球與執行紀錄，下場可對照球路。':
+      s.career.choice==='backup-catcher-talk'?'葉進會談已保存，林衡仍為正式捕手。':''):'');
   }
   locks();
 }
@@ -171,18 +198,28 @@ function showWrist(){
 }
 function showArchive(){
   const el=drawer('職涯紀錄'),c=s.career;
-  el.append(node('p','林衡完賽 '+c.people.catcher.games+' 場 · 杜教練影片檢討 '+c.people.coach.reviews+' 次 · 江越投捕會談 '+c.people.pitcher.meetings+' 次'));
+  const pitcherMeetings=c.people.pitcher.byId||{};
+  el.append(node('p','林衡完賽 '+c.people.catcher.games+' 場 · 杜教練影片檢討 '+c.people.coach.reviews+' 次'));
+  el.append(node('p','投捕會談：'+Object.entries(pitcherMeetings).map(([id,n])=>(c.pitcherNames?.[id]?.name||id)+' '+n+' 次').join('；')||'尚無投捕會談'));
   for(const a of c.archive.toReversed()){
     const details=node('details');details.open=a===c.archive.at(-1);
     details.append(node('summary','第 '+a.number+' 場　'+endText[a.ending]+'　'+a.result.finalScore.away+' – '+a.result.finalScore.home));
-    lineScore(details,a.lines,a.totals);
-    if(a.choice)details.append(node('p','賽後行動　'+(a.choice==='film'?'和杜教練看影片':'和江越核對暗號')));
+    lineScore(details,a.lines,a.totals,{awayTeamId:a.awayTeamId,homeTeamId:a.homeTeamId});
+    if(a.choice)details.append(node('p','賽後行動　'+(a.choice==='film'?'和杜教練看影片':
+      a.choice==='battery'?'投手核對暗號':'與葉進會談')));
     table(details,['對手','PA','AB','H','BB','SO','RBI'],a.lineup.map(p=>[p.name,...['PA','AB','H','BB','SO','RBI'].map(k=>a.players[p.id].batting[k])]));
-    const p=a.players.pitcher.pitching;
-    details.append(node('p','江越　面對 '+p.BF+' 人次、'+p.outsRecorded+' 個出局、'+p.SO+' 次三振、'+p.BB+' 次四壞。'));el.append(details);
+    const participantRows=(a.pitcherParticipants||[]).map(p=>{
+      const line=a.players[p.id]?.pitching;
+      return line?(c.pitcherNames?.[p.id]?.name||p.name||p.id)+'　面對 '+(line.BF??'—')+' 人次、'+(line.outsRecorded??'—')+' 個出局、'+(line.SO??'—')+' 次三振、'+(line.BB??'—')+' 次四壞':
+        (c.pitcherNames?.[p.id]?.name||p.name||p.id)+'　成績未結算';
+    });
+    details.append(node('p',participantRows.length?'投手參與者：'+participantRows.join('；'):'投手參與者資料未提供'));
+    el.append(details);
   }
 }
 $('start').onclick=()=>command('start');$('pitch').onclick=()=>command('pitch',{type:$('type').value,zone,intent:$('intent').value});
+$('backup-catcher-action').onclick=()=>command('substituteCatcher',{catcherId:'backup'});
+$('change-pitcher').onclick=()=>{const id=$('midgame-pitcher').value;if(id)command('substitutePitcher',{pitcherId:id});};
 $('auto-pa').onclick=()=>command('autoPA');$('auto').onclick=()=>{auto=!auto;text('auto',auto?'接手逐球配球':'自動守備');locks();schedule();};
 $('film').onclick=()=>command('choose',{choice:'film'});$('meeting').onclick=()=>command('choose',{choice:'battery'});
 $('next').onclick=()=>command('next');$('save').onclick=()=>command('save');$('load').onclick=()=>command('load');
@@ -192,9 +229,12 @@ $('dugout').onclick=()=>{
   const el=drawer('休息區會談紀錄');
   if(!s.career.discussions.length)el.append(node('p','尚無賽後會談。'));
   for(const d of s.career.discussions){
-    el.append(node('h3','第 '+d.number+' 場 · '+(d.choice==='film'?'杜教練影片':'江越暗號核對')));
-    list(el,d.choice==='film'?d.rows.map(r=>r.name+'：'+r.observations.length+' 球，揮棒 '+r.observations.filter(e=>e.action==='swing').length+' 次'):
-      d.rows.map(r=>typeText(r.type)+'：區帶符合 '+r.onClass+'／'+r.count+' 球　'+(r.sourceEvent||'無樣本')));
+    const title=d.choice==='film'?'杜教練影片':d.choice==='backup-catcher-talk'?'葉進會談':
+      (s.career.pitcherNames?.[d.pitcherId]?.name||d.pitcherId||'投手')+'暗號核對';
+    el.append(node('h3','第 '+d.number+' 場 · '+title));
+    if(d.choice==='film')list(el,d.rows.map(r=>r.name+'：'+r.observations.length+' 球，揮棒 '+r.observations.filter(e=>e.action==='swing').length+' 次'));
+    else if(d.choice==='battery')list(el,d.rows.map(r=>typeText(r.type)+'：區帶符合 '+r.onClass+'／'+r.count+' 球　'+(r.sourceEvent||'無樣本')));
+    else if(d.choice==='backup-catcher-talk')el.append(node('p','會談來源：賽前；林衡仍為正式捕手；無換捕／換投／觀察資料。'));
   }
 };
 $('field-wrist').onclick=showWrist;$('wrist').onclick=showWrist;$('archive').onclick=showArchive;$('close').onclick=()=>$('drawer').close();$('drawer').onclose=schedule;

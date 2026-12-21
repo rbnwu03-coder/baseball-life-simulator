@@ -14,7 +14,8 @@ const outfield=['LF','CF','RF'],outfieldNames=['左外野手','中外野手','�
 // Outcomes outside the detailed catch and infield throw paths retain the
 // original physical classifier. A classification alone earns no personal PO/A.
 function resolve(m,truth,batter) {
-  const defense=m.rosters.home.lineup;
+  const defenseSide=m.half==='上'?'home':'away';
+  const defense=m.rosters[defenseSide].lineup;
   const find=pos=>defense.find(p=>p.position===pos);
   const ground=truth.ballType==='groundBall',i=['leftSide','middle','rightSide'].indexOf(truth.direction);
   const f=find((ground?['3B','SS','2B']:outfield)[i]);
@@ -43,7 +44,8 @@ function resolve(m,truth,batter) {
   const fieldAt=2+(10-f.skills.range)*.10+(10-f.skills.reaction)*.07+sample(truth.identity,'ground-pickup');
   const directAt=fieldAt+2.1+(10-f.skills.throwing)*.12;
   if(m.runners[0]&&m.outs<2){
-    const lead=m.rosters.away.lineup.find(p=>p.id===m.runners[0]);
+    const offenseSide=m.half==='上'?'away':'home';
+    const lead=m.rosters[offenseSide].lineup.find(p=>p.id===m.runners[0]);
     const pivot=find(f.position==='2B'?'SS':'2B');
     const secondAt=fieldAt+1.3+(10-f.skills.throwing)*.1;
     const relayAt=secondAt+2.4+(10-pivot.skills.throwing)*.12;
@@ -60,8 +62,10 @@ function record(m,pa,append){
   if(play.kind==='catch'){
     append(m,{...common,catchResult:play.catchResult,outsCreated:1});return;
   }
+  const defenseSide=m.half==='上'?'home':'away';
+  const defense=m.rosters[defenseSide].lineup;
   const playIdentity=play.physicalId+'|infield-sequence', actions=[];
-  const actor=id=>m.rosters.home.lineup.find(a=>a.id===id);
+  const actor=id=>defense.find(a=>a.id===id);
   const add=(id,type,extra={})=>{
     const n=actions.length;
     actions.push({actorId:id,actorPosition:actor(id).position,type,status:'completed',
@@ -71,7 +75,7 @@ function record(m,pa,append){
   add(holder,'field');
   for(const retirement of pa.thirdOutResolution.orderedRetirements){
     const target={runnerId:retirement.runnerId,targetBase:retirement.targetBase};
-    const receiver=target.targetBase==='second'?play.pivotId:m.rosters.home.lineup.find(p=>p.position==='1B').id;
+    const receiver=target.targetBase==='second'?play.pivotId:defense.find(p=>p.position==='1B').id;
     add(holder,'throw',{...target,receiverId:receiver});add(receiver,'receive',target);add(receiver,'baseTouch',target);
     holder=receiver;
   }

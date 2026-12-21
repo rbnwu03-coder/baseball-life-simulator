@@ -2,6 +2,13 @@
 
 ## 2026-12-19 現行交付與系統關係
 
+2026-12-20　第三階段 Team & Career Integration v1.0 fixture 已接入 `/series`：四隊、逐投手、三個雙場系列賽及六場正式終場；交付文件見 [team-career-integration-v1-0](team-career-integration-v1-0/README.md)。完整搖頭、疲勞、換投責任、聯盟季制與贊助仍未宣稱完成。
+2026-12-20　第三階段 v1.1 補強接續 v1.0：新增逐投手能力配對、正式比賽中換投契約、替補捕手 fixture、第七場續接及 v3 存檔隔離；交付文件見 [team-career-integration-v1-1](team-career-integration-v1-1/README.md)。繼承跑者責任、正式調度及主觀真人驗收仍需另列限制。
+
+2026-12-21　v1.1.1 定向修正：固定四隊 roster／playerId、主客映射、賽前先發鎖定、空壘合法換投及替補捕手會談語義；交付見 [team-career-integration-v1-1-1](team-career-integration-v1-1-1/README.md)。帶跑者換投、繼承責任、官方帶外 authority 及正式聯盟平衡仍列限制。
+
+2026-12-21　Stage 3 Terminal Repair：run event 已接入當時投手，seed 73 正式終場 1–5、江越 R/ER 5/5、山城先發 R/ER 1/1，G07 已完成第二場終場及第三場賽前。交付見 [team-career-integration-closeout](team-career-integration-closeout/README.md)。完整聯盟、繼承責任及待決 D 系列不擴張。
+
 2026-12-20　[第二階段試玩與集中驗收](match-career-expansion-v1-0/README.md)
 
 本輪施工後的接線狀態、暫行規則、操作入口及驗收紀錄見[後三局與跨場職涯](IMPLEMENTATION-STATUS.md)。下表記錄施工起點，供比對原限制與實際交付。

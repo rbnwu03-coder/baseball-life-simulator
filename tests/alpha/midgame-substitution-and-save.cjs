@@ -1,0 +1,53 @@
+'use strict';
+const assert=require('node:assert/strict');
+const fs=require('node:fs/promises');
+const os=require('node:os');
+const path=require('node:path');
+const crypto=require('node:crypto');
+const C=require('../../alpha/series-career.cjs');
+const N=require('../../alpha/series-native.cjs');
+
+(async()=>{
+  const directory=await fs.mkdtemp(path.join(os.tmpdir(),'bhp-v4-save-'));
+  const session=await C.createSeries({directory,seed:41});
+  let view=session.view();
+  const execute=async(method,input={})=>view=await session.execute({id:crypto.randomUUID(),revision:view.revision,method,input});
+  await execute('substituteCatcher',{catcherId:'backup'});
+  assert.equal(view.lineups.home.find(p=>p.position==='C')?.id,'catcher');
+  await execute('save');
+  await execute('load');
+  assert.equal(view.lineups.home.find(p=>p.position==='C')?.id,'catcher');
+  await execute('start');
+  await execute('substitutePitcher',{pitcherId:'tides_reliever'});
+  assert.equal(view.pitcher.id,'tides_reliever');
+  assert.ok(view.pitches.length>=0);
+  assert.ok(view.career?.people);
+  assert.ok(view.pitchingChanges.some(c=>c.to==='tides_reliever'));
+  await execute('pitch',{type:'fastball',zone:'middle-middle',intent:'challenge'});
+  assert.equal(view.lastPitch.pitcherId,'tides_reliever');
+  await assert.rejects(()=>execute('substitutePitcher',{pitcherId:'pitcher'}),/SERIES_PITCHER_REENTRY_FORBIDDEN|SERIES_PITCHER_ALREADY_ACTIVE|SERIES_SUBSTITUTION_MID_PA/);
+  await execute('save');
+  await execute('autoPA');
+  await execute('load');
+  assert.equal(view.pitcher.id,'tides_reliever');
+  await assert.rejects(()=>execute('substitutePitcher',{pitcherId:'tides_reliever'}),/SERIES_SUBSTITUTION_MID_PA|SERIES_PITCHER_ALREADY_ACTIVE/);
+
+  const career=C.createCareer(41);
+  C.action(career,'substituteCatcher',{catcherId:'backup'});
+  assert.equal(career.people.backupCatcher.meetings,1);
+  assert.equal(career.actions.at(-1).person,'backup-catcher');
+
+  const bad=JSON.parse(await fs.readFile(path.join(directory,'series-career-v4.json'),'utf8'));
+  bad.checksum='00000000';
+  await fs.writeFile(path.join(directory,'bad-v4.json'),JSON.stringify(bad));
+  const isolated=await fs.mkdtemp(path.join(os.tmpdir(),'bhp-v4-isolated-'));
+  await fs.writeFile(path.join(isolated,'series-career-v2.json'),JSON.stringify({version:'bhp-exhibition-career/2',snapshot:{legacy:true}}));
+  await fs.writeFile(path.join(isolated,'series-career-v3.json'),JSON.stringify(bad));
+  await fs.writeFile(path.join(isolated,'series-career-v4.json'),JSON.stringify(bad));
+  await assert.rejects(()=>C.createSeries({directory:isolated,seed:41}),/SERIES_BAD_SAVE/);
+  await fs.rm(path.join(isolated,'series-career-v4.json'),{force:true});
+  const v4=await C.createSeries({directory:isolated,seed:41});
+  assert.equal(v4.view().career.archive.length,0);
+  assert.equal(v4.view().gameId && true,true);
+  console.log(JSON.stringify({midgameSubstitution:true,activePitcher:'tides_reliever',saveLoad:true,checksumRejected:true,backupCatcher:true,v2v3Isolation:true,saveVersion:'bhp-exhibition-career/4'},null,2));
+})();

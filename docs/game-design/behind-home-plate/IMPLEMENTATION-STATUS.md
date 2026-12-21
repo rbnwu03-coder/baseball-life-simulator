@@ -2,6 +2,14 @@
 
 ## 2026-12-19 後三局與跨場職涯
 
+2026-12-20　v1.1 補強保留 v1.0，新增投手能力配對、比賽中換投、替補捕手 fixture、第七場續接與 v3 存檔隔離；繼承跑者責任仍 BLOCKED。
+
+2026-12-21　v1.1.1 定向修正已固定四隊互斥 identity、賽前先發鎖定、空壘換投與替補捕手會談；交付見 [team-career-integration-v1-1-1](team-career-integration-v1-1-1/README.md)。帶跑者換投仍明確 BLOCKED。
+
+2026-12-21　Terminal Settlement Repair：run event 已接入當時 active pitcher；seed 73 1–5唯一終場、江越 R/ER 5/5、山城先發 R/ER 1/1，G07 Chrome 已完成第二場終場及第三場賽前。交付見 [team-career-integration-closeout](team-career-integration-closeout/README.md)。
+
+2026-12-20　第三階段集中施工已接通四隊 fixture、逐投手 repertoire、客隊流程及六場三系列賽程。以 [team-career-integration-v1-0](team-career-integration-v1-0/README.md) 及驗收文件為第三階段 living-status。
+
 2026-12-20　[第二階段試玩與集中驗收](match-career-expansion-v1-0/README.md)
 
 **入口**　執行本工作樹的 `Start-Alpha.cmd`，開啟 `http://127.0.0.1:4302/`。亦可執行 `node alpha/server.cjs --port 4302`。新版可用固定路徑 `/series`，`/classic` 保留 v0.2.1 的兩段試玩及原存檔。新職涯自動保存在 `.alpha/creator-v021/series-career-v1.json`，「建立存檔點」另外保存可返回的位置。

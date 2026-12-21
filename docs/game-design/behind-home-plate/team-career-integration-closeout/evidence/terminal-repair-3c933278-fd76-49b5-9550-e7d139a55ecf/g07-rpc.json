@@ -1,0 +1,2456 @@
+{
+  "runId": "terminal-repair-3c933278-fd76-49b5-9550-e7d139a55ecf",
+  "seed": 73,
+  "chrome": "159.0.8154.112",
+  "node": "v24.19.0",
+  "saveVersion": "bhp-exhibition-career/4",
+  "commands": [
+    {
+      "status": 200,
+      "method": "view",
+      "input": {
+        "method": "view"
+      },
+      "revision": null,
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "pregame",
+        "inning": 7,
+        "half": "上",
+        "outs": 0,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "pitcher",
+        "checkpoint": false,
+        "ending": null,
+        "lastPitch": null
+      }
+    },
+    {
+      "status": 200,
+      "method": "substituteCatcher",
+      "input": {
+        "id": "a789d0a8-96b2-4b50-9b5a-e5591f4d2065",
+        "revision": "23cb0ba4-1835-49d6-8335-58cd4ed18a85:0",
+        "method": "substituteCatcher",
+        "input": {
+          "catcherId": "backup"
+        }
+      },
+      "revision": "23cb0ba4-1835-49d6-8335-58cd4ed18a85:0",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "pregame",
+        "inning": 7,
+        "half": "上",
+        "outs": 0,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "pitcher",
+        "checkpoint": false,
+        "ending": null,
+        "lastPitch": null
+      }
+    },
+    {
+      "status": 200,
+      "method": "start",
+      "input": {
+        "id": "084fa187-2e5e-4fb9-9df6-1511c7add634",
+        "revision": "23cb0ba4-1835-49d6-8335-58cd4ed18a85:1",
+        "method": "start",
+        "input": {}
+      },
+      "revision": "23cb0ba4-1835-49d6-8335-58cd4ed18a85:1",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "match",
+        "inning": 7,
+        "half": "上",
+        "outs": 0,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "pitcher",
+        "checkpoint": false,
+        "ending": null,
+        "lastPitch": null
+      }
+    },
+    {
+      "status": 200,
+      "method": "pitch",
+      "input": {
+        "id": "421ea138-a168-45c1-8da1-67cc39ce89e9",
+        "revision": "23cb0ba4-1835-49d6-8335-58cd4ed18a85:2",
+        "method": "pitch",
+        "input": {
+          "type": "slider",
+          "zone": "low-away",
+          "intent": "challenge"
+        }
+      },
+      "revision": "23cb0ba4-1835-49d6-8335-58cd4ed18a85:2",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "match",
+        "inning": 7,
+        "half": "上",
+        "outs": 0,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "pitcher",
+        "checkpoint": false,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-1|7|上|73",
+          "pitcherId": "pitcher",
+          "batterId": "hawk-8",
+          "result": "swingingStrike"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "28e370ab-d516-436d-8674-a5ddbdddb71f",
+        "revision": "23cb0ba4-1835-49d6-8335-58cd4ed18a85:3",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "23cb0ba4-1835-49d6-8335-58cd4ed18a85:3",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "match",
+        "inning": 7,
+        "half": "上",
+        "outs": 1,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "pitcher",
+        "checkpoint": false,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-1|7|上|76",
+          "pitcherId": "pitcher",
+          "batterId": "hawk-8",
+          "result": "swingingStrike"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "substitutePitcher",
+      "input": {
+        "id": "9b91d1f8-dfe3-4537-84f2-739e54466727",
+        "revision": "23cb0ba4-1835-49d6-8335-58cd4ed18a85:4",
+        "method": "substitutePitcher",
+        "input": {
+          "pitcherId": "tides_reliever"
+        }
+      },
+      "revision": "23cb0ba4-1835-49d6-8335-58cd4ed18a85:4",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "match",
+        "inning": 7,
+        "half": "上",
+        "outs": 1,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "tides_reliever",
+        "checkpoint": false,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-1|7|上|76",
+          "pitcherId": "pitcher",
+          "batterId": "hawk-8",
+          "result": "swingingStrike"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "pitch",
+      "input": {
+        "id": "a507defb-df86-49c9-b404-cd7855cded13",
+        "revision": "23cb0ba4-1835-49d6-8335-58cd4ed18a85:5",
+        "method": "pitch",
+        "input": {
+          "type": "fastball",
+          "zone": "middle-middle",
+          "intent": "challenge"
+        }
+      },
+      "revision": "23cb0ba4-1835-49d6-8335-58cd4ed18a85:5",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "match",
+        "inning": 7,
+        "half": "上",
+        "outs": 1,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "tides_reliever",
+        "checkpoint": false,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-1|7|上|79",
+          "pitcherId": "tides_reliever",
+          "batterId": "hawk-3",
+          "result": "swingingStrike"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "save",
+      "input": {
+        "id": "6cf37690-a937-41b8-b407-8545c62a1405",
+        "revision": "23cb0ba4-1835-49d6-8335-58cd4ed18a85:6",
+        "method": "save",
+        "input": {}
+      },
+      "revision": "23cb0ba4-1835-49d6-8335-58cd4ed18a85:6",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "match",
+        "inning": 7,
+        "half": "上",
+        "outs": 1,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "tides_reliever",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-1|7|上|79",
+          "pitcherId": "tides_reliever",
+          "batterId": "hawk-3",
+          "result": "swingingStrike"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "8e72462e-9d02-45b1-9933-86c0605837e1",
+        "revision": "23cb0ba4-1835-49d6-8335-58cd4ed18a85:7",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "23cb0ba4-1835-49d6-8335-58cd4ed18a85:7",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "match",
+        "inning": 7,
+        "half": "上",
+        "outs": 2,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "tides_reliever",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-1|7|上|83",
+          "pitcherId": "tides_reliever",
+          "batterId": "hawk-3",
+          "result": "swingingStrike"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "load",
+      "input": {
+        "id": "4b22b2fb-84c4-4542-b4ce-e0e283c7a616",
+        "revision": "23cb0ba4-1835-49d6-8335-58cd4ed18a85:8",
+        "method": "load",
+        "input": {}
+      },
+      "revision": "23cb0ba4-1835-49d6-8335-58cd4ed18a85:8",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "match",
+        "inning": 7,
+        "half": "上",
+        "outs": 1,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "tides_reliever",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-1|7|上|79",
+          "pitcherId": "tides_reliever",
+          "batterId": "hawk-3",
+          "result": "swingingStrike"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "view",
+      "input": {
+        "method": "view"
+      },
+      "revision": null,
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "match",
+        "inning": 7,
+        "half": "上",
+        "outs": 1,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "tides_reliever",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-1|7|上|79",
+          "pitcherId": "tides_reliever",
+          "batterId": "hawk-3",
+          "result": "swingingStrike"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "4a06e39f-5f28-45cb-b59c-cec177c71231",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:0",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:0",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "match",
+        "inning": 7,
+        "half": "上",
+        "outs": 2,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "tides_reliever",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-1|7|上|83",
+          "pitcherId": "tides_reliever",
+          "batterId": "hawk-3",
+          "result": "swingingStrike"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "28d91964-f317-46fe-a73a-7ec5c0e41ccb",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:1",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:1",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "match",
+        "inning": 7,
+        "half": "下",
+        "outs": 0,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "hawks-pitcher",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-1|7|上|88",
+          "pitcherId": "tides_reliever",
+          "batterId": "hawk-11",
+          "result": "swingingStrike"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "7452c9e9-ff67-443b-8ff2-dfc17e9f37e0",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:2",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:2",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "match",
+        "inning": 7,
+        "half": "下",
+        "outs": 1,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "hawks-pitcher",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-1|7|上|88",
+          "pitcherId": "tides_reliever",
+          "batterId": "hawk-11",
+          "result": "swingingStrike"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "3bd4d30f-ecb5-4831-a4bc-bd639423dc0a",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:3",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:3",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "match",
+        "inning": 7,
+        "half": "下",
+        "outs": 2,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "hawks-pitcher",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-1|7|上|88",
+          "pitcherId": "tides_reliever",
+          "batterId": "hawk-11",
+          "result": "swingingStrike"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "7df179b9-259e-4c5e-8f2e-feb0cb46cb41",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:4",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:4",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "match",
+        "inning": 8,
+        "half": "上",
+        "outs": 0,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "tides_reliever",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-1|7|上|88",
+          "pitcherId": "tides_reliever",
+          "batterId": "hawk-11",
+          "result": "swingingStrike"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "96b239a4-9b2e-423b-b0ab-b7b9252eaa3b",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:5",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:5",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "match",
+        "inning": 8,
+        "half": "上",
+        "outs": 1,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "tides_reliever",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-1|8|上|95",
+          "pitcherId": "tides_reliever",
+          "batterId": "hawk-5",
+          "result": "ballInPlay"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "d7c7eb40-39ed-4870-898f-b1cb97bbb9b4",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:6",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:6",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "match",
+        "inning": 8,
+        "half": "上",
+        "outs": 2,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "tides_reliever",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-1|8|上|98",
+          "pitcherId": "tides_reliever",
+          "batterId": "hawks-pitcher",
+          "result": "ballInPlay"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "b595a527-6ea3-4b63-8739-c408d71c5077",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:7",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:7",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "match",
+        "inning": 8,
+        "half": "上",
+        "outs": 2,
+        "runners": [
+          "hawk-6",
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "tides_reliever",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-1|8|上|106",
+          "pitcherId": "tides_reliever",
+          "batterId": "hawk-6",
+          "result": "ball"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "3ab425c8-5c53-4284-977b-3dcd12ff6caf",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:8",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:8",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "match",
+        "inning": 8,
+        "half": "下",
+        "outs": 0,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "hawks-pitcher",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-1|8|上|110",
+          "pitcherId": "tides_reliever",
+          "batterId": "hawk-9",
+          "result": "ballInPlay"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "bfa4dec9-d910-4fbb-895e-1f4328d2394c",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:9",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:9",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "match",
+        "inning": 8,
+        "half": "下",
+        "outs": 1,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "hawks-pitcher",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-1|8|上|110",
+          "pitcherId": "tides_reliever",
+          "batterId": "hawk-9",
+          "result": "ballInPlay"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "4703cfe7-6700-4ce3-b604-cec6144661a4",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:10",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:10",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "match",
+        "inning": 8,
+        "half": "下",
+        "outs": 2,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "hawks-pitcher",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-1|8|上|110",
+          "pitcherId": "tides_reliever",
+          "batterId": "hawk-9",
+          "result": "ballInPlay"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "d9ffc29f-fb6d-4d78-8dd8-b438d7187986",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:11",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:11",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "match",
+        "inning": 9,
+        "half": "上",
+        "outs": 0,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "tides_reliever",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-1|8|上|110",
+          "pitcherId": "tides_reliever",
+          "batterId": "hawk-9",
+          "result": "ballInPlay"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "bfe0c097-3bfb-4e0f-ac39-fb656f0ff567",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:12",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:12",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "match",
+        "inning": 9,
+        "half": "上",
+        "outs": 1,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "tides_reliever",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-1|9|上|119",
+          "pitcherId": "tides_reliever",
+          "batterId": "hawk-16",
+          "result": "ballInPlay"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "3108e28d-af6c-4e7d-92d4-246b60db8ddc",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:13",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:13",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "match",
+        "inning": 9,
+        "half": "上",
+        "outs": 2,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "tides_reliever",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-1|9|上|126",
+          "pitcherId": "tides_reliever",
+          "batterId": "hawk-10",
+          "result": "swingingStrike"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "01c0ac32-4216-400c-910e-79d8ce7ab6b6",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:14",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:14",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "match",
+        "inning": 9,
+        "half": "上",
+        "outs": 2,
+        "runners": [
+          "hawk-8",
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "tides_reliever",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-1|9|上|137",
+          "pitcherId": "tides_reliever",
+          "batterId": "hawk-8",
+          "result": "ballInPlay"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "d34e7f79-0c33-40af-a902-854988de92ff",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:15",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:15",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "match",
+        "inning": 9,
+        "half": "下",
+        "outs": 0,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "hawks-pitcher",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-1|9|上|141",
+          "pitcherId": "tides_reliever",
+          "batterId": "hawk-3",
+          "result": "ballInPlay"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "665335f6-7845-4235-bf88-5ddebbdd3382",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:16",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:16",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "match",
+        "inning": 9,
+        "half": "下",
+        "outs": 1,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "hawks-pitcher",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-1|9|上|141",
+          "pitcherId": "tides_reliever",
+          "batterId": "hawk-3",
+          "result": "ballInPlay"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "3f2d418a-594c-40a2-87bc-042224a6c072",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:17",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:17",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "match",
+        "inning": 9,
+        "half": "下",
+        "outs": 2,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "hawks-pitcher",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-1|9|上|141",
+          "pitcherId": "tides_reliever",
+          "batterId": "hawk-3",
+          "result": "ballInPlay"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "8787c064-9cf0-4f43-ab19-896b7c26799b",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:18",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:18",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "match",
+        "inning": 9,
+        "half": "下",
+        "outs": 2,
+        "runners": [
+          "tides-3B",
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "hawks-pitcher",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-1|9|上|141",
+          "pitcherId": "tides_reliever",
+          "batterId": "hawk-3",
+          "result": "ballInPlay"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "3182f344-1188-4095-af32-0dc86068c455",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:19",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:19",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "match",
+        "inning": 9,
+        "half": "下",
+        "outs": 2,
+        "runners": [
+          "tides-SS",
+          "tides-3B",
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "hawks-pitcher",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-1|9|上|141",
+          "pitcherId": "tides_reliever",
+          "batterId": "hawk-3",
+          "result": "ballInPlay"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "e704c72f-6918-46a4-a53e-8268c9d1c39f",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:20",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:20",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "postgame",
+        "inning": 9,
+        "half": "下",
+        "outs": 3,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "hawks-pitcher",
+        "checkpoint": true,
+        "ending": "awayAheadAfterBottom",
+        "lastPitch": {
+          "eventId": "bhp-73-1|9|上|141",
+          "pitcherId": "tides_reliever",
+          "batterId": "hawk-3",
+          "result": "ballInPlay"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "choose",
+      "input": {
+        "id": "6e04cd56-9f4b-4e47-9f26-5f38cb5b4791",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:21",
+        "method": "choose",
+        "input": {
+          "choice": "battery"
+        }
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:21",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-1",
+        "number": 1,
+        "stage": "between",
+        "inning": 9,
+        "half": "下",
+        "outs": 3,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 1,
+          "away": 5
+        },
+        "pitcher": "hawks-pitcher",
+        "checkpoint": true,
+        "ending": "awayAheadAfterBottom",
+        "lastPitch": {
+          "eventId": "bhp-73-1|9|上|141",
+          "pitcherId": "tides_reliever",
+          "batterId": "hawk-3",
+          "result": "ballInPlay"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "next",
+      "input": {
+        "id": "8df68f93-f871-469a-8778-743dffc76fcb",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:22",
+        "method": "next",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:22",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-2",
+        "number": 2,
+        "stage": "pregame",
+        "inning": 7,
+        "half": "上",
+        "outs": 0,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 12,
+          "away": 11
+        },
+        "pitcher": "hawks-pitcher",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": null
+      }
+    },
+    {
+      "status": 200,
+      "method": "start",
+      "input": {
+        "id": "f1fe81c9-5620-441c-b724-95d6397c3ced",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:23",
+        "method": "start",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:23",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-2",
+        "number": 2,
+        "stage": "match",
+        "inning": 7,
+        "half": "上",
+        "outs": 0,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 12,
+          "away": 11
+        },
+        "pitcher": "hawks-pitcher",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": null
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "b6ab3ae5-9a3a-4372-a927-44b594a359fa",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:24",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:24",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-2",
+        "number": 2,
+        "stage": "match",
+        "inning": 7,
+        "half": "上",
+        "outs": 0,
+        "runners": [
+          null,
+          "tides-CF",
+          null
+        ],
+        "scores": {
+          "home": 12,
+          "away": 11
+        },
+        "pitcher": "hawks-pitcher",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": null
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "e5e042b6-0495-4c94-b482-11e6b5fa7cd5",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:25",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:25",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-2",
+        "number": 2,
+        "stage": "match",
+        "inning": 7,
+        "half": "上",
+        "outs": 0,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 12,
+          "away": 13
+        },
+        "pitcher": "hawks-pitcher",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": null
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "bf4de473-8b60-47df-89bb-26e3fb296c01",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:26",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:26",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-2",
+        "number": 2,
+        "stage": "match",
+        "inning": 7,
+        "half": "上",
+        "outs": 1,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 12,
+          "away": 13
+        },
+        "pitcher": "hawks-pitcher",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": null
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "b3ae61dc-d485-40b3-98a2-2ae3c5fc04c0",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:27",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:27",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-2",
+        "number": 2,
+        "stage": "match",
+        "inning": 7,
+        "half": "上",
+        "outs": 2,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 12,
+          "away": 13
+        },
+        "pitcher": "hawks-pitcher",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": null
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "51de59fc-0c0d-440c-a2a7-7184f8057f57",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:28",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:28",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-2",
+        "number": 2,
+        "stage": "match",
+        "inning": 7,
+        "half": "下",
+        "outs": 0,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 12,
+          "away": 13
+        },
+        "pitcher": "tides_young",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": null
+      }
+    },
+    {
+      "status": 200,
+      "method": "pitch",
+      "input": {
+        "id": "f064f635-b95e-48ba-9384-c5aabe37d52f",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:29",
+        "method": "pitch",
+        "input": {
+          "type": "slider",
+          "zone": "low-away",
+          "intent": "challenge"
+        }
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:29",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-2",
+        "number": 2,
+        "stage": "match",
+        "inning": 7,
+        "half": "下",
+        "outs": 0,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 12,
+          "away": 13
+        },
+        "pitcher": "tides_young",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-2|7|下|117",
+          "pitcherId": "tides_young",
+          "batterId": "hawk-10",
+          "result": "calledStrike"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "af4ced6b-1134-4637-8fa4-ecb6ddb6770f",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:30",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:30",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-2",
+        "number": 2,
+        "stage": "match",
+        "inning": 7,
+        "half": "下",
+        "outs": 1,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 12,
+          "away": 13
+        },
+        "pitcher": "tides_young",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-2|7|下|119",
+          "pitcherId": "tides_young",
+          "batterId": "hawk-10",
+          "result": "ballInPlay"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "75b1188e-671b-411f-916b-dffd0bd7121d",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:31",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:31",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-2",
+        "number": 2,
+        "stage": "match",
+        "inning": 7,
+        "half": "下",
+        "outs": 2,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 12,
+          "away": 13
+        },
+        "pitcher": "tides_young",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-2|7|下|124",
+          "pitcherId": "tides_young",
+          "batterId": "hawk-8",
+          "result": "swingingStrike"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "36cf96bd-3d05-41a1-9eee-5362f2683086",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:32",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:32",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-2",
+        "number": 2,
+        "stage": "match",
+        "inning": 8,
+        "half": "上",
+        "outs": 0,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 12,
+          "away": 13
+        },
+        "pitcher": "hawks-pitcher",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-2|7|下|128",
+          "pitcherId": "tides_young",
+          "batterId": "hawk-3",
+          "result": "swingingStrike"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "4b1a6893-29e0-4ef3-9761-d73a90e6749d",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:33",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:33",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-2",
+        "number": 2,
+        "stage": "match",
+        "inning": 8,
+        "half": "上",
+        "outs": 1,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 12,
+          "away": 13
+        },
+        "pitcher": "hawks-pitcher",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-2|7|下|128",
+          "pitcherId": "tides_young",
+          "batterId": "hawk-3",
+          "result": "swingingStrike"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "bdb47fde-6bcd-4c31-ae44-614189ee38d0",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:34",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:34",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-2",
+        "number": 2,
+        "stage": "match",
+        "inning": 8,
+        "half": "上",
+        "outs": 1,
+        "runners": [
+          "tides-3B",
+          null,
+          null
+        ],
+        "scores": {
+          "home": 12,
+          "away": 13
+        },
+        "pitcher": "hawks-pitcher",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-2|7|下|128",
+          "pitcherId": "tides_young",
+          "batterId": "hawk-3",
+          "result": "swingingStrike"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "6a354192-ff1d-45df-b939-c68505137245",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:35",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:35",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-2",
+        "number": 2,
+        "stage": "match",
+        "inning": 8,
+        "half": "上",
+        "outs": 2,
+        "runners": [
+          "tides-3B",
+          null,
+          null
+        ],
+        "scores": {
+          "home": 12,
+          "away": 13
+        },
+        "pitcher": "hawks-pitcher",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-2|7|下|128",
+          "pitcherId": "tides_young",
+          "batterId": "hawk-3",
+          "result": "swingingStrike"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "ac8f2ac2-24f0-4806-8abb-64a0434bf7be",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:36",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:36",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-2",
+        "number": 2,
+        "stage": "match",
+        "inning": 8,
+        "half": "下",
+        "outs": 0,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 12,
+          "away": 13
+        },
+        "pitcher": "tides_young",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-2|7|下|128",
+          "pitcherId": "tides_young",
+          "batterId": "hawk-3",
+          "result": "swingingStrike"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "ad2da698-38db-4ac9-83df-a7f292d9647d",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:37",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:37",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-2",
+        "number": 2,
+        "stage": "match",
+        "inning": 8,
+        "half": "下",
+        "outs": 0,
+        "runners": [
+          "hawk-11",
+          null,
+          null
+        ],
+        "scores": {
+          "home": 12,
+          "away": 13
+        },
+        "pitcher": "tides_young",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-2|8|下|136",
+          "pitcherId": "tides_young",
+          "batterId": "hawk-11",
+          "result": "ballInPlay"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "a2906b12-08c7-41d3-a945-36d5b352622a",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:38",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:38",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-2",
+        "number": 2,
+        "stage": "match",
+        "inning": 8,
+        "half": "下",
+        "outs": 0,
+        "runners": [
+          null,
+          null,
+          "hawk-5"
+        ],
+        "scores": {
+          "home": 13,
+          "away": 13
+        },
+        "pitcher": "tides_young",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-2|8|下|138",
+          "pitcherId": "tides_young",
+          "batterId": "hawk-5",
+          "result": "ballInPlay"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "8405e58d-1bc0-41f9-8cc6-0eb04fc5f61d",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:39",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:39",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-2",
+        "number": 2,
+        "stage": "match",
+        "inning": 8,
+        "half": "下",
+        "outs": 1,
+        "runners": [
+          null,
+          null,
+          "hawk-5"
+        ],
+        "scores": {
+          "home": 13,
+          "away": 13
+        },
+        "pitcher": "tides_young",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-2|8|下|143",
+          "pitcherId": "tides_young",
+          "batterId": "hawks-pitcher",
+          "result": "calledStrike"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "509f97b2-8faa-4e06-8a06-c53bc4d2892f",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:40",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:40",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-2",
+        "number": 2,
+        "stage": "match",
+        "inning": 8,
+        "half": "下",
+        "outs": 1,
+        "runners": [
+          "hawk-6",
+          null,
+          null
+        ],
+        "scores": {
+          "home": 14,
+          "away": 13
+        },
+        "pitcher": "tides_young",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-2|8|下|149",
+          "pitcherId": "tides_young",
+          "batterId": "hawk-6",
+          "result": "ballInPlay"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "7069539f-39f7-4c40-b3af-a369ce7b79e6",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:41",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:41",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-2",
+        "number": 2,
+        "stage": "match",
+        "inning": 8,
+        "half": "下",
+        "outs": 2,
+        "runners": [
+          "hawk-6",
+          null,
+          null
+        ],
+        "scores": {
+          "home": 14,
+          "away": 13
+        },
+        "pitcher": "tides_young",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-2|8|下|154",
+          "pitcherId": "tides_young",
+          "batterId": "hawk-9",
+          "result": "ballInPlay"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "44e60239-b3b8-447c-8b1b-b9d1415109db",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:42",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:42",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-2",
+        "number": 2,
+        "stage": "match",
+        "inning": 8,
+        "half": "下",
+        "outs": 2,
+        "runners": [
+          "hawk-16",
+          "hawk-6",
+          null
+        ],
+        "scores": {
+          "home": 14,
+          "away": 13
+        },
+        "pitcher": "tides_young",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-2|8|下|159",
+          "pitcherId": "tides_young",
+          "batterId": "hawk-16",
+          "result": "ballInPlay"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "ea83022c-2772-46e7-b1c7-0f3856b91732",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:43",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:43",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-2",
+        "number": 2,
+        "stage": "match",
+        "inning": 9,
+        "half": "上",
+        "outs": 0,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 14,
+          "away": 13
+        },
+        "pitcher": "hawks-pitcher",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-2|8|下|162",
+          "pitcherId": "tides_young",
+          "batterId": "hawk-10",
+          "result": "ballInPlay"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "97b0e5fc-43d3-4ff9-abc4-0017aeba065b",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:44",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:44",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-2",
+        "number": 2,
+        "stage": "match",
+        "inning": 9,
+        "half": "上",
+        "outs": 0,
+        "runners": [
+          null,
+          null,
+          "tides-CF"
+        ],
+        "scores": {
+          "home": 14,
+          "away": 13
+        },
+        "pitcher": "hawks-pitcher",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-2|8|下|162",
+          "pitcherId": "tides_young",
+          "batterId": "hawk-10",
+          "result": "ballInPlay"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "cd87e0ed-ccd8-4d48-a0ff-7f043ac6bd65",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:45",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:45",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-2",
+        "number": 2,
+        "stage": "match",
+        "inning": 9,
+        "half": "上",
+        "outs": 1,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 14,
+          "away": 14
+        },
+        "pitcher": "hawks-pitcher",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-2|8|下|162",
+          "pitcherId": "tides_young",
+          "batterId": "hawk-10",
+          "result": "ballInPlay"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "291c974c-1471-4b75-8d9d-cc3f3b93ec2e",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:46",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:46",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-2",
+        "number": 2,
+        "stage": "match",
+        "inning": 9,
+        "half": "上",
+        "outs": 1,
+        "runners": [
+          "tides_young",
+          null,
+          null
+        ],
+        "scores": {
+          "home": 14,
+          "away": 14
+        },
+        "pitcher": "hawks-pitcher",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-2|8|下|162",
+          "pitcherId": "tides_young",
+          "batterId": "hawk-10",
+          "result": "ballInPlay"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "b9c3ab49-81e4-4d3e-8a76-f82788a15209",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:47",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:47",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-2",
+        "number": 2,
+        "stage": "match",
+        "inning": 9,
+        "half": "上",
+        "outs": 2,
+        "runners": [
+          "tides_young",
+          null,
+          null
+        ],
+        "scores": {
+          "home": 14,
+          "away": 14
+        },
+        "pitcher": "hawks-pitcher",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-2|8|下|162",
+          "pitcherId": "tides_young",
+          "batterId": "hawk-10",
+          "result": "ballInPlay"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "173437b9-adc9-49ca-9879-4758aa0731ab",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:48",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:48",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-2",
+        "number": 2,
+        "stage": "match",
+        "inning": 9,
+        "half": "下",
+        "outs": 0,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 14,
+          "away": 14
+        },
+        "pitcher": "tides_young",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-2|8|下|162",
+          "pitcherId": "tides_young",
+          "batterId": "hawk-10",
+          "result": "ballInPlay"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "86e4c69a-b3cd-40e2-a8f8-9f062718a301",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:49",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:49",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-2",
+        "number": 2,
+        "stage": "match",
+        "inning": 9,
+        "half": "下",
+        "outs": 1,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 14,
+          "away": 14
+        },
+        "pitcher": "tides_young",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-2|9|下|173",
+          "pitcherId": "tides_young",
+          "batterId": "hawk-8",
+          "result": "ballInPlay"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "70baade5-3e4a-44c5-b386-1bd3b967e2d9",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:50",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:50",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-2",
+        "number": 2,
+        "stage": "match",
+        "inning": 9,
+        "half": "下",
+        "outs": 2,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 14,
+          "away": 14
+        },
+        "pitcher": "tides_young",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": {
+          "eventId": "bhp-73-2|9|下|179",
+          "pitcherId": "tides_young",
+          "batterId": "hawk-3",
+          "result": "ballInPlay"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "autoPA",
+      "input": {
+        "id": "6e60fb6f-785c-44eb-90e4-b6c3eb18be42",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:51",
+        "method": "autoPA",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:51",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-2",
+        "number": 2,
+        "stage": "postgame",
+        "inning": 9,
+        "half": "下",
+        "outs": 3,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 14,
+          "away": 14
+        },
+        "pitcher": "tides_young",
+        "checkpoint": true,
+        "ending": "exhibitionDraw",
+        "lastPitch": {
+          "eventId": "bhp-73-2|9|下|184",
+          "pitcherId": "tides_young",
+          "batterId": "hawk-11",
+          "result": "swingingStrike"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "choose",
+      "input": {
+        "id": "d2bdee65-7aaa-4b22-9020-9312d6255987",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:52",
+        "method": "choose",
+        "input": {
+          "choice": "film"
+        }
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:52",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-2",
+        "number": 2,
+        "stage": "between",
+        "inning": 9,
+        "half": "下",
+        "outs": 3,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 14,
+          "away": 14
+        },
+        "pitcher": "tides_young",
+        "checkpoint": true,
+        "ending": "exhibitionDraw",
+        "lastPitch": {
+          "eventId": "bhp-73-2|9|下|184",
+          "pitcherId": "tides_young",
+          "batterId": "hawk-11",
+          "result": "swingingStrike"
+        }
+      }
+    },
+    {
+      "status": 200,
+      "method": "next",
+      "input": {
+        "id": "19a5a9e2-d8ab-4b29-9b76-8e0a3c843795",
+        "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:53",
+        "method": "next",
+        "input": {}
+      },
+      "revision": "05c89af1-4a39-4108-878c-cacf2e8dd55b:53",
+      "error": null,
+      "data": {
+        "gameId": "bhp-73-3",
+        "number": 3,
+        "stage": "pregame",
+        "inning": 7,
+        "half": "上",
+        "outs": 0,
+        "runners": [
+          null,
+          null,
+          null
+        ],
+        "scores": {
+          "home": 5,
+          "away": 1
+        },
+        "pitcher": "storm-pitcher",
+        "checkpoint": true,
+        "ending": null,
+        "lastPitch": null
+      }
+    }
+  ],
+  "manualPitches": 2,
+  "substitution": {
+    "previous": "pitcher",
+    "active": "tides_reliever"
+  },
+  "coldRestart": true,
+  "firstGame": {
+    "stage": "postgame",
+    "score": "5 – 1",
+    "inning": "終場"
+  },
+  "secondGame": {
+    "stage": "postgame",
+    "score": "14 – 14",
+    "inning": "終場"
+  },
+  "thirdPregame": true,
+  "errors": []
+}

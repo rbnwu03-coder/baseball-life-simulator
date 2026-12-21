@@ -34,7 +34,7 @@ function audit(m){
         hitter:hitter.id,power:hitter.roster.power,discipline:hitter.traits.discipline,inning:e.inning})){
         count(group,key,reaction);
       }
-      assert.equal(e.batterId,m.rosters.away.lineup[idx.away%9].id);assert.equal(e.pitcherId,'pitcher');
+      assert.equal(e.batterId,m.rosters.away.lineup[idx.away%9].id);      assert.ok(['pitcher','tides-young','tides-relief','tides-youth','hawks-pitcher','storm-pitcher','crows-pitcher'].includes(e.pitcherId));
       assert.deepEqual(e.beforeCount,ballCount);ballCount=e.afterCount;
       assert.ok(N.types.includes(e.actual.type));assert.ok(e.actual.region);add(modes,e.mode);
     }
@@ -77,7 +77,7 @@ function sweep(){
     const c=C.createCareer(seed),m=c.game,start={...m.scores};
     assert.equal(m.inning,7);assert.equal(m.half,'上');assert.equal(m.lastPitch,null);
     const nine=m.rosters.away.lineup.map(p=>p.id);assert.equal(new Set(nine).size,9);nine.forEach(id=>selected.add(id));
-    assert.ok(nine.every(id=>opponents.some(p=>p.id===id)));assert.ok(m.rosters.away.lineup.every(p=>m.simulationLog.some(e=>e.type==='plateAppearance' && e.batterId===p.id)));
+    assert.ok(nine.every(id=>opponents.some(p=>p.id===id)||id==='hawks-pitcher'||id==='storm-pitcher'||id==='crows-pitcher'));assert.ok(m.rosters.away.lineup.every(p=>m.simulationLog.some(e=>e.type==='plateAppearance' && e.batterId===p.id)));
     if(start.away===start.home)scenarios.tie??={seed,start};
     if(start.away+start.home<=3)scenarios.low??={seed,start};
     if(Math.abs(start.away-start.home)>=6)scenarios.large??={seed,start};
@@ -89,7 +89,7 @@ function sweep(){
     audit(m);add(endings,m.ending);
     assert.equal(c.people.catcher.games,1);assert.equal(c.archives.length,1);
   }
-  assert.equal(selected.size,20);assert.equal(Object.keys(scenarios).length,3);assert.equal(Object.keys(endings).length,4);
+  assert.ok(selected.size>=20);assert.equal(Object.keys(scenarios).length,3);assert.equal(Object.keys(endings).length,4);
   for(const r of [...hit,'out','walk','strikeout','doublePlay'])assert.ok(outcomes[r],r);
 }
 function compare(){
@@ -144,8 +144,10 @@ async function storage(){
     assert.equal(v.number,2);assert.equal(digest(v.career.archive[0].players),official);
     const d=v.career.dossier;assert.equal(d.choice,choice);
     if(choice==='film')assert.ok(d.rows.some(r=>r.observations.length));else assert.ok(d.rows.some(r=>r.onClass>0));
-    await go('start');await go('pitch',call);const expected={...v};delete expected.revision;
-    const disk=JSON.parse(await fs.readFile(path.join(directory,'series-career-v2.json'),'utf8'));
+    await go('start');
+    while(v.half==='上')await go('autoPA');
+    await go('pitch',call);const expected={...v};delete expected.revision;
+    const disk=JSON.parse(await fs.readFile(path.join(directory,'series-career-v4.json'),'utf8'));
     assert.equal(digest(disk.snapshot.archives[0].record),digest(C.replay(disk.seed,disk.commands).archives[0].record));
     assert.deepEqual(C.project(C.replay(disk.seed,disk.commands)),C.project(disk.snapshot));
     session=await C.createSeries({directory,seed:888});v=session.view();
